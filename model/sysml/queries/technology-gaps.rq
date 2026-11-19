@@ -1,0 +1,13 @@
+# title: Technology gaps
+# sehb: App. G
+# description: Architecture-driven technology gaps: priority rank and bin, primary sub-architecture (inferred from the gap ID), the volumes whose priority lists include it, and its TRL (not published).
+SELECT ?gap ?priority ?bin ?subarch ?priorityLists ?trl WHERE {
+  ?g kerml:typedBy ?k_g . ?k_g kerml:declaredName "TechnologyGap" . ?tl_g kerml:ownedMember ?k_g ; kerml:declaredName "ADDTailoring" .
+  ?g kerml:declaredName ?gap .
+  OPTIONAL { ?d kerml:client ?g ; kerml:supplier ?sa ; kerml:ownedMember/kerml:typedBy/kerml:declaredName "PrimarySubArchitecture" . ?sa kerml:declaredName ?subarch . }
+  OPTIONAL { ?g kerml:ownedFeature ?_priority . FILTER(eval:name(?_priority) = "priority") BIND(eval:value(?_priority) AS ?priority) }
+  OPTIONAL { ?g kerml:ownedFeature ?_bin . FILTER(eval:name(?_bin) = "bin") BIND(eval:value(?_bin) AS ?bin) }
+  OPTIONAL { ?g kerml:ownedFeature ?_priorityLists . FILTER(eval:name(?_priorityLists) = "priorityLists") BIND(eval:value(?_priorityLists) AS ?priorityLists) }
+  OPTIONAL { ?g kerml:ownedFeature ?_trl . FILTER(eval:name(?_trl) = "trl") BIND(eval:value(?_trl) AS ?trl) }
+}
+ORDER BY ?priority

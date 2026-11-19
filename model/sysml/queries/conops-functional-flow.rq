@@ -1,0 +1,13 @@
+# title: Nominal Artemis mission functional flow
+# sehb: 4.1.1.2.4, 4.3.1.2.2
+# description: The ConOps operational scenario as an ordered functional flow: each step, the step it follows, the elements it is allocated to, and the use cases it realizes.
+SELECT ?step ?order ?follows (GROUP_CONCAT(DISTINCT ?el; SEPARATOR="|") AS ?elements) (GROUP_CONCAT(DISTINCT ?uc; SEPARATOR="|") AS ?useCases) WHERE {
+  ?s kerml:specializes ?k_s . ?k_s kerml:declaredName "ScenarioStep" . ?tl_s kerml:ownedMember ?k_s ; kerml:declaredName "ADDTailoring" .
+  ?s kerml:declaredName ?step .
+  OPTIONAL { ?d0 kerml:client ?s ; kerml:supplier ?prev ; kerml:ownedMember/kerml:typedBy/kerml:declaredName "Succeeds" . ?prev kerml:declaredName ?follows . }
+  OPTIONAL { ?d1 kerml:client ?s ; kerml:supplier ?e ; kerml:ownedMember/kerml:typedBy/kerml:declaredName "AllocatedTo" . ?e kerml:declaredName ?el . }
+  OPTIONAL { ?d2 kerml:client ?s ; kerml:supplier ?u ; kerml:ownedMember/kerml:typedBy/kerml:declaredName "Realizes" . ?u kerml:declaredName ?uc . }
+  OPTIONAL { ?s kerml:ownedFeature ?_order . FILTER(eval:name(?_order) = "order") BIND(eval:value(?_order) AS ?order) }
+}
+GROUP BY ?step ?order ?follows
+ORDER BY ?order

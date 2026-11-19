@@ -1,0 +1,11 @@
+# title: Key performance parameters
+# sehb: 4.2.1.2.5
+# description: Key performance parameters by operational domain and the Moon Base phase they apply to.
+SELECT ?kpp ?domain ?phase WHERE {
+  ?k kerml:typedBy ?k_k . ?k_k kerml:declaredName "DomainKPP" . ?tl_k kerml:ownedMember ?k_k ; kerml:declaredName "ADDTailoring" .
+  ?k kerml:declaredName ?kpp .
+  ?d1 kerml:client ?k ; kerml:supplier ?od ; kerml:ownedMember/kerml:typedBy/kerml:declaredName "Measures" .
+  ?od kerml:declaredName ?domain .
+  OPTIONAL { ?d2 kerml:client ?k ; kerml:supplier ?p ; kerml:ownedMember/kerml:typedBy/kerml:declaredName "NeededIn" . ?p kerml:declaredName ?phase . }
+}
+ORDER BY ?domain ?phase

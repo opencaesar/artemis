@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "sysight": {
+      "command": "sysight",
+      "args": ["mcp", "--workspace", "model/sysml"]
+    }
+  }
+}

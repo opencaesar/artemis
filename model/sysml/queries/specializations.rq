@@ -1,0 +1,10 @@
+# title: Specializations
+# sehb: 4.4
+# description: Product breakdown links: elements specialize their element class; configurations and design implementations specialize their element.
+SELECT ?child ?childKind ?parent WHERE {
+  VALUES ?childKind { "Element" "ElementConfiguration" "DesignImplementation" }
+  ?tl kerml:declaredName "ADDTailoring" ; kerml:ownedMember ?ck . ?ck kerml:declaredName ?childKind .
+  ?c kerml:specializes ?ck ; kerml:declaredName ?child ; kerml:specializes ?p .
+  ?p kerml:declaredName ?parent .
+  FILTER EXISTS { VALUES ?pkind { "ElementClass" "Element" } ?tl kerml:ownedMember ?pk . ?pk kerml:declaredName ?pkind . ?p kerml:specializes ?pk }
+}

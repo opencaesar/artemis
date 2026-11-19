@@ -1,0 +1,19 @@
+# title: Data gaps (risk register)
+# sehb: 6.4
+# description: Data gaps as risk statements: tier, destination, where and what data, impact and benefit drivers with severity, the impact statement, and the objectives they enable or support.
+SELECT ?gap ?tier ?destinations ?location ?dataType ?impactDrivers ?benefitDrivers ?impactStatement
+       (GROUP_CONCAT(DISTINCT ?en; SEPARATOR="|") AS ?enables) (GROUP_CONCAT(DISTINCT ?su; SEPARATOR="|") AS ?supports) WHERE {
+  ?g kerml:typedBy ?k_g . ?k_g kerml:declaredName "DataGap" . ?tl_g kerml:ownedMember ?k_g ; kerml:declaredName "ADDTailoring" .
+  ?g kerml:declaredName ?gap .
+  OPTIONAL { ?d1 kerml:client ?g ; kerml:supplier ?o1 ; kerml:ownedMember/kerml:typedBy/kerml:declaredName "Enables" . ?o1 kerml:declaredName ?en . }
+  OPTIONAL { ?d2 kerml:client ?g ; kerml:supplier ?o2 ; kerml:ownedMember/kerml:typedBy/kerml:declaredName "Supports" . ?o2 kerml:declaredName ?su . }
+  OPTIONAL { ?g kerml:ownedFeature ?_tier . FILTER(eval:name(?_tier) = "tier") BIND(eval:value(?_tier) AS ?tier) }
+  OPTIONAL { ?g kerml:ownedFeature ?_destinations . FILTER(eval:name(?_destinations) = "destinations") BIND(eval:value(?_destinations) AS ?destinations) }
+  OPTIONAL { ?g kerml:ownedFeature ?_location . FILTER(eval:name(?_location) = "location") BIND(eval:value(?_location) AS ?location) }
+  OPTIONAL { ?g kerml:ownedFeature ?_dataType . FILTER(eval:name(?_dataType) = "dataType") BIND(eval:value(?_dataType) AS ?dataType) }
+  OPTIONAL { ?g kerml:ownedFeature ?_impactDrivers . FILTER(eval:name(?_impactDrivers) = "impactDrivers") BIND(eval:value(?_impactDrivers) AS ?impactDrivers) }
+  OPTIONAL { ?g kerml:ownedFeature ?_benefitDrivers . FILTER(eval:name(?_benefitDrivers) = "benefitDrivers") BIND(eval:value(?_benefitDrivers) AS ?benefitDrivers) }
+  OPTIONAL { ?g kerml:ownedFeature ?_impactStatement . FILTER(eval:name(?_impactStatement) = "impactStatement") BIND(eval:value(?_impactStatement) AS ?impactStatement) }
+}
+GROUP BY ?gap ?tier ?destinations ?location ?dataType ?impactDrivers ?benefitDrivers ?impactStatement
+ORDER BY ?gap

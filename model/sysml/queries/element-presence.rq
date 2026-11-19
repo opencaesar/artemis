@@ -1,0 +1,22 @@
+# title: Element presence by phase
+# sehb: 4.4, 6.5
+# description: For each element and Moon Base phase: whether the volumes place the element in that phase (and whether they state phases at all), and how many functions the workbook allocates to it or its configurations there.
+SELECT ?element ?phase ?inVolumes ?volumesStatePhases ?functions WHERE {
+  ?p kerml:typedBy ?k_p . ?k_p kerml:declaredName "MoonBasePhase" . ?tl_p kerml:ownedMember ?k_p ; kerml:declaredName "ADDTailoring" .
+  ?p kerml:declaredName ?phase .
+  ?e kerml:specializes ?k_e . ?k_e kerml:declaredName "Element" . ?tl_e kerml:ownedMember ?k_e ; kerml:declaredName "ADDTailoring" .
+  ?e kerml:declaredName ?element .
+  OPTIONAL { ?d1 kerml:client ?e ; kerml:supplier ?p ; kerml:ownedMember/kerml:typedBy/kerml:declaredName "ActiveIn" . BIND(true AS ?active) }
+  OPTIONAL { SELECT ?e (COUNT(?d4) AS ?statedPhases) WHERE { ?d4 kerml:client ?e ; kerml:supplier ?anyPhase ; kerml:ownedMember/kerml:typedBy/kerml:declaredName "ActiveIn" . } GROUP BY ?e }
+  OPTIONAL {
+    SELECT ?e ?phase (COUNT(DISTINCT ?f) AS ?allocated) WHERE {
+      ?pk_d2 kerml:declaredName ?pn_d2 . FILTER(STRSTARTS(?pn_d2, "Allocations ")) BIND(SUBSTR(?pn_d2, 13) AS ?phase) ?pk_d2 kerml:ownedMember ?d2 .
+      ?d2 kerml:client ?f ; kerml:supplier ?t ; kerml:ownedMember/kerml:typedBy/kerml:declaredName "AllocatedTo" .
+      { ?t kerml:specializes ?k_t . ?k_t kerml:declaredName "Element" . ?tl_t kerml:ownedMember ?k_t ; kerml:declaredName "ADDTailoring" . BIND(?t AS ?e) } UNION { ?t kerml:specializes ?k_t . ?k_t kerml:declaredName "ElementConfiguration" . ?tl_t kerml:ownedMember ?k_t ; kerml:declaredName "ADDTailoring" . ?t kerml:specializes ?e . }
+    } GROUP BY ?e ?phase
+  }
+  BIND(COALESCE(?active, false) AS ?inVolumes)
+  BIND(COALESCE(?statedPhases, 0) > 0 AS ?volumesStatePhases)
+  BIND(COALESCE(?allocated, 0) AS ?functions)
+}
+ORDER BY ?element ?phase

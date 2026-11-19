@@ -1,0 +1,13 @@
+# title: Functions needed per phase
+# sehb: 4.3.1.2.2
+# description: How many functions of each sub-architecture are needed in each Moon Base phase.
+SELECT ?subarch ?phase (COUNT(DISTINCT ?f) AS ?functions) WHERE {
+  ?p kerml:typedBy ?k_p . ?k_p kerml:declaredName "MoonBasePhase" . ?tl_p kerml:ownedMember ?k_p ; kerml:declaredName "ADDTailoring" .
+  ?p kerml:declaredName ?phase .
+  ?d1 kerml:client ?f ; kerml:supplier ?p ; kerml:ownedMember/kerml:typedBy/kerml:declaredName "NeededIn" .
+  ?f kerml:specializes ?k_f . ?k_f kerml:declaredName "ArchFunction" . ?tl_f kerml:ownedMember ?k_f ; kerml:declaredName "ADDTailoring" .
+  ?d2 kerml:client ?f ; kerml:supplier ?sa ; kerml:ownedMember/kerml:typedBy/kerml:declaredName "CategorizedBy" . ?sa kerml:typedBy ?k_sa . ?k_sa kerml:declaredName "SubArchitecture" . ?tl_sa kerml:ownedMember ?k_sa ; kerml:declaredName "ADDTailoring" .
+  ?sa kerml:declaredName ?subarch .
+}
+GROUP BY ?subarch ?phase
+ORDER BY ?subarch ?phase

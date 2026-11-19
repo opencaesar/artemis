@@ -1,0 +1,7 @@
+# title: All objectives satisfied by a use case
+# sehb: 4.1.1.2.7
+# description: Every objective is satisfied by at least one use case.
+SELECT (COUNT(DISTINCT ?x) AS ?total) (COUNT(DISTINCT ?ok) AS ?passing) WHERE {
+  ?x kerml:typedBy ?k_x . ?k_x kerml:declaredName "ExplorationObjective" . ?tl_x kerml:ownedMember ?k_x ; kerml:declaredName "ADDTailoring" .
+  OPTIONAL { ?d kerml:client ?u ; kerml:supplier ?x ; kerml:ownedMember/kerml:typedBy/kerml:declaredName "Satisfies" . BIND(?x AS ?ok) }
+}

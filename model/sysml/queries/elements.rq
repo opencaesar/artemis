@@ -1,0 +1,20 @@
+# title: Model elements
+# sehb: 6.6
+# description: Every content element with its ADD kind, the SE Handbook concept and process it instantiates, its title, source and narrative.
+SELECT ?id ?kind ?concept ?process ?section ?title ?source ?text WHERE {
+  {
+    SELECT ?k ?kind ?concept ?process ?section WHERE {
+      ?tailoring kerml:declaredName "ADDTailoring" ; kerml:ownedMember ?k .
+      ?k kerml:declaredName ?kind ; kerml:specializes ?m .
+      ?m kerml:declaredName ?concept ; kerml:ownedMember ?md .
+      ?md kerml:typedBy/kerml:declaredName "SEProcess" ; kerml:ownedFeature ?pf , ?sf .
+      FILTER(eval:name(?pf) = "process" && eval:name(?sf) = "section")
+      BIND(eval:value(?pf) AS ?process) BIND(eval:value(?sf) AS ?section)
+    }
+  }
+  ?e (kerml:typedBy|kerml:specializes) ?k ; kerml:declaredName ?id .
+  OPTIONAL { ?e kerml:ownedFeature ?_title . FILTER(eval:name(?_title) = "title") BIND(eval:value(?_title) AS ?title) }
+  OPTIONAL { ?e kerml:ownedFeature ?_source . FILTER(eval:name(?_source) = "source") BIND(eval:value(?_source) AS ?source) }
+  OPTIONAL { ?e kerml:ownedMember ?_text . ?_text a kerml:Doc ; kerml:body ?text }
+}
+ORDER BY ?kind ?id

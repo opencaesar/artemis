@@ -1,0 +1,10 @@
+# title: Element interfaces (N-squared)
+# sehb: 6.3
+# description: Interfaces defined between pairs of elements, for an N-squared view. The ADD defines none, so every off-diagonal cell is empty.
+SELECT ?a ?b (COUNT(DISTINCT ?i) AS ?interfaces) WHERE {
+  ?ea kerml:specializes ?k_ea . ?k_ea kerml:declaredName "Element" . ?tl_ea kerml:ownedMember ?k_ea ; kerml:declaredName "ADDTailoring" . ?ea kerml:declaredName ?a .
+  ?eb kerml:specializes ?k_eb . ?k_eb kerml:declaredName "Element" . ?tl_eb kerml:ownedMember ?k_eb ; kerml:declaredName "ADDTailoring" . ?eb kerml:declaredName ?b .
+  FILTER(?a != ?b)
+  OPTIONAL { ?i a sysml:Interface ; kerml:connectedTo ?x , ?y . ?x kerml:type ?ea . ?y kerml:type ?eb . }
+}
+GROUP BY ?a ?b

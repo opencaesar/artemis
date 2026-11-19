@@ -1,0 +1,17 @@
+# title: Functions allocated wherever needed
+# sehb: 4.3.1.2.2
+# description: Every function is allocated to an element in every Moon Base phase it is needed in.
+SELECT ?total ((?total - ?failing) AS ?passing) WHERE {
+  { SELECT (COUNT(DISTINCT ?f) AS ?total) WHERE { ?p kerml:typedBy ?k_p . ?k_p kerml:declaredName "MoonBasePhase" . ?tl_p kerml:ownedMember ?k_p ; kerml:declaredName "ADDTailoring" .
+  ?p kerml:declaredName ?phase .
+  ?d1 kerml:client ?f ; kerml:supplier ?p ; kerml:ownedMember/kerml:typedBy/kerml:declaredName "NeededIn" .
+  ?f kerml:specializes ?k_f . ?k_f kerml:declaredName "ArchFunction" . ?tl_f kerml:ownedMember ?k_f ; kerml:declaredName "ADDTailoring" . } }
+  { SELECT (COUNT(DISTINCT ?f) AS ?failing) WHERE { ?p kerml:typedBy ?k_p . ?k_p kerml:declaredName "MoonBasePhase" . ?tl_p kerml:ownedMember ?k_p ; kerml:declaredName "ADDTailoring" .
+  ?p kerml:declaredName ?phase .
+  ?d1 kerml:client ?f ; kerml:supplier ?p ; kerml:ownedMember/kerml:typedBy/kerml:declaredName "NeededIn" .
+  ?f kerml:specializes ?k_f . ?k_f kerml:declaredName "ArchFunction" . ?tl_f kerml:ownedMember ?k_f ; kerml:declaredName "ADDTailoring" . MINUS { SELECT ?f ?phase WHERE {
+      ?pk_da kerml:declaredName ?pn_da . FILTER(STRSTARTS(?pn_da, "Allocations ")) BIND(SUBSTR(?pn_da, 13) AS ?phase) ?pk_da kerml:ownedMember ?da .
+      ?da kerml:client ?f ; kerml:supplier ?e ; kerml:ownedMember/kerml:typedBy/kerml:declaredName "AllocatedTo" .
+      ?tl_e kerml:declaredName "ADDTailoring" ; kerml:ownedMember ?k_e . VALUES ?kn_e { "Element" "ElementConfiguration" } ?k_e kerml:declaredName ?kn_e . ?e kerml:specializes ?k_e .
+    } } } }
+}

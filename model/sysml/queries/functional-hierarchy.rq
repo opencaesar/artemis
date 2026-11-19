@@ -1,0 +1,14 @@
+# title: Functional decomposition
+# sehb: 4.3.1.2.2
+# description: Functions grouped into the functional areas and sub-architectures they belong to, with how many use cases perform each.
+SELECT ?subarch ?area ?function (COUNT(DISTINCT ?u) AS ?useCases) WHERE {
+  ?f kerml:specializes ?k_f . ?k_f kerml:declaredName "ArchFunction" . ?tl_f kerml:ownedMember ?k_f ; kerml:declaredName "ADDTailoring" .
+  ?f kerml:declaredName ?function .
+  ?d1 kerml:client ?f ; kerml:supplier ?sa ; kerml:ownedMember/kerml:typedBy/kerml:declaredName "CategorizedBy" .
+  ?sa kerml:typedBy ?k_sa . ?k_sa kerml:declaredName "SubArchitecture" . ?tl_sa kerml:ownedMember ?k_sa ; kerml:declaredName "ADDTailoring" .
+  ?sa kerml:declaredName ?subarch .
+  OPTIONAL { ?d2 kerml:client ?f ; kerml:supplier ?fa ; kerml:ownedMember/kerml:typedBy/kerml:declaredName "CategorizedBy" . ?fa kerml:typedBy ?k_fa . ?k_fa kerml:declaredName "FunctionalArea" . ?tl_fa kerml:ownedMember ?k_fa ; kerml:declaredName "ADDTailoring" . ?fa kerml:declaredName ?area . }
+  OPTIONAL { ?d3 kerml:client ?u ; kerml:supplier ?f ; kerml:ownedMember/kerml:typedBy/kerml:declaredName "Performs" . }
+}
+GROUP BY ?subarch ?area ?function
+ORDER BY ?subarch ?area ?function

@@ -1,0 +1,17 @@
+# title: Product breakdown structure
+# sehb: 4.4, App. G
+# description: Element classes, the elements that specialize them, and the configurations and vendor design implementations under each element.
+SELECT ?class ?element ?child ?childKind WHERE {
+  ?c kerml:specializes ?k_c . ?k_c kerml:declaredName "ElementClass" . ?tl_c kerml:ownedMember ?k_c ; kerml:declaredName "ADDTailoring" .
+  ?c kerml:declaredName ?class .
+  OPTIONAL {
+    ?e kerml:specializes ?k_e . ?k_e kerml:declaredName "Element" . ?tl_e kerml:ownedMember ?k_e ; kerml:declaredName "ADDTailoring" .
+    ?e kerml:specializes ?c ; kerml:declaredName ?element .
+    OPTIONAL {
+      VALUES ?childKind { "ElementConfiguration" "DesignImplementation" }
+      ?tl2 kerml:declaredName "ADDTailoring" ; kerml:ownedMember ?ck . ?ck kerml:declaredName ?childKind .
+      ?x kerml:specializes ?ck , ?e ; kerml:declaredName ?child .
+    }
+  }
+}
+ORDER BY ?class ?element ?child

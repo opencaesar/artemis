@@ -1,0 +1,51 @@
+name: Publish dashboard
+
+# Validates the SysML model with Sysight, executes the notebooks (which run the SPARQL queries),
+# and publishes dashboard/ (the dashboard and the notebook HTML exports) to GitHub Pages.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+          cache: pip
+      - name: Install Sysight
+        env:
+          SYSIGHT_VERSION: 0.1.8
+        run: |
+          curl -fsSL https://github.com/modelware/sysight/releases/latest/download/install.sh | sh
+          echo "$HOME/.local/bin" >> "$GITHUB_PATH"
+      - name: Install Python dependencies
+        run: pip install -r requirements.txt
+      - name: Build (sysight check, notebooks, dashboard)
+        run: python tools/build.py
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dashboard
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

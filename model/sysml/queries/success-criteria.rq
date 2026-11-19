@@ -1,0 +1,13 @@
+# title: Mission success criteria
+# sehb: 4.1.1.2.6
+# description: Moon Base phase objectives with their success criteria (measures of effectiveness) and the use cases that satisfy them.
+SELECT ?objective ?phase ?criterion (COUNT(DISTINCT ?u) AS ?useCases) (GROUP_CONCAT(DISTINCT ?uc; SEPARATOR="|") AS ?useCaseIds) WHERE {
+  ?o kerml:typedBy ?k_o . ?k_o kerml:declaredName "PhaseObjective" . ?tl_o kerml:ownedMember ?k_o ; kerml:declaredName "ADDTailoring" .
+  ?o kerml:declaredName ?objective .
+  ?d1 kerml:client ?o ; kerml:supplier ?p ; kerml:ownedMember/kerml:typedBy/kerml:declaredName "ObjectiveOf" .
+  ?p kerml:declaredName ?phase .
+  OPTIONAL { ?d2 kerml:client ?sc ; kerml:supplier ?o ; kerml:ownedMember/kerml:typedBy/kerml:declaredName "Measures" . ?sc kerml:declaredName ?criterion . }
+  OPTIONAL { ?d3 kerml:client ?u ; kerml:supplier ?o ; kerml:ownedMember/kerml:typedBy/kerml:declaredName "Satisfies" . ?u kerml:declaredName ?uc . }
+}
+GROUP BY ?objective ?phase ?criterion
+ORDER BY ?objective

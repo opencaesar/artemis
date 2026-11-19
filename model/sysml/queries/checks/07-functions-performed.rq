@@ -1,0 +1,7 @@
+# title: Functions performed by a use case
+# sehb: 4.3
+# description: Every function traces up to at least one use case.
+SELECT (COUNT(DISTINCT ?x) AS ?total) (COUNT(DISTINCT ?ok) AS ?passing) WHERE {
+  ?x kerml:specializes ?k_x . ?k_x kerml:declaredName "ArchFunction" . ?tl_x kerml:ownedMember ?k_x ; kerml:declaredName "ADDTailoring" .
+  OPTIONAL { ?d kerml:client ?u ; kerml:supplier ?x ; kerml:ownedMember/kerml:typedBy/kerml:declaredName "Performs" . BIND(?x AS ?ok) }
+}

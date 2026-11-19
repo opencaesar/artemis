@@ -1,0 +1,19 @@
+# title: Unallocated functions
+# sehb: 4.3.1.2.2
+# description: Functions needed in a Moon Base phase that are allocated to no element in that phase, and whether the workbook also declares them unallocated.
+SELECT ?function ?subarch ?phase ?declared WHERE {
+  ?p kerml:typedBy ?k_p . ?k_p kerml:declaredName "MoonBasePhase" . ?tl_p kerml:ownedMember ?k_p ; kerml:declaredName "ADDTailoring" .
+  ?p kerml:declaredName ?phase .
+  ?d1 kerml:client ?f ; kerml:supplier ?p ; kerml:ownedMember/kerml:typedBy/kerml:declaredName "NeededIn" .
+  ?f kerml:specializes ?k_f . ?k_f kerml:declaredName "ArchFunction" . ?tl_f kerml:ownedMember ?k_f ; kerml:declaredName "ADDTailoring" .
+  MINUS { SELECT ?f ?phase WHERE {
+      ?pk_da kerml:declaredName ?pn_da . FILTER(STRSTARTS(?pn_da, "Allocations ")) BIND(SUBSTR(?pn_da, 13) AS ?phase) ?pk_da kerml:ownedMember ?da .
+      ?da kerml:client ?f ; kerml:supplier ?e ; kerml:ownedMember/kerml:typedBy/kerml:declaredName "AllocatedTo" .
+      ?tl_e kerml:declaredName "ADDTailoring" ; kerml:ownedMember ?k_e . VALUES ?kn_e { "Element" "ElementConfiguration" } ?k_e kerml:declaredName ?kn_e . ?e kerml:specializes ?k_e .
+    } }
+  ?f kerml:declaredName ?function .
+  ?d0 kerml:client ?f ; kerml:supplier ?sa ; kerml:ownedMember/kerml:typedBy/kerml:declaredName "CategorizedBy" . ?sa kerml:typedBy ?k_sa . ?k_sa kerml:declaredName "SubArchitecture" . ?tl_sa kerml:ownedMember ?k_sa ; kerml:declaredName "ADDTailoring" . ?sa kerml:declaredName ?subarch .
+  OPTIONAL { ?d3 kerml:client ?f ; kerml:supplier ?p ; kerml:ownedMember/kerml:typedBy/kerml:declaredName "DeclaredUnallocated" . BIND(true AS ?declaredInWorkbook) }
+  BIND(COALESCE(?declaredInWorkbook, false) AS ?declared)
+}
+ORDER BY ?phase ?function

@@ -1,0 +1,7 @@
+# title: Elements with allocated functions
+# sehb: 4.4
+# description: Every element (or one of its configurations) has at least one allocated function.
+SELECT (COUNT(DISTINCT ?x) AS ?total) (COUNT(DISTINCT ?ok) AS ?passing) WHERE {
+  ?x kerml:specializes ?k_x . ?k_x kerml:declaredName "Element" . ?tl_x kerml:ownedMember ?k_x ; kerml:declaredName "ADDTailoring" .
+  OPTIONAL { { ?d kerml:client ?f ; kerml:supplier ?x ; kerml:ownedMember/kerml:typedBy/kerml:declaredName "AllocatedTo" . } UNION { ?cfg kerml:specializes ?x . ?d5 kerml:client ?f ; kerml:supplier ?cfg ; kerml:ownedMember/kerml:typedBy/kerml:declaredName "AllocatedTo" . } BIND(?x AS ?ok) }
+}

@@ -1,0 +1,11 @@
+# title: Element attributes
+# sehb: 6.6
+# description: The kind-specific attribute values of every content element (destinations, tiers, priorities, drivers, ...).
+SELECT ?id ?attribute ?value WHERE {
+  ?tailoring kerml:declaredName "ADDTailoring" ; kerml:ownedMember ?k .
+  ?k kerml:ownedFeature ?rf .
+  ?f kerml:redefines ?rf .
+  ?e kerml:ownedFeature ?f ; kerml:declaredName ?id .
+  BIND(eval:name(?f) AS ?attribute) BIND(eval:value(?f) AS ?value)
+}
+ORDER BY ?id ?attribute

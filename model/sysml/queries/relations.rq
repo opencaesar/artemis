@@ -1,0 +1,10 @@
+# title: Relationships
+# sehb: 6.2
+# description: Every trace relationship (dependency) with its SE Handbook relationship kind, the Moon Base phase of phase-specific allocations, and whether the link is modeler-asserted or inferred.
+SELECT ?relation ?client ?supplier ?phase ?assertion WHERE {
+  ?d a kerml:Dependency ; kerml:client ?c ; kerml:supplier ?s ; kerml:ownedMember/kerml:typedBy/kerml:declaredName ?relation .
+  FILTER(?relation NOT IN ("ModelerAsserted", "Inferred"))
+  ?c kerml:declaredName ?client . ?s kerml:declaredName ?supplier .
+  OPTIONAL { ?d kerml:ownedMember/kerml:typedBy/kerml:declaredName ?assertion . FILTER(?assertion IN ("ModelerAsserted", "Inferred")) }
+  OPTIONAL { ?pk kerml:ownedMember ?d ; kerml:declaredName ?pn . FILTER(STRSTARTS(?pn, "Allocations ")) BIND(SUBSTR(?pn, 13) AS ?phase) }
+}
