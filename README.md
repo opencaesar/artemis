@@ -82,8 +82,9 @@ model from `docs/` and discards those changes. Queries (`.rq`) and notebooks (`.
 ### Sysmantic for AI agents (MCP)
 
 `.mcp.json` registers Sysmantic's MCP server on `model/sysml` for Claude Code: open the repo in Claude
-Code and approve the `sysmantic` server when prompted. It runs `tools/sysmantic-mcp.sh`, which installs the
-Sysmantic CLI first if it is missing (macOS and Linux; on Windows, install it yourself). In VS Code, the
+Code and approve the `sysmantic` server when prompted. It runs `tools/sysmantic-mcp.sh`, which uses the
+`sysmantic` command if you have it (on your PATH, in `~/.local/bin`, or carried by the Sysmantic VS Code
+extension) and installs it otherwise (macOS and Linux; on Windows, install it yourself). In VS Code, the
 Sysmantic extension gives its agents the same tools with no setup.
 
 ## Known limitations

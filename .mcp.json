@@ -2,7 +2,7 @@
   "mcpServers": {
     "sysmantic": {
       "command": "sh",
-      "args": ["tools/sysmantic-mcp.sh"]
+      "args": ["tools/sysmantic-mcp.sh", "--workspace", "model/sysml"]
     }
   }
 }
