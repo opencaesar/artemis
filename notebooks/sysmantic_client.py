@@ -1,4 +1,4 @@
-"""Run the model's SPARQL queries through Sysight and return the answers as pandas DataFrames.
+"""Run the model's SPARQL queries through Sysmantic and return the answers as pandas DataFrames.
 
 The queries live with the model in model/sysml/queries/*.rq (and queries/checks/*.rq). Each starts with a
 header:
@@ -8,8 +8,8 @@ header:
     # description: ...
 
 Usage:
-    from sysight_client import Sysight
-    sy = Sysight()
+    from sysmantic_client import Sysmantic
+    sy = Sysmantic()
     df = sy.run('requirements-allocation-sheet')
     sy.info('requirements-allocation-sheet')   # -> {'title', 'sehb', 'description', 'sparql'}
 """
@@ -60,16 +60,16 @@ def _convert(binding):
     return parse_value(value)
 
 
-class Sysight:
+class Sysmantic:
     def __init__(self, workspace=WORKSPACE):
         self.workspace = Path(workspace)
         self.url = self._server_url()
 
     # -- server --------------------------------------------------------------------------------------------
     def _server_url(self):
-        """The workspace's server address (`sysight inspect`); any sysight command starts it on demand."""
+        """The workspace's server address (`sysmantic inspect`); any sysmantic command starts it on demand."""
         for attempt in range(2):
-            out = subprocess.run(['sysight', 'inspect', '--workspace', str(self.workspace), '--json'],
+            out = subprocess.run(['sysmantic', 'inspect', '--workspace', str(self.workspace), '--json'],
                                  capture_output=True, text=True)
             try:
                 info = json.loads(out.stdout)
@@ -77,8 +77,8 @@ class Sysight:
                     return info['url']
             except (json.JSONDecodeError, KeyError):
                 pass
-            subprocess.run(['sysight', 'check', '--workspace', str(self.workspace)], capture_output=True, text=True)
-        raise RuntimeError(f'could not reach the Sysight server for {self.workspace}: {out.stdout}{out.stderr}')
+            subprocess.run(['sysmantic', 'check', '--workspace', str(self.workspace)], capture_output=True, text=True)
+        raise RuntimeError(f'could not reach the Sysmantic server for {self.workspace}: {out.stdout}{out.stderr}')
 
     @staticmethod
     def _alive(url):
@@ -125,8 +125,8 @@ class Sysight:
         return pd.DataFrame(rows)
 
     def check_model(self):
-        """`sysight check` on the workspace, as {'errors', 'warnings', 'infos', 'files'}."""
-        out = subprocess.run(['sysight', 'check', '--workspace', str(self.workspace), '--json'],
+        """`sysmantic check` on the workspace, as {'errors', 'warnings', 'infos', 'files'}."""
+        out = subprocess.run(['sysmantic', 'check', '--workspace', str(self.workspace), '--json'],
                              capture_output=True, text=True)
         try:
             res = json.loads(out.stdout)

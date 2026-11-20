@@ -1,6 +1,6 @@
 name: Publish dashboard
 
-# Validates the SysML model with Sysight, executes the notebooks (which run the SPARQL queries),
+# Validates the SysML model with Sysmantic, executes the notebooks (which run the SPARQL queries),
 # and publishes dashboard/ (the dashboard and the notebook HTML exports) to GitHub Pages.
 on:
   push:
@@ -25,15 +25,15 @@ jobs:
         with:
           python-version: '3.13'
           cache: pip
-      - name: Install Sysight
+      - name: Install Sysmantic
         env:
-          SYSIGHT_VERSION: 0.1.8
+          SYSMANTIC_VERSION: 0.1.8
         run: |
-          curl -fsSL https://github.com/modelware/sysight/releases/latest/download/install.sh | sh
+          curl -fsSL https://github.com/modelware/sysmantic/releases/latest/download/install.sh | sh
           echo "$HOME/.local/bin" >> "$GITHUB_PATH"
       - name: Install Python dependencies
         run: pip install -r requirements.txt
-      - name: Build (sysight check, notebooks, dashboard)
+      - name: Build (sysmantic check, notebooks, dashboard)
         run: python tools/build.py
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3

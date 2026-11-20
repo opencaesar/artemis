@@ -1,7 +1,7 @@
-"""Build the HTML outputs from the SysML model (the maintained source; change it only with Sysight `update`):
+"""Build the HTML outputs from the SysML model (the maintained source; change it only with Sysmantic `update`):
 
-1. sysight check   validate model/sysml; stop on any error or warning
-2. notebooks       execute notebooks/*.ipynb (each runs SPARQL queries from model/sysml/queries through Sysight)
+1. sysmantic check   validate model/sysml; stop on any error or warning
+2. notebooks       execute notebooks/*.ipynb (each runs SPARQL queries from model/sysml/queries through Sysmantic)
                    and export each to dashboard/notebooks/<name>.html; 09_Dashboard also writes the dashboard app
                    with its data (dashboard/index.html + data.js)
 
@@ -23,15 +23,15 @@ ROOT = Path(__file__).resolve().parent.parent
 WORKSPACE = ROOT / 'model' / 'sysml'
 OUT = ROOT / 'dashboard'
 
-print('== Validating the SysML with Sysight', flush=True)
-check = subprocess.run(['sysight', 'check', '--workspace', str(WORKSPACE)], capture_output=True, text=True)
+print('== Validating the SysML with Sysmantic', flush=True)
+check = subprocess.run(['sysmantic', 'check', '--workspace', str(WORKSPACE)], capture_output=True, text=True)
 report = (check.stdout + check.stderr).strip()
-print('\n'.join(l for l in report.splitlines() if not l.startswith('sysight: starting')))
+print('\n'.join(l for l in report.splitlines() if not l.startswith('sysmantic: starting')))
 summary = re.search(r'(\d+) errors, (\d+) warnings', report)
 if check.returncode != 0 or not summary or summary.groups() != ('0', '0'):
-    sys.exit('SysML validation failed (see sysight output above)')
+    sys.exit('SysML validation failed (see sysmantic output above)')
 
-print('\n== Executing the notebooks (each runs SPARQL queries through Sysight)', flush=True)
+print('\n== Executing the notebooks (each runs SPARQL queries through Sysmantic)', flush=True)
 shutil.rmtree(OUT, ignore_errors=True)
 (OUT / 'notebooks').mkdir(parents=True)
 exporter = HTMLExporter(exclude_input=False, exclude_input_prompt=True, exclude_output_prompt=True)

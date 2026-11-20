@@ -1,6 +1,6 @@
 /* Human Exploration Architecture dashboard.
  * Renders only the answers to the model's SPARQL queries (window.ADD_DATA.queries), which notebooks/09_Dashboard.ipynb
- * runs through Sysight against the SysML v2 model. Pages follow the NASA SE Handbook's SE engine.
+ * runs through Sysmantic against the SysML v2 model. Pages follow the NASA SE Handbook's SE engine.
  */
 (() => {
   'use strict';
@@ -220,8 +220,8 @@
       return `<div style="display:grid;gap:8px"><div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap"><strong>${esc(q.title)}</strong>${q.sehb ? `<span class="chip sehb">SEHB ${esc(q.sehb)}</span>` : ''}<span class="chip">${q.rows.length.toLocaleString()} rows</span><span class="chip" style="font-family:var(--mono)">${esc(file)}</span></div>
         <div class="card-desc" style="margin:0">${esc(q.description)}</div>
         <pre class="sparql">${highlight(q.sparql)}</pre>
-        <div class="cmd">cd model/sysml &amp;&amp; sysight query @${esc(file)}</div></div>`; };
-    m.innerHTML = `<div class="modal-head"><h3>SPARQL behind this view</h3><div class="card-desc" style="margin:0">Run by Sysight against the SysML v2 model in <code>model/sysml</code>. The view shows exactly these answers.</div>
+        <div class="cmd">cd model/sysml &amp;&amp; sysmantic query @${esc(file)}</div></div>`; };
+    m.innerHTML = `<div class="modal-head"><h3>SPARQL behind this view</h3><div class="card-desc" style="margin:0">Run by Sysmantic against the SysML v2 model in <code>model/sysml</code>. The view shows exactly these answers.</div>
       <button class="icon-btn close-x" data-close>Close</button></div><div class="modal-body">${names.map(one).join('<hr style="border:0;border-top:1px solid var(--border);width:100%">')}</div>`;
     openOverlay(m);
   }
@@ -337,11 +337,11 @@
   // ---------------------------------------------------------------- Overview
   page({ id: 'overview', group: '', title: 'Overview', icon: 'grid', render(c) {
     const g = h('<div class="grid"></div>'); c.appendChild(g);
-    const sy = D.meta.sysight || {};
+    const sy = D.meta.sysmantic || {};
     const ok = sy.errors === 0 && sy.warnings === 0;
     g.appendChild(h(`<section class="card span-12 hero"><div>
-      <h2>${esc(D.meta.title)}</h2><p>${esc(D.meta.subtitle)}. Every figure on these pages is the answer to a SPARQL query run by Sysight against the validated model.</p>
-      <div class="chips"><span class="chip"><span class="dot" style="background:${ok ? css('--good') : css('--critical')}"></span>Sysight check: ${sy.errors ?? '?'} errors · ${sy.warnings ?? '?'} warnings</span>
+      <h2>${esc(D.meta.title)}</h2><p>${esc(D.meta.subtitle)}. Every figure on these pages is the answer to a SPARQL query run by Sysmantic against the validated model.</p>
+      <div class="chips"><span class="chip"><span class="dot" style="background:${ok ? css('--good') : css('--critical')}"></span>Sysmantic check: ${sy.errors ?? '?'} errors · ${sy.warnings ?? '?'} warnings</span>
       <span class="chip">${sy.files ?? '?'} SysML v2 files</span><span class="chip link" data-nav="#/queries">${Object.keys(D.queries).length} SPARQL queries</span>
       <span class="chip">${R('elements').length.toLocaleString()} elements · ${REL.length.toLocaleString()} relationships</span><span class="chip">Generated ${esc(D.meta.generated)}</span></div></div></section>`));
     const kpi = (label, value, sub, nav, meter) => {
@@ -847,13 +847,13 @@
     intro: 'Requirements management requires bidirectional traceability from needs to allocated elements; configuration and data management require the published artifacts to agree. Each check below is a SPARQL query over the model; source discrepancies are recorded in the model itself.',
     render(c) {
     const g = h('<div class="grid"></div>'); c.appendChild(g);
-    const sy = D.meta.sysight || {};
+    const sy = D.meta.sysmantic || {};
     card(g, { title: 'Model validation', sehb: '6.6', span: 4, query: [],
-      desc: 'The SysML v2 model checked by Sysight for syntax, name resolution and the specification’s rules.',
+      desc: 'The SysML v2 model checked by Sysmantic for syntax, name resolution and the specification’s rules.',
       render(box) {
         const ok = sy.errors === 0 && sy.warnings === 0;
         box.innerHTML = `<div class="chain" style="grid-template-columns:repeat(3,1fr)"><div class="box"><div class="k">Errors</div><div class="v num">${sy.errors ?? '?'}</div></div><div class="box"><div class="k">Warnings</div><div class="v num">${sy.warnings ?? '?'}</div></div><div class="box"><div class="k">Files</div><div class="v num">${sy.files ?? '?'}</div></div></div>
-          <div style="margin-top:12px">${statusHtml(ok ? 100 : 0, ok ? 'The model is valid SysML v2' : 'The model has problems')}</div><div class="cmd" style="margin-top:10px">sysight check --workspace model/sysml</div>`;
+          <div style="margin-top:12px">${statusHtml(ok ? 100 : 0, ok ? 'The model is valid SysML v2' : 'The model has problems')}</div><div class="cmd" style="margin-top:10px">sysmantic check --workspace model/sysml</div>`;
       } });
     card(g, { title: 'Bidirectional traceability checks', sehb: '6.2', span: 8, query: checks.map((x) => x.name),
       desc: 'Every check is its own query in <code>queries/checks</code>. Select a row to see its SPARQL.',
@@ -953,7 +953,7 @@
 
   // ---------------------------------------------------------------- Query library
   page({ id: 'queries', group: 'Tools', title: 'Query Library', icon: 'code',
-    intro: 'Every view in this dashboard is the answer to one of these SPARQL queries, kept with the model in <code>model/sysml/queries</code> and run by Sysight. Run any of them yourself with <code>sysight query @queries/&lt;name&gt;.rq</code> from <code>model/sysml</code>.',
+    intro: 'Every view in this dashboard is the answer to one of these SPARQL queries, kept with the model in <code>model/sysml/queries</code> and run by Sysmantic. Run any of them yourself with <code>sysmantic query @queries/&lt;name&gt;.rq</code> from <code>model/sysml</code>.',
     render(c) {
     const g = h('<div class="grid"></div>'); c.appendChild(g);
     const all = Object.values(D.queries);
@@ -980,9 +980,9 @@
   function buildNav() {
     const groups = [...new Set(PAGES.map((p) => p.group))];
     byId('nav').innerHTML = groups.map((gname) => `<div class="nav-group">${gname ? `<div class="nav-label">${gname}</div>` : ''}${PAGES.filter((p) => p.group === gname).map((p) => `<a href="#/${p.id}" data-page="${p.id}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${ICONS[p.icon] || ''}</svg>${esc(p.title)}${p.sehb ? `<span class="sec">${esc(p.sehb.split(',')[0])}</span>` : ''}</a>`).join('')}</div>`).join('');
-    const sy = D.meta.sysight || {};
+    const sy = D.meta.sysmantic || {};
     const ok = sy.errors === 0 && sy.warnings === 0;
-    byId('sidefoot').innerHTML = `<span class="status-pill"><span class="dot" style="background:${ok ? '#0ca30c' : '#d03b3b'}"></span>SysML ${ok ? 'valid' : 'has problems'} · Sysight</span>
+    byId('sidefoot').innerHTML = `<span class="status-pill"><span class="dot" style="background:${ok ? '#0ca30c' : '#d03b3b'}"></span>SysML ${ok ? 'valid' : 'has problems'} · Sysmantic</span>
       <span>${Object.keys(D.queries).length} SPARQL queries · ${esc(D.meta.generated)}</span>
       <div class="theme-toggle" id="themeToggle"><button data-t="">Auto</button><button data-t="light">Light</button><button data-t="dark">Dark</button></div>
       <a href="notebooks/00_Overview.html" style="color:var(--sidebar-muted)">Analysis notebooks →</a>`;

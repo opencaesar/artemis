@@ -1,7 +1,7 @@
 """Import the ADD volumes and workbooks (docs/) into the layered SysML v2 model (model/sysml).
 
 This is the one-time documents -> SysML step. The SysML model is now the maintained source and is changed only
-with Sysight's `update` tool; rerunning this import overwrites those changes, so it requires --overwrite.
+with Sysmantic's `update` tool; rerunning this import overwrites those changes, so it requires --overwrite.
 
 Layers (see README):
   method     - NASA SE Handbook (SP-2016-6105 Rev2) concepts
@@ -25,7 +25,7 @@ from sysml_writer import write_sysml  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 if '--overwrite' not in sys.argv:
-    sys.exit('import_docs.py regenerates model/sysml from docs/ and discards changes made with Sysight update; rerun with --overwrite')
+    sys.exit('import_docs.py regenerates model/sysml from docs/ and discards changes made with Sysmantic update; rerun with --overwrite')
 DOCS = ROOT / 'docs'
 VOL = {
     '00': DOCS / 'ADD Volume 00 - Foundations.docx',

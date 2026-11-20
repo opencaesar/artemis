@@ -1,7 +1,7 @@
-"""Shared helpers for the analysis notebooks: run the model's SPARQL queries through Sysight, label results,
+"""Shared helpers for the analysis notebooks: run the model's SPARQL queries through Sysmantic, label results,
 and style charts and tables consistently with the dashboard.
 
-Every notebook cell gets its data from a named query in model/sysml/queries (see sysight_client.py).
+Every notebook cell gets its data from a named query in model/sysml/queries (see sysmantic_client.py).
 """
 from functools import lru_cache
 
@@ -10,7 +10,7 @@ import plotly.graph_objects as go
 import plotly.io as pio
 from IPython.display import HTML, Markdown, display
 
-from sysight_client import Sysight
+from sysmantic_client import Sysmantic
 
 # --------------------------------------------------------------------------------------------- style
 SURFACE, INK, INK2, MUTED, GRID, AXIS = '#fcfcfb', '#0b0b0b', '#52514e', '#898781', '#e1e0d9', '#c3c2b7'
@@ -42,11 +42,11 @@ def bar_style(fig):
 
 
 # --------------------------------------------------------------------------------------------- model access
-sy = Sysight()
+sy = Sysmantic()
 
 
 def run(name):
-    """Show the named query's purpose and SPARQL, run it through Sysight, and return the answer."""
+    """Show the named query's purpose and SPARQL, run it through Sysmantic, and return the answer."""
     info = sy.info(name)
     display(Markdown(f"**Query `{name}.rq`**: {info['description']}  \n*SEHB {info['sehb']}*"))
     display(HTML(f"<details><summary style='cursor:pointer;color:{SERIES[0]}'>Show SPARQL</summary>"

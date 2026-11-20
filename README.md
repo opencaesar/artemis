@@ -2,14 +2,14 @@
 
 A SysML v2 model of NASA's Architecture Definition Document (ADD), layered on the NASA Systems Engineering
 Handbook (SEHB, SP-2016-6105 Rev 2). It is explored through SPARQL queries run by
-[Sysight](https://github.com/modelware/sysight), in analysis notebooks and in an interactive dashboard.
+[Sysmantic](https://github.com/modelware/sysmantic), in analysis notebooks and in an interactive dashboard.
 
 The SysML model is the single source of truth: the notebooks and the dashboard show only the answers to
 queries run against it.
 
 ```
-docs/ ──import_docs.py (once)──▶ model/sysml/*.sysml ──sysight check──▶ notebooks/*.ipynb ──▶ dashboard/ (HTML)
-                                  ▲ edited with Sysight update        runs model/sysml/queries/*.rq
+docs/ ──import_docs.py (once)──▶ model/sysml/*.sysml ──sysmantic check──▶ notebooks/*.ipynb ──▶ dashboard/ (HTML)
+                                  ▲ edited with Sysmantic update        runs model/sysml/queries/*.rq
 ```
 
 ## Layout
@@ -18,9 +18,9 @@ docs/ ──import_docs.py (once)──▶ model/sysml/*.sysml ──sysight che
 |---|---|
 | `docs/` | Sources: ADD volumes 00–03, the decomposition and data-gap workbooks |
 | `method/spec/` | The NASA Systems Engineering Handbook (PDF, and Markdown with images) |
-| `model/sysml/` | The model (a Sysight workspace): `method/`, `tailoring/`, `domain/` libraries and `content/` |
+| `model/sysml/` | The model (a Sysmantic workspace): `method/`, `tailoring/`, `domain/` libraries and `content/` |
 | `model/sysml/queries/` | The SPARQL query library: analyses and `checks/` (traceability checks) |
-| `notebooks/` | Analysis notebooks, one per SE process, plus `09_Dashboard` (writes the dashboard); `sysight_client.py` runs queries; `admodel.py` styles results |
+| `notebooks/` | Analysis notebooks, one per SE process, plus `09_Dashboard` (writes the dashboard); `sysmantic_client.py` runs queries; `admodel.py` styles results |
 | `dashboard_src/` | The dashboard app that `09_Dashboard` copies (HTML, CSS, JS, vendored ECharts) |
 | `dashboard/` | Build output: `index.html` (dashboard) and `notebooks/*.html` (notebook exports) |
 | `tools/` | `import_docs.py` (one-time docs → SysML import, with `docx_reader.py`, `sysml_writer.py`) and `build.py` (check → notebooks → HTML) |
@@ -62,37 +62,39 @@ Press **⌘K** to search the model; click any element to open its details.
 
 ## Running
 
-Requires Python 3 and the Sysight CLI (`curl -fsSL https://github.com/modelware/sysight/releases/latest/download/install.sh | sh`).
+Requires Python 3 and the Sysmantic CLI (`curl -fsSL https://github.com/modelware/sysmantic/releases/latest/download/install.sh | sh`).
 
 ```sh
 python3 -m venv .venv
 .venv/bin/pip install -r requirements.txt
-.venv/bin/python tools/build.py      # sysight check → execute notebooks → dashboard/ HTML
+.venv/bin/python tools/build.py      # sysmantic check → execute notebooks → dashboard/ HTML
 open dashboard/index.html
 ```
 
-`build.py` stops if `sysight check` reports any error or warning (warnings include unresolved names).
+`build.py` stops if `sysmantic check` reports any error or warning (warnings include unresolved names).
 To explore interactively, run `.venv/bin/jupyter lab notebooks/`; to run a query yourself,
-`cd model/sysml && sysight query @queries/<name>.rq`.
+`cd model/sysml && sysmantic query @queries/<name>.rq`.
 
-The SysML model is the maintained source: change it only with Sysight's `update` tool (MCP), which edits
+The SysML model is the maintained source: change it only with Sysmantic's `update` tool (MCP), which edits
 the files and reports the diagnostics it added and removed. `tools/import_docs.py --overwrite` re-imports the
 model from `docs/` and discards those changes. Queries (`.rq`) and notebooks (`.ipynb`) are edited directly.
 
-### Sysight for AI agents (MCP)
+### Sysmantic for AI agents (MCP)
 
-`.mcp.json` registers Sysight's MCP server on `model/sysml` for Claude Code. After cloning, install the
-Sysight CLI, open the repo in Claude Code, and approve the `sysight` server when prompted.
+`.mcp.json` registers Sysmantic's MCP server on `model/sysml` for Claude Code: open the repo in Claude
+Code and approve the `sysmantic` server when prompted. It runs `tools/sysmantic-mcp.sh`, which installs the
+Sysmantic CLI first if it is missing (macOS and Linux; on Windows, install it yourself). In VS Code, the
+Sysmantic extension gives its agents the same tools with no setup.
 
 ## Known limitations
 
 - The technology-gap detail spreadsheet (state of the art, targets, priority scores, traces) is not in
   `docs/`; technology gaps carry only rank, bin and title, and their `trl`/`stateOfTheArt` attributes are empty.
 - The ADD defines no interfaces, MOPs, TPMs or technical requirements, so those views are empty by design.
-- Sysight 0.1.8 notes: a dependency's `{ @Meta { … } }` body is dropped silently (hence the package-per-phase
-  encoding); `eval:value` returns strings with their quotes and sequences as text (parsed in `sysight_client.py`).
+- Sysmantic (then Sysight) 0.1.8 notes: a dependency's `{ @Meta { … } }` body is dropped silently (hence the package-per-phase
+  encoding); `eval:value` returns strings with their quotes and sequences as text (parsed in `sysmantic_client.py`).
 
 ## Publishing
 
-`.github/workflows/pages.yml` runs on every push to `main`: it installs Sysight and the Python dependencies,
+`.github/workflows/pages.yml` runs on every push to `main`: it installs Sysmantic and the Python dependencies,
 runs `tools/build.py`, and publishes `dashboard/` (the dashboard and the notebook exports) to GitHub Pages.

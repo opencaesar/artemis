@@ -1,6 +1,6 @@
 """Write the layered model (as built by build_model.py) to SysML v2 textual notation.
 
-The SysML is the model of record: the dashboard and notebooks read it back with SPARQL (through Sysight),
+The SysML is the model of record: the dashboard and notebooks read it back with SPARQL (through Sysmantic),
 so everything they show is encoded here.
 
 Encoding:

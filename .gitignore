@@ -1,6 +1,6 @@
 .venv/
 __pycache__/
 .ipynb_checkpoints/
-.sysight/
+.sysmantic/
 .DS_Store
 dashboard/
