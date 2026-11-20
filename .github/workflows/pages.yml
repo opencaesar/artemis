@@ -27,7 +27,7 @@ jobs:
           cache: pip
       - name: Install Sysmantic
         env:
-          SYSMANTIC_VERSION: 0.1.8
+          SYSMANTIC_VERSION: 0.2.0
         run: |
           curl -fsSL https://github.com/modelware/sysmantic/releases/latest/download/install.sh | sh
           echo "$HOME/.local/bin" >> "$GITHUB_PATH"
