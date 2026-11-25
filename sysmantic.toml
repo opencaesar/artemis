@@ -1,0 +1,3 @@
+# Sysmantic workspace: the repo root, so VS Code, agents, the notebooks and the build share one server.
+# The model is in model/ (its SPARQL queries in model/queries/); these folders hold no SysML.
+exclude = [".venv", "dashboard", "docs", "notebooks", "tools"]

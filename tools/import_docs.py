@@ -1,4 +1,4 @@
-"""Import the ADD volumes and workbooks (docs/) into the layered SysML v2 model (model/sysml).
+"""Import the ADD volumes and workbooks (docs/) into the layered SysML v2 model (model).
 
 This is the one-time documents -> SysML step. The SysML model is now the maintained source and is changed only
 with Sysmantic's `update` tool; rerunning this import overwrites those changes, so it requires --overwrite.
@@ -9,7 +9,7 @@ Layers (see README):
   domain     - space-exploration domain vocabulary
   content    - the ADD content, typed by tailoring kinds
 
-Output: model/sysml/**.sysml in SysML v2 textual notation.
+Output: model/**.sysml in SysML v2 textual notation.
 Usage: .venv/bin/python tools/import_docs.py --overwrite
 """
 import re
@@ -25,7 +25,7 @@ from sysml_writer import write_sysml  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 if '--overwrite' not in sys.argv:
-    sys.exit('import_docs.py regenerates model/sysml from docs/ and discards changes made with Sysmantic update; rerun with --overwrite')
+    sys.exit('import_docs.py regenerates model from docs/ and discards changes made with Sysmantic update; rerun with --overwrite')
 DOCS = ROOT / 'docs'
 VOL = {
     '00': DOCS / 'ADD Volume 00 - Foundations.docx',
@@ -635,7 +635,7 @@ for i, (name, els, ucs) in enumerate(STEPS, 1):
 # Derived checks recorded as issues
 # ---------------------------------------------------------------------------
 # Checks derivable from the model itself (allocation vs. volume phases, missing interfaces, ...) are SPARQL
-# queries in model/sysml/queries; only discrepancies about the sources are recorded here.
+# queries in model/queries; only discrepancies about the sources are recorded here.
 issues.append(('Completeness', 'Characteristics & Needs (Vol 00 methodology) are not captured in the decomposition workbook'))
 issues.append(('Completeness', 'No off-nominal ConOps scenarios are described (SEHB 4.1.1.2.4 expects them)'))
 issues.append(('Completeness', 'The technology gap detail spreadsheet (state of the art, targets, scores, traces) is not in docs/'))
@@ -656,7 +656,7 @@ model = {
     'relations': relations,
     'issues': [{'category': c, 'text': t} for c, t in issues],
 }
-write_sysml(model, ROOT / 'model' / 'sysml')
+write_sysml(model, ROOT / 'model')
 
 counts = defaultdict(int)
 for e in elements.values():

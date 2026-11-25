@@ -1,6 +1,6 @@
 """Run the model's SPARQL queries through Sysmantic and return the answers as pandas DataFrames.
 
-The queries live with the model in model/sysml/queries/*.rq (and queries/checks/*.rq). Each starts with a
+The queries live with the model in model/queries/*.rq (and queries/checks/*.rq). Each starts with a
 header:
 
     # title: Requirements allocation sheet
@@ -14,7 +14,9 @@ Usage:
     sy.info('requirements-allocation-sheet')   # -> {'title', 'sehb', 'description', 'sparql'}
 """
 import json
+import os
 import re
+import shutil
 import subprocess
 import urllib.error
 import urllib.parse
@@ -24,8 +26,44 @@ from pathlib import Path
 import pandas as pd
 
 ROOT = Path(__file__).resolve().parent.parent
-WORKSPACE = ROOT / 'model' / 'sysml'
-QUERIES = WORKSPACE / 'queries'
+WORKSPACE = ROOT  # the Sysmantic workspace (sysmantic.toml); the model is in model/
+MODEL = ROOT / 'model'
+QUERIES = MODEL / 'queries'
+
+EDITOR_EXTENSIONS = ['.vscode', '.vscode-insiders', '.vscode-oss', '.cursor', '.windsurf']
+
+
+def sysmantic_command():
+    """The `sysmantic` command: $SYSMANTIC, else `sysmantic` on the PATH, else the one carried by the newest
+    Sysmantic extension installed in VS Code (or Insiders, VSCodium, Cursor, Windsurf)."""
+    if os.environ.get('SYSMANTIC'):
+        return os.environ['SYSMANTIC']
+    if shutil.which('sysmantic'):
+        return 'sysmantic'
+    exe = 'sysmantic.exe' if os.name == 'nt' else 'sysmantic'
+    found = []
+    for editor in EDITOR_EXTENSIONS:
+        for ext in (Path.home() / editor / 'extensions').glob('modelware.sysmantic-*'):
+            binary = ext / 'bin' / exe
+            if binary.is_file():
+                version = re.match(r'modelware\.sysmantic-(\d+)\.(\d+)\.(\d+)', ext.name)
+                found.append((tuple(map(int, version.groups())) if version else (0, 0, 0), str(binary)))
+    if found:
+        return max(found)[1]
+    raise FileNotFoundError('Sysmantic not found: install the Sysmantic extension in VS Code '
+                            '(https://github.com/modelware/sysmantic#vs-code-extension), or set SYSMANTIC '
+                            'to the sysmantic command')
+
+
+class _Command:
+    """Resolves the sysmantic command when first used, so connecting to a running server needs none."""
+    def __fspath__(self):
+        return sysmantic_command()
+
+    __str__ = __fspath__
+
+
+SYSMANTIC = _Command()
 
 _TUPLE_ITEM = re.compile(r'"((?:[^"\\]|\\.)*)"|([^,\s()][^,()]*)')
 
@@ -67,9 +105,17 @@ class Sysmantic:
 
     # -- server --------------------------------------------------------------------------------------------
     def _server_url(self):
-        """The workspace's server address (`sysmantic inspect`); any sysmantic command starts it on demand."""
+        """The workspace's server address. Reuses a running server for this workspace (such as the one the
+        Sysmantic VS Code extension started), found through its .sysmantic/server.json; otherwise asks
+        `sysmantic inspect`, and starts one with `sysmantic check` if none is running."""
+        try:
+            info = json.loads((self.workspace / '.sysmantic' / 'server.json').read_text())
+            if Path(info['workspace']).resolve() == self.workspace.resolve() and self._alive(info['url']):
+                return info['url']
+        except (OSError, json.JSONDecodeError, KeyError):
+            pass
         for attempt in range(2):
-            out = subprocess.run(['sysmantic', 'inspect', '--workspace', str(self.workspace), '--json'],
+            out = subprocess.run([SYSMANTIC, 'inspect', '--workspace', str(self.workspace), '--json'],
                                  capture_output=True, text=True)
             try:
                 info = json.loads(out.stdout)
@@ -77,7 +123,7 @@ class Sysmantic:
                     return info['url']
             except (json.JSONDecodeError, KeyError):
                 pass
-            subprocess.run(['sysmantic', 'check', '--workspace', str(self.workspace)], capture_output=True, text=True)
+            subprocess.run([SYSMANTIC, 'check', '--workspace', str(self.workspace)], capture_output=True, text=True)
         raise RuntimeError(f'could not reach the Sysmantic server for {self.workspace}: {out.stdout}{out.stderr}')
 
     @staticmethod
@@ -113,7 +159,7 @@ class Sysmantic:
         return pd.DataFrame(rows, columns=cols)
 
     def run(self, name):
-        """Run a named query from model/sysml/queries; returns a DataFrame."""
+        """Run a named query from model/queries; returns a DataFrame."""
         return self.sparql(self.path(name).read_text())
 
     def checks(self):
@@ -125,12 +171,8 @@ class Sysmantic:
         return pd.DataFrame(rows)
 
     def check_model(self):
-        """`sysmantic check` on the workspace, as {'errors', 'warnings', 'infos', 'files'}."""
-        out = subprocess.run(['sysmantic', 'check', '--workspace', str(self.workspace), '--json'],
-                             capture_output=True, text=True)
-        try:
-            res = json.loads(out.stdout)
-            return {'errors': res.get('errors', 0), 'warnings': res.get('warnings', 0),
-                    'infos': res.get('infos', 0), 'files': len(res.get('files', []))}
-        except json.JSONDecodeError:
-            return {'errors': None, 'warnings': None, 'infos': None, 'files': None, 'raw': out.stdout + out.stderr}
+        """The server's diagnostics for the workspace (as `sysmantic check`), as {'errors', 'warnings', 'infos', 'files'}."""
+        with urllib.request.urlopen(f'{self.url}/check', timeout=120) as r:
+            res = json.loads(r.read())
+        return {'errors': res.get('errors', 0), 'warnings': res.get('warnings', 0),
+                'infos': res.get('infos', 0), 'files': len(res.get('files', []))}

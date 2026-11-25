@@ -1,7 +1,7 @@
 """Shared helpers for the analysis notebooks: run the model's SPARQL queries through Sysmantic, label results,
 and style charts and tables consistently with the dashboard.
 
-Every notebook cell gets its data from a named query in model/sysml/queries (see sysmantic_client.py).
+Every notebook cell gets its data from a named query in model/queries (see sysmantic_client.py).
 """
 from functools import lru_cache
 
