@@ -46,7 +46,9 @@ missing query name, but not a renamed column.
 
 ## Publishing
 
-`.github/workflows/pages.yml` runs `build.py` on every push to `main` and publishes `dashboard/` to GitHub Pages.
+`.github/workflows/pages.yml` runs `build.py` on every push to `main` and keeps the built `dashboard/` as a
+downloadable artifact of the run. Publishing it to GitHub Pages is commented out for now, because the repo is
+private; uncomment the lines marked `# Pages` in the workflow to turn it back on.
 
 ## The docs import
 

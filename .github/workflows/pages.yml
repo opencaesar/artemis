@@ -1,7 +1,10 @@
-name: Publish dashboard
+name: Build dashboard
 
 # Validates the SysML model with Sysmantic, executes the notebooks (which run the SPARQL queries),
-# and publishes dashboard/ (the dashboard and the notebook HTML exports) to GitHub Pages.
+# and builds dashboard/ (the dashboard and the notebook HTML exports), on every push to main.
+#
+# Publishing to GitHub Pages is commented out for now: the repo is private and the organization's plan
+# does not allow Pages for private repos. To publish again, uncomment the lines marked "Pages".
 on:
   push:
     branches: [main]
@@ -9,8 +12,8 @@ on:
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
+  # pages: write      # Pages
+  # id-token: write   # Pages
 
 concurrency:
   group: pages
@@ -36,17 +39,22 @@ jobs:
         run: pip install -r tools/requirements.txt
       - name: Build (sysmantic check, notebooks, dashboard)
         run: python tools/build.py
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+      - name: Keep the built dashboard as a downloadable artifact
+        uses: actions/upload-artifact@v4
         with:
+          name: dashboard
           path: dashboard
+      # - uses: actions/configure-pages@v5        # Pages
+      # - uses: actions/upload-pages-artifact@v3  # Pages
+      #   with:                                   # Pages
+      #     path: dashboard                       # Pages
 
-  deploy:
-    needs: build
-    runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
-      - id: deployment
-        uses: actions/deploy-pages@v4
+  # deploy:                                         # Pages
+  #   needs: build                                  # Pages
+  #   runs-on: ubuntu-latest                        # Pages
+  #   environment:                                  # Pages
+  #     name: github-pages                          # Pages
+  #     url: ${{ steps.deployment.outputs.page_url }}  # Pages
+  #   steps:                                        # Pages
+  #     - id: deployment                            # Pages
+  #       uses: actions/deploy-pages@v4             # Pages

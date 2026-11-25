@@ -1,7 +1,7 @@
-# Human Exploration Architecture Model
+# Artemis Architecture Model
 
-A SysML v2 model of NASA's Architecture Definition Document (ADD), organized by the NASA Systems Engineering
-Handbook. Notebooks query the model with SPARQL through [Sysmantic](https://github.com/modelware/sysmantic),
+A SysML v2 model of the Architecture Definition Document (ADD) of NASA's Artemis program, organized by the
+NASA Systems Engineering Handbook. Notebooks query the model with SPARQL through [Sysmantic](https://github.com/modelware/sysmantic),
 and the results are published as HTML.
 
 ```

@@ -28,6 +28,9 @@ traceability checks. Each file starts with `# title:`, `# sehb:` and `# descript
 sysmantic query @model/queries/ngo-hierarchy.rq
 ```
 
+In VS Code, the Sysmantic query panel saves new queries here, as `.vscode/settings.json` sets
+`sysmantic.queriesFolder` to `model/queries`.
+
 The dashboard reads some queries by name, so renaming a query or its columns can break a dashboard card;
 the build fails if a name it reads is missing (see [tools/README.md](../tools/README.md#the-dashboard-app)).
 

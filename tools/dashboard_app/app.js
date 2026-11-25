@@ -1,4 +1,4 @@
-/* Human Exploration Architecture dashboard.
+/* Artemis Architecture dashboard.
  * Renders only the answers to the model's SPARQL queries (window.ADD_DATA.queries in data.js), which
  * notebooks/09_Dashboard.ipynb runs through Sysmantic against the SysML v2 model. tools/build.py copies this app
  * into dashboard/ and fails if a query it reads by name (R('…'), Q('…'), query: '…') is missing from data.js.
@@ -1009,7 +1009,7 @@
     if (p.intro) content.appendChild(h(`<p class="page-intro">${p.intro}</p>`));
     p.render(content, arg);
     document.querySelectorAll('.nav a').forEach((a) => a.classList.toggle('active', a.dataset.page === p.id));
-    document.title = `${p.title} · Human Exploration Architecture`;
+    document.title = `${p.title} · Artemis Architecture`;
     if (lastPage !== p.id) window.scrollTo(0, 0);
     lastPage = p.id;
     byId('sidebar').classList.remove('open');
