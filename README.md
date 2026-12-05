@@ -1,27 +1,23 @@
 # Artemis Architecture Model
 
 A SysML v2 model of the Architecture Definition Document (ADD) of NASA's Artemis program, organized by the
-NASA Systems Engineering Handbook. Notebooks query the model with SPARQL through [Sysmantic](https://github.com/modelware/sysmantic),
-and the results are published as HTML.
+NASA Systems Engineering Handbook. Its documents, one Markdown page per SE process, query the model live
+with SPARQL through [Sysmantic](https://github.com/modelware/sysmantic); the model site shows them with the model.
 
 ```
-docs/ ──▶ model/ (SysML) ──▶ notebooks/ (SPARQL) ──▶ dashboard/ (HTML)
+docs/ ──▶ model/ (SysML) ──▶ Documents/ (pages with SPARQL queries) ──▶ the model site
 ```
 
 ## Quick start
 
-Prerequisites:
-- [VS Code](https://code.visualstudio.com) with the Sysmantic extension. If it isn't installed, follow
-  [Sysmantic's install instructions](https://github.com/modelware/sysmantic#vs-code-extension).
-- Python 3.13
+Prerequisites: [VS Code](https://code.visualstudio.com) with the Sysmantic extension, or the `sysmantic`
+command (see [Sysmantic's install instructions](https://github.com/modelware/sysmantic)).
 
-Open this repo in VS Code, then in its terminal:
+In the repo:
 
 ```sh
-python3 -m venv .venv
-.venv/bin/pip install -r tools/requirements.txt
-.venv/bin/python tools/build.py
-open dashboard/index.html
+sysmantic site     # opens the model site on the documents
+sysmantic check    # validates the model
 ```
 
 ## Where things are
@@ -29,10 +25,9 @@ open dashboard/index.html
 | Folder | What it holds | Details |
 |---|---|---|
 | `docs/` | The source documents: ADD volumes, workbooks, the SE Handbook | [docs/README.md](docs/README.md) |
-| `model/` | The SysML model and its SPARQL queries | [model/README.md](model/README.md) |
-| `notebooks/` | Analysis notebooks, one per SE process | [notebooks/README.md](notebooks/README.md) |
-| `tools/` | The build, the dashboard app, and the one-time docs import | [tools/README.md](tools/README.md) |
-| `dashboard/` | Build output (not committed) | |
+| `model/` | The SysML model | [model/README.md](model/README.md) |
+| `Documents/` | The documents: a page per SE process, and the SPARQL queries pages share | [Documents/README.md](Documents/README.md) |
+| `tools/` | The model check, and the one-time docs import | [tools/README.md](tools/README.md) |
 
 The model is the source of truth. Change it only with Sysmantic's `update` tool; see
 [model/README.md](model/README.md#changing-the-model).

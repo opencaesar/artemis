@@ -1,0 +1,42 @@
+# title: Model health
+# description: Functions allocated to an element in every Moon Base phase they are needed in, SE Handbook concepts the model instantiates, and the source discrepancies recorded.
+# show: tiles
+# label: measure
+# value: value
+# of: of
+SELECT ?measure ?value ?of WHERE {
+  {
+    BIND(1 AS ?n) BIND("Functions allocated wherever needed" AS ?measure)
+    { SELECT (COUNT(DISTINCT ?f) AS ?of) WHERE {
+        ?p kerml:typedBy ?k_p . ?k_p kerml:declaredName "MoonBasePhase" . ?tl_p kerml:ownedMember ?k_p ; kerml:declaredName "ADDTailoring" .
+        ?p kerml:ownedFeature ?d1 . ?d1 a sysml:Perform ; kerml:typedBy ?f .
+        ?f kerml:specializes ?k_f . ?k_f kerml:declaredName "ArchFunction" . ?tl_f kerml:ownedMember ?k_f ; kerml:declaredName "ADDTailoring" . } }
+    { SELECT (COUNT(DISTINCT ?f) AS ?failing) WHERE {
+        ?p kerml:typedBy ?k_p . ?k_p kerml:declaredName "MoonBasePhase" . ?tl_p kerml:ownedMember ?k_p ; kerml:declaredName "ADDTailoring" .
+        ?p kerml:declaredShortName ?phase .
+        ?p kerml:ownedFeature ?d1 . ?d1 a sysml:Perform ; kerml:typedBy ?f .
+        ?f kerml:specializes ?k_f . ?k_f kerml:declaredName "ArchFunction" . ?tl_f kerml:ownedMember ?k_f ; kerml:declaredName "ADDTailoring" .
+        MINUS { SELECT ?f ?phase WHERE {
+          ?pk_da kerml:ownedFeature ?da ; kerml:typedBy/kerml:declaredName "MoonBasePhase" ; kerml:declaredShortName ?phase .
+          ?da a sysml:Allocation ; kerml:ownedEnd ?da_0, ?da_1 . ?da_0 kerml:index 0 ; kerml:references ?f . ?da_1 kerml:index 1 ; kerml:references ?e .
+          ?tl_e kerml:declaredName "ADDTailoring" ; kerml:ownedMember ?k_e . VALUES ?kn_e { "Element" "ElementConfiguration" } ?k_e kerml:declaredName ?kn_e . ?e kerml:specializes ?k_e .
+        } } } }
+    BIND(?of - ?failing AS ?value)
+  } UNION {
+    BIND(2 AS ?n) BIND("SE Handbook concepts instantiated" AS ?measure)
+    { SELECT (COUNT(DISTINCT ?m) AS ?of) (COUNT(DISTINCT ?used) AS ?value) WHERE {
+        ?method kerml:declaredName "SEMethod" ; kerml:ownedMember ?m .
+        ?m kerml:ownedMember ?md . ?md kerml:typedBy/kerml:declaredName "SEProcess" .
+        OPTIONAL {
+          ?tailoring kerml:declaredName "ADDTailoring" ; kerml:ownedMember ?k . ?k kerml:specializes ?m .
+          ?e (kerml:typedBy|kerml:specializes) ?k . FILTER NOT EXISTS { ?_concern sysml:stakeholder ?e }
+          BIND(?m AS ?used)
+        }
+    } }
+  } UNION {
+    BIND(3 AS ?n) BIND("Source discrepancies recorded" AS ?measure)
+    { SELECT (COUNT(DISTINCT ?x) AS ?value) WHERE {
+        ?x kerml:typedBy ?k_x . ?k_x kerml:declaredName "SourceDiscrepancy" . ?tl_x kerml:ownedMember ?k_x ; kerml:declaredName "ADDTailoring" . } }
+  }
+}
+ORDER BY ?n

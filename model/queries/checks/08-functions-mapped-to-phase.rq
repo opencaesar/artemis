@@ -1,7 +1,0 @@
-# title: Functions mapped to a phase
-# sehb: 4.3
-# description: Every function is needed in at least one Moon Base phase.
-SELECT (COUNT(DISTINCT ?x) AS ?total) (COUNT(DISTINCT ?ok) AS ?passing) WHERE {
-  ?x kerml:specializes ?k_x . ?k_x kerml:declaredName "ArchFunction" . ?tl_x kerml:ownedMember ?k_x ; kerml:declaredName "ADDTailoring" .
-  OPTIONAL { ?d kerml:client ?x ; kerml:supplier ?p ; kerml:ownedMember/kerml:typedBy/kerml:declaredName "NeededIn" . ?p kerml:typedBy ?k_p . ?k_p kerml:declaredName "MoonBasePhase" . ?tl_p kerml:ownedMember ?k_p ; kerml:declaredName "ADDTailoring" . BIND(?x AS ?ok) }
-}

@@ -43,9 +43,13 @@ library package ADDTailoring {
         doc /* Action the architecture performs to complete use cases. Source: Decomposition workbook. */
         attribute destinations : ScalarValues::String[0..*];
     }
+    viewpoint def SubArchitectureViewpoint {
+        doc /* The concerns a sub-architecture addresses. */
+    }
     view def SubArchitecture :> View {
         doc /* Tightly coupled group of elements, functions, capabilities. Source: Vol 00 Sub-Architectures. */
         attribute letter : ScalarValues::String[0..1];
+        viewpoint vp : SubArchitectureViewpoint;
     }
     view def FunctionalArea :> View {
         doc /* Functional area within a sub-architecture. Source: Decomposition workbook Key. */
@@ -54,7 +58,7 @@ library package ADDTailoring {
         doc /* Portion of the architecture of increasing complexity. Source: Vol 00 Segments. */
         attribute order : ScalarValues::Integer[0..1];
     }
-    occurrence def MoonBasePhase :> MissionPhase {
+    part def MoonBasePhase :> MissionPhase {
         doc /* Moon Base implementation phase. Source: Vol 02 Moon Base Phases. */
         attribute order : ScalarValues::Integer[0..1];
     }
@@ -79,7 +83,7 @@ library package ADDTailoring {
         doc /* Integrated operational capability area of the Moon Base. Source: Vol 02 Operational Domains. */
         attribute order : ScalarValues::Integer[0..1];
     }
-    requirement def TechnologyGap :> TechnologyNeed {
+    concern def TechnologyGap :> TechnologyNeed {
         doc /* Capability exceeding current state of the art. Source: Vol 00 Technology Gaps. */
         attribute priority : ScalarValues::Integer[0..1];
         attribute bin : ScalarValues::Integer[0..1];

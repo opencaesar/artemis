@@ -1,7 +1,0 @@
-# title: Use cases perform a function
-# sehb: 4.3
-# description: Every use case is decomposed into at least one function.
-SELECT (COUNT(DISTINCT ?x) AS ?total) (COUNT(DISTINCT ?ok) AS ?passing) WHERE {
-  ?x kerml:specializes ?k_x . ?k_x kerml:declaredName "UseCase" . ?tl_x kerml:ownedMember ?k_x ; kerml:declaredName "ADDTailoring" .
-  OPTIONAL { ?d kerml:client ?x ; kerml:supplier ?f ; kerml:ownedMember/kerml:typedBy/kerml:declaredName "Performs" . BIND(?x AS ?ok) }
-}

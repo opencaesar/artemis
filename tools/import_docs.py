@@ -50,8 +50,6 @@ METHOD = {
     'MissionPhase':         ('4.1.1.2.4', 'Stakeholder Expectations Definition', 'Major phase of operations described in the ConOps.'),
     'TechnicalRequirement': ('4.2',       'Technical Requirements Definition',   'Binding "shall" statement derived from expectations.'),
     'KPP':                  ('Glossary',  'Technical Requirements Definition',   'Key Performance Parameter: capability critical to mission success.'),
-    'MOP':                  ('4.2.1.2.5', 'Technical Requirements Definition',   'Measure of Performance derived from an MOE.'),
-    'TPM':                  ('4.2.1.2.5', 'Technical Requirements Definition',   'Technical Performance Measure tracked against planned values.'),
     'Function':             ('4.3.1.2.2', 'Logical Decomposition',               'Action the system performs; has inputs, outputs, and failure modes.'),
     'LogicalElement':       ('4.3.1.2.1', 'Logical Decomposition',               'Functional element of the system architecture.'),
     'View':                 ('4.3.1.2.1', 'Logical Decomposition',               'Cross-cutting perspective on the architecture.'),
@@ -635,7 +633,7 @@ for i, (name, els, ucs) in enumerate(STEPS, 1):
 # Derived checks recorded as issues
 # ---------------------------------------------------------------------------
 # Checks derivable from the model itself (allocation vs. volume phases, missing interfaces, ...) are SPARQL
-# queries in model/queries; only discrepancies about the sources are recorded here.
+# queries in Documents/queries; only discrepancies about the sources are recorded here.
 issues.append(('Completeness', 'Characteristics & Needs (Vol 00 methodology) are not captured in the decomposition workbook'))
 issues.append(('Completeness', 'No off-nominal ConOps scenarios are described (SEHB 4.1.1.2.4 expects them)'))
 issues.append(('Completeness', 'The technology gap detail spreadsheet (state of the art, targets, scores, traces) is not in docs/'))
@@ -656,7 +654,7 @@ model = {
     'relations': relations,
     'issues': [{'category': c, 'text': t} for c, t in issues],
 }
-write_sysml(model, ROOT / 'model')
+collisions = write_sysml(model, ROOT / 'model')
 
 counts = defaultdict(int)
 for e in elements.values():
@@ -667,3 +665,4 @@ for r in relations:
     rc[r['kind']] += 1
 print('relations:', len(relations), dict(rc))
 print('issues:', len(issues))
+print('named by ID (title shared in its namespace):', ', '.join(collisions) or 'none')

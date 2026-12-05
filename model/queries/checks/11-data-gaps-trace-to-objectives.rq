@@ -1,7 +1,0 @@
-# title: Data gaps trace to objectives
-# sehb: 6.2
-# description: Every data gap enables or supports at least one objective.
-SELECT (COUNT(DISTINCT ?x) AS ?total) (COUNT(DISTINCT ?ok) AS ?passing) WHERE {
-  ?x kerml:typedBy ?k_x . ?k_x kerml:declaredName "DataGap" . ?tl_x kerml:ownedMember ?k_x ; kerml:declaredName "ADDTailoring" .
-  OPTIONAL { { ?d kerml:client ?x ; kerml:supplier ?o ; kerml:ownedMember/kerml:typedBy/kerml:declaredName "Enables" . } UNION { ?d6 kerml:client ?x ; kerml:supplier ?o ; kerml:ownedMember/kerml:typedBy/kerml:declaredName "Supports" . } BIND(?x AS ?ok) }
-}

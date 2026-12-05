@@ -1,3 +1,14 @@
-# Sysmantic workspace: the repo root, so VS Code, agents, the notebooks and the build share one server.
-# The model is in model/ (its SPARQL queries in model/queries/); these folders hold no SysML.
-exclude = [".venv", "dashboard", "docs", "notebooks", "tools"]
+# Sysmantic workspace: the repo root, so VS Code, agents, the model site and the model check share one server.
+# The model is in model/; Documents/ holds its documents (pages and the SPARQL queries they share). These folders hold no SysML.
+exclude = [".venv", "docs", "Documents", "tools"]
+
+[site]
+title = "Artemis"
+logo = "Documents/logo.svg"
+subtitle = "NASA's Architecture Definition Document in SysML v2, on the NASA Systems Engineering Handbook"
+pages = "Documents"
+queries = "Documents/queries"
+
+[site.perspectives]   # the method's records, in the perspective whose pattern they are
+"SEMethod::Decision" = "trade-studies"         # alternatives, criteria and rationale
+"SEMethod::Discrepancy" = "analyses"    # found in assessment, followed up to closure

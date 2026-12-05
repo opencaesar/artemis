@@ -1,9 +1,0 @@
-# title: Source discrepancies
-# sehb: 5.3, 6.7
-# description: Discrepancies found in the source documents while building the model, by category.
-SELECT ?id ?category WHERE {
-  ?x kerml:typedBy ?k_x . ?k_x kerml:declaredName "SourceDiscrepancy" . ?tl_x kerml:ownedMember ?k_x ; kerml:declaredName "ADDTailoring" .
-  ?x kerml:declaredName ?id .
-  OPTIONAL { ?x kerml:ownedFeature ?_category . FILTER(eval:name(?_category) = "category") BIND(eval:value(?_category) AS ?category) }
-}
-ORDER BY ?category ?id
