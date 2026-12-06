@@ -1,42 +1,23 @@
-# Overview
+---
+title: Overview
+---
 
-NASA's Architecture Definition Document (ADD) in SysML v2, organized by the NASA Systems Engineering Handbook's SE engine. Every figure on these pages is the answer to a SPARQL query run live against the validated model.
+# Artemis
 
-- System design: [Stakeholder Expectations](./01-stakeholder-expectations.md), [Technical Requirements](./02-technical-requirements.md), [Logical Decomposition](./03-logical-decomposition.md), [Design Solution](./04-design-solution.md)
-- Technical management: [Technical Assessment](./05-technical-assessment.md), [Technical Risk](./06-technical-risk.md), [Decision Analysis](./07-decision-analysis.md), [Traceability & Quality](./08-traceability-quality.md)
+![Artemis](https://upload.wikimedia.org/wikipedia/commons/e/e2/Artemis_program_%28original_with_wordmark%29.svg){width=120 .left}
 
-```query overview-figures
-```
+Artemis is NASA's program to return humans to the Moon and, from there, to prepare for Mars. NASA's
+Architecture Definition Document (ADD) describes the program's architecture: the objectives it serves,
+the use cases and functions that achieve them, the elements that perform those functions in each phase
+of the Moon Base, and the technology and data gaps still to close.
 
-```query overview-health
-```
+These pages present the ADD the way the NASA Systems Engineering Handbook organizes systems engineering, one page per SE process. Their figures and tables come from the architecture as the ADD describes it, from its published volumes and workbooks. Links between elements that the ADD does not state are not part of them: each is listed for review in [Modeling Judgments](./4_Feedback/2-modeling-judgments.md).
 
-```query
-show: tree
-title: Method coverage
-description: Each SE Handbook concept by process, with how many model elements instantiate it and the ADD kinds they belong to. “Not in the ADD” marks a concept the ADD does not supply yet.
-levels: process, concept
-tag: coverage
-sort: none
-numbered: false
-SELECT ?process ?concept ?instances ?coverage WHERE {
-  { SELECT ?process ?section ?concept (GROUP_CONCAT(DISTINCT ?kind; SEPARATOR=", ") AS ?addKinds) (COUNT(DISTINCT ?e) AS ?instances) WHERE {
-      ?method kerml:declaredName "SEMethod" ; kerml:ownedMember ?m .
-      ?m kerml:declaredName ?concept ; kerml:ownedMember ?md .
-      ?md kerml:typedBy/kerml:declaredName "SEProcess" ; kerml:ownedFeature ?pf , ?sf .
-      FILTER(eval:name(?pf) = "process" && eval:name(?sf) = "section")
-      BIND(REPLACE(STR(eval:value(?pf)), "\"", "") AS ?process) BIND(REPLACE(STR(eval:value(?sf)), "\"", "") AS ?section)
-      OPTIONAL {
-        ?tailoring kerml:declaredName "ADDTailoring" ; kerml:ownedMember ?k .
-        ?k kerml:specializes ?m ; kerml:declaredName ?kind .
-        OPTIONAL { ?e (kerml:typedBy|kerml:specializes) ?k FILTER NOT EXISTS { ?_concern sysml:stakeholder ?e } }
-      }
-  } GROUP BY ?process ?section ?concept }
-  VALUES (?process ?step) {
-    ("Stakeholder Expectations Definition" 1) ("Technical Requirements Definition" 2) ("Logical Decomposition" 3) ("Design Solution Definition" 4)
-    ("Interface Management" 12) ("Technical Risk Management" 13) ("Configuration Management" 14) ("Technical Assessment" 16) ("Decision Analysis" 17)
-  }
-  BIND(IF(?instances > 0, CONCAT(STR(?instances), IF(?instances = 1, " instance of ", " instances of "), ?addKinds), "Not in the ADD") AS ?coverage)
-}
-ORDER BY ?step ?section
-```
+## Reading the site
+
+- **Documents**, these pages, one per SE process.
+- **Kinds** lists every element of the architecture by kind: stakeholders, concerns, requirements, use cases, actions, parts, views and more.
+- **Patterns** shows how they connect: requirements and what satisfies them, actions and the parts they are allocated to, parts and what they are made of.
+- **Namespaces** lists the elements as they are organized.
+
+Choose any element to see what it relates to, its diagrams and its definition. Search finds any element by name (⌘K or Ctrl K).

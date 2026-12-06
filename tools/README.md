@@ -4,6 +4,8 @@
 |---|---|
 | `build.py` | Validates the model: `sysmantic check`, failing on any error or warning |
 | `import_docs.py` | One-time import of `docs/` into the model, with `docx_reader.py` and `sysml_writer.py` |
+| `extracted/` | Records read from the sources' lists and prose, written into the model by `extracted_writer.py` (see [extracted/README.md](extracted/README.md)) |
+| `verify_extracted.py` | Checks every record's quote against `docs/` |
 | `requirements.txt` | Python packages for the docs import |
 
 ## The model check
@@ -25,4 +27,11 @@ packages in `requirements.txt`:
 python3 -m venv .venv
 .venv/bin/pip install -r tools/requirements.txt
 .venv/bin/python tools/import_docs.py --overwrite
+```
+
+The import reads the sources' tables with a script, and adds the records in `extracted/`, which were read
+from the sources' lists and prose. Check those records against the documents with:
+
+```sh
+.venv/bin/python tools/verify_extracted.py
 ```

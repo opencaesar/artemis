@@ -1,11 +1,11 @@
 # Technical Requirements
 
-The Handbook turns stakeholder expectations into measures: measures of effectiveness (MOEs), the measures of performance (MOPs) derived from them, and the technical performance measures (TPMs) tracked against them. The ADD is a pre-formulation architecture: it states MOEs as success criteria and key performance parameters as sentences; the model reads the quantities in those sentences as measures of performance: attributes of the element class the KPP's operational domain points to, which the KPP has as its subject and constrains. The ADD ties KPPs to domains, not elements, so each subject is an inference. TPMs and "shall" requirements are left to programs.
+The Handbook turns stakeholder expectations into measures: measures of effectiveness (MOEs), the measures of performance (MOPs) derived from them, and the technical performance measures (TPMs) tracked against them. The ADD is a pre-formulation architecture: it states MOEs as success criteria and key performance parameters as sentences. The quantities in those sentences are read here as measures of performance: attributes of the element class the KPP's operational domain points to, which the KPP has as its subject and constrains. The ADD ties KPPs to domains, not elements, so each subject is an inference. TPMs and "shall" requirements are left to programs.
 
 ```query
 show: tiles
 title: Measures chain: MOE → KPP → MOP → requirement
-description: How far down the Handbook’s measures chain the model goes. A zero is a level the ADD does not define.
+description: How far down the Handbook’s measures chain the ADD goes. A zero is a level the ADD does not define.
 label: measure
 value: instances
 SELECT ?measure ?instances WHERE {
@@ -15,8 +15,8 @@ SELECT ?measure ?instances WHERE {
       ?e kerml:typedBy ?k . ?k kerml:declaredName "DomainKPP" . } }
   UNION { SELECT ("MOPs: the quantities the KPPs state" AS ?measure) (3 AS ?n) (COUNT(DISTINCT ?e) AS ?instances) WHERE {
       ?e kerml:ownedMember ?_m . ?_m kerml:typedBy ?t . ?t kerml:declaredName "MeasureOfPerformance" . } }
-  UNION { SELECT ("Requirements: “shall” statements, derived by programs" AS ?measure) (4 AS ?n) (COUNT(DISTINCT ?e) AS ?instances) WHERE {
-      OPTIONAL { ?e kerml:typedBy ?k . ?k kerml:declaredName "TechnicalRequirement" . } } }
+  UNION { SELECT ("Requirements: “shall” statements" AS ?measure) (4 AS ?n) (COUNT(DISTINCT ?e) AS ?instances) WHERE {
+      OPTIONAL { ?e kerml:typedBy/kerml:specializes* ?k . ?k kerml:declaredName "TechnicalRequirement" . } } }
 }
 ORDER BY ?n
 ```
@@ -39,4 +39,17 @@ SELECT ?domain ?phase ?kpp ?parameter WHERE {
   OPTIONAL { ?k kerml:declaredName ?parameter ; kerml:declaredShortName ?_t_id . FILTER(?parameter != ?_t_id) }
 }
 ORDER BY ?order ?phase
+```
+
+## Requirements the decisions state
+
+```query
+title: Requirements from architecture decisions
+description: Requirements and baselines stated by the Mars architecture definition tasks, with the task that states each.
+SELECT ?requirement ?statedBy ?statement WHERE {
+  ?r kerml:typedBy/kerml:declaredName "MissionRequirement" ; kerml:declaredShortName ?requirement .
+  OPTIONAL { ?dep kerml:supplier ?r ; kerml:client ?md . ?md kerml:typedBy/kerml:declaredName "DefinitionTask" ; kerml:declaredShortName ?statedBy }
+  OPTIONAL { ?r kerml:ownedMember ?d . ?d a kerml:Doc ; kerml:body ?statement }
+}
+ORDER BY ?requirement
 ```

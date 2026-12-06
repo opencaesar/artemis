@@ -1,0 +1,2421 @@
+{
+  "records": [
+    {
+      "id": "M-ARTEMIS-I",
+      "name": "Artemis I",
+      "kind": "Mission",
+      "doc": "The first success of the Artemis campaign, in 2022: tested uncrewed transportation to and from cislunar space, supporting ground infrastructure, communications and tracking system, and more. Initial Artemis missions tested the Space Launch System rocket, Orion spacecraft, Exploration Ground Systems, and supporting mission systems.",
+      "order": 1,
+      "attributes": {
+        "year": 2022,
+        "crewed": false
+      },
+      "links": [
+        {
+          "rel": "uses",
+          "to": "SLS",
+          "stated": true,
+          "note": "Initial Artemis missions tested the Space Launch System rocket"
+        },
+        {
+          "rel": "uses",
+          "to": "ORION",
+          "stated": true,
+          "note": "Initial Artemis missions tested the Orion spacecraft"
+        },
+        {
+          "rel": "uses",
+          "to": "EGS",
+          "stated": true,
+          "note": "Initial Artemis missions tested Exploration Ground Systems"
+        },
+        {
+          "rel": "uses",
+          "to": "SCAN",
+          "stated": false,
+          "note": "tested communications and tracking system"
+        }
+      ],
+      "source": {
+        "document": "ADD Volume 01 - Artemis",
+        "section": "Artemis Objectives > Artemis Missions",
+        "quote": "its first success in 2022 with the Artemis I mission, which tested uncrewed transportation to and from cislunar space"
+      }
+    },
+    {
+      "id": "M-ARTEMIS-II",
+      "name": "Artemis II",
+      "kind": "Mission",
+      "doc": "Transported crew to and from cislunar space, sending humans around the Moon for the first time since Apollo.",
+      "order": 2,
+      "attributes": {
+        "crewed": true
+      },
+      "links": [],
+      "source": {
+        "document": "ADD Volume 01 - Artemis",
+        "section": "Artemis Objectives > Artemis Missions",
+        "quote": "Artemis II transported crew to and from cislunar space, sending humans around the Moon for the first time since Apollo."
+      }
+    },
+    {
+      "id": "M-LEO-RENDEZVOUS",
+      "name": "Rendezvous and docking of test landers and Orion in low Earth orbit",
+      "kind": "Mission",
+      "doc": "A future mission type that will demonstrate rendezvous and docking of test landers and Orion in low Earth orbit.",
+      "order": 3,
+      "links": [
+        {
+          "rel": "uses",
+          "to": "ORION",
+          "stated": true
+        },
+        {
+          "rel": "uses",
+          "to": "HLS",
+          "stated": false,
+          "note": "the text says test landers"
+        }
+      ],
+      "source": {
+        "document": "ADD Volume 01 - Artemis",
+        "section": "Artemis Objectives > Artemis Missions",
+        "quote": "Future missions will demonstrate rendezvous and docking of test landers and Orion in low Earth orbit"
+      }
+    },
+    {
+      "id": "M-HLS-UNCREWED-DEMO",
+      "name": "Uncrewed demonstration of human landing systems",
+      "kind": "Mission",
+      "doc": "A future mission type that will demonstrate human landing systems uncrewed.",
+      "order": 4,
+      "attributes": {
+        "crewed": false
+      },
+      "links": [
+        {
+          "rel": "uses",
+          "to": "HLS",
+          "stated": true
+        }
+      ],
+      "source": {
+        "document": "ADD Volume 01 - Artemis",
+        "section": "Artemis Objectives > Artemis Missions",
+        "quote": "uncrewed demonstrations of human landing systems"
+      }
+    },
+    {
+      "id": "M-CREWED-LANDING",
+      "name": "Crewed lunar landing and return to cislunar space",
+      "kind": "Mission",
+      "doc": "A future mission type landing humans on the Moon (TH-2) and returning them to cislunar space; the Artemis campaign will land humans on the Moon, including at the Moon Base, as well as other potential destinations on the lunar surface. Future missions will test integrated operations between Orion, the Human Landing System and the Exploration Extravehicular Activity Systems, then use the combination to land humans on and explore the lunar surface. The nominal Artemis mission launches four crewmembers aboard Orion atop SLS; two descend in the Human Landing System to a South Pole site while two remain aboard Orion in lunar orbit; Exploration Ground Systems recovers crew, samples and the Orion crew module after splashdown.",
+      "order": 5,
+      "attributes": {
+        "crewed": true,
+        "crewSize": 4,
+        "surfaceCrew": 2
+      },
+      "links": [
+        {
+          "rel": "uses",
+          "to": "SLS",
+          "stated": true
+        },
+        {
+          "rel": "uses",
+          "to": "ORION",
+          "stated": true
+        },
+        {
+          "rel": "uses",
+          "to": "HLS",
+          "stated": true
+        },
+        {
+          "rel": "uses",
+          "to": "XEVAS",
+          "stated": true
+        },
+        {
+          "rel": "uses",
+          "to": "EGS",
+          "stated": true
+        },
+        {
+          "rel": "about",
+          "to": "CONOPS-ARTEMIS",
+          "stated": true,
+          "note": "the nominal Artemis mission scenario of this mission type"
+        },
+        {
+          "rel": "about",
+          "to": "TH-02 L",
+          "stated": false,
+          "note": "the text cites TH-2, presumably objective TH-02 L"
+        }
+      ],
+      "source": {
+        "document": "ADD Volume 01 - Artemis",
+        "section": "Artemis Objectives > Artemis Missions",
+        "quote": "landing humans on the Moon (TH-2) and returning them to cislunar space"
+      }
+    },
+    {
+      "id": "M-SURFACE-EVA",
+      "name": "Realization of a surface EVA capability",
+      "kind": "Mission",
+      "doc": "Future missions will realize a surface extravehicular activity (EVA) capability.",
+      "order": 6,
+      "attributes": {
+        "crewed": true
+      },
+      "links": [
+        {
+          "rel": "uses",
+          "to": "XEVAS",
+          "stated": false
+        }
+      ],
+      "source": {
+        "document": "ADD Volume 01 - Artemis",
+        "section": "Artemis Objectives > Artemis Missions",
+        "quote": "realizing a surface extravehicular activity (EVA) capability"
+      }
+    },
+    {
+      "id": "M-UNCREWED-CARGO",
+      "name": "Uncrewed payload and cargo delivery",
+      "kind": "Mission",
+      "doc": "A future mission type delivering payloads and cargo uncrewed. The crewed transport section names the Human-Class Delivery Lander as the uncrewed element that transports cargo and lunar surface elements to the lunar surface.",
+      "order": 7,
+      "attributes": {
+        "crewed": false
+      },
+      "links": [
+        {
+          "rel": "uses",
+          "to": "HDL",
+          "stated": false
+        }
+      ],
+      "source": {
+        "document": "ADD Volume 01 - Artemis",
+        "section": "Artemis Objectives > Artemis Missions",
+        "quote": "and uncrewed payload and cargo delivery"
+      }
+    },
+    {
+      "id": "M-EXTENDED",
+      "name": "Extended Artemis missions using Moon Base infrastructure",
+      "kind": "Mission",
+      "doc": "Future missions can extend surface stay durations and crew complements as the campaign evolves. As Moon Base infrastructure is emplaced, Artemis crewmembers will be able to use habitation and mobility systems and supporting services like expanded communications, logistics and power to explore farther and more rigorously.",
+      "order": 8,
+      "attributes": {
+        "crewed": true
+      },
+      "source": {
+        "document": "ADD Volume 01 - Artemis",
+        "section": "Target State > Operational Vision",
+        "quote": "Future missions can extend surface stay durations and crew complements as the Artemis campaign evolves"
+      }
+    },
+    {
+      "id": "TS-ARTEMIS",
+      "name": "Annual crewed landings at the lunar South Pole",
+      "kind": "TargetState",
+      "doc": "An objective of the Artemis program is to enable a minimum of annual crewed landings or more frequently on the lunar surface in the lunar South Pole Region, enabled once all Artemis elements have successfully completed flight testing. Once Artemis elements routinely transport crew, crewmembers will utilize Moon Base infrastructure, enabling extended mission durations and increasing utilization returns.",
+      "attributes": {
+        "crewedLandingsPerYear": {
+          "value": 1,
+          "op": ">="
+        },
+        "location": "lunar South Pole Region"
+      },
+      "links": [
+        {
+          "rel": "uses",
+          "to": "ORION",
+          "stated": false
+        },
+        {
+          "rel": "uses",
+          "to": "HLS",
+          "stated": false
+        },
+        {
+          "rel": "uses",
+          "to": "SLS",
+          "stated": false
+        }
+      ],
+      "source": {
+        "document": "ADD Volume 01 - Artemis",
+        "section": "Target State",
+        "quote": "enable a minimum of annual crewed landings or more frequently on the lunar surface in the lunar South Pole Region"
+      }
+    },
+    {
+      "id": "MO-INTEGRATED-OPS",
+      "name": "Develop competence in integrated operations",
+      "kind": "MissionObjective",
+      "doc": "A key objective of Artemis is developing competence, experience, and expertise in integrated operations in space and on the lunar surface, including operations by multiple commercial providers and international partners. Future missions will test integrated operations between Orion, the Human Landing System and the Exploration Extravehicular Activity Systems.",
+      "order": 1,
+      "links": [
+        {
+          "rel": "about",
+          "to": "ORION",
+          "stated": true,
+          "note": "integrated operations tested between these elements"
+        },
+        {
+          "rel": "about",
+          "to": "HLS",
+          "stated": true,
+          "note": "integrated operations tested between these elements"
+        },
+        {
+          "rel": "about",
+          "to": "XEVAS",
+          "stated": true,
+          "note": "integrated operations tested between these elements"
+        }
+      ],
+      "source": {
+        "document": "ADD Volume 01 - Artemis",
+        "section": "Artemis Objectives > Integrated Operations",
+        "quote": "A key objective of Artemis is developing competence, experience, and expertise in integrated operations in space and on the lunar surface"
+      }
+    },
+    {
+      "id": "MO-HUMAN-RATING",
+      "name": "Human ratings and human-centered design across the architecture",
+      "kind": "MissionObjective",
+      "doc": "Artemis elements require human ratings and human-centered design across the entire architecture. Training, mission planning, safety and comfort, and general crew wellbeing are paramount to all crewed missions.",
+      "order": 2,
+      "source": {
+        "document": "ADD Volume 01 - Artemis",
+        "section": "Artemis Objectives > Human Systems",
+        "quote": "Artemis elements require human ratings and human-centered design across the entire architecture."
+      }
+    },
+    {
+      "id": "MO-HUMAN-HEALTH",
+      "name": "Advance human health and performance research",
+      "kind": "MissionObjective",
+      "doc": "Artemis is advancing human health and performance research, exploring how humans live and work in space and how the human body reacts to the deep space and lunar surface environments; essential for an enduring presence at the Moon Base and paving the way to Mars.",
+      "order": 3,
+      "links": [
+        {
+          "rel": "refine",
+          "to": "HBS",
+          "stated": false
+        }
+      ],
+      "source": {
+        "document": "ADD Volume 01 - Artemis",
+        "section": "Artemis Objectives > Human Systems",
+        "quote": "Artemis is also advancing cutting-edge human health and performance research"
+      }
+    },
+    {
+      "id": "MO-SCI-SOUTH-POLE",
+      "name": "Understand chronology composition and structure of the South Pole region",
+      "kind": "MissionObjective",
+      "doc": "Initial Artemis mission objective: exploring the lunar South Pole region to understand chronology, composition, and structure of this region of the Moon.",
+      "order": 4,
+      "links": [
+        {
+          "rel": "refine",
+          "to": "LPS",
+          "stated": false
+        }
+      ],
+      "source": {
+        "document": "ADD Volume 01 - Artemis",
+        "section": "Artemis Objectives > Lunar and Planetary Science",
+        "quote": "exploring the lunar South Pole region to understand chronology, composition, and structure of this region of the Moon"
+      }
+    },
+    {
+      "id": "MO-SCI-PSR-VOLATILES",
+      "name": "Understand volatiles and environment of shallow PSRs",
+      "kind": "MissionObjective",
+      "doc": "Initial Artemis mission objective: understanding volatile composition and the environment of shallow permanently shadowed regions near the lunar South Pole.",
+      "order": 5,
+      "links": [
+        {
+          "rel": "refine",
+          "to": "LPS",
+          "stated": false
+        }
+      ],
+      "source": {
+        "document": "ADD Volume 01 - Artemis",
+        "section": "Artemis Objectives > Lunar and Planetary Science",
+        "quote": "understanding volatile composition and the environment of shallow permanently shadowed regions near the lunar South Pole"
+      }
+    },
+    {
+      "id": "MO-SCI-SUN-HISTORY",
+      "name": "Assess the history of the Sun preserved in lunar regolith",
+      "kind": "MissionObjective",
+      "doc": "Initial Artemis mission objective: assessing the history of the Sun as preserved in lunar regolith.",
+      "order": 6,
+      "links": [
+        {
+          "rel": "refine",
+          "to": "HS",
+          "stated": false
+        }
+      ],
+      "source": {
+        "document": "ADD Volume 01 - Artemis",
+        "section": "Artemis Objectives > Lunar and Planetary Science",
+        "quote": "assessing the history of the Sun as preserved in lunar regolith"
+      }
+    },
+    {
+      "id": "MO-SCI-SPACE-WEATHER",
+      "name": "Characterize space weather dynamics for future forecasting",
+      "kind": "MissionObjective",
+      "doc": "Initial Artemis mission objective: characterizing space weather dynamics to enable future forecasting capabilities.",
+      "order": 7,
+      "links": [
+        {
+          "rel": "refine",
+          "to": "HS",
+          "stated": false
+        }
+      ],
+      "source": {
+        "document": "ADD Volume 01 - Artemis",
+        "section": "Artemis Objectives > Lunar and Planetary Science",
+        "quote": "characterizing space weather dynamics to enable future forecasting capabilities"
+      }
+    },
+    {
+      "id": "MO-SCI-PARTIAL-GRAVITY",
+      "name": "Characterize biological and human responses to partial gravity",
+      "kind": "MissionObjective",
+      "doc": "Initial Artemis mission objective: characterizing plant, model organism/systems, and human physiological responses in partial-gravity environments.",
+      "order": 8,
+      "links": [
+        {
+          "rel": "refine",
+          "to": "HBS",
+          "stated": false
+        }
+      ],
+      "source": {
+        "document": "ADD Volume 01 - Artemis",
+        "section": "Artemis Objectives > Lunar and Planetary Science",
+        "quote": "characterizing plant, model organism/systems, and human physiological responses in partial-gravity environments"
+      }
+    },
+    {
+      "id": "SS-LCRNS-INITIAL",
+      "name": "LCRNS initial service",
+      "kind": "ServiceSnapshot",
+      "doc": "Initially, LCRNS will cover a service volume from 80° S to the South Pole of the Moon and up to 125 km altitude. One bidirectional S-band link, one simultaneous Ka-band return link, and a broadcast Augmented Forward Signal will support C&PNT services.",
+      "order": 1,
+      "attributes": {
+        "coverageLatitude": {
+          "value": 80,
+          "unit": "deg",
+          "op": ">="
+        },
+        "coverageHemisphere": "south (80° S to the South Pole)",
+        "altitude": {
+          "value": 125,
+          "unit": "km",
+          "op": "<="
+        },
+        "sBandBidirectionalLinks": 1,
+        "kaBandReturnLinks": 1,
+        "augmentedForwardSignal": "broadcast"
+      },
+      "links": [
+        {
+          "rel": "about",
+          "to": "LCRNS",
+          "stated": true,
+          "note": "service level of this element at its initial stage"
+        }
+      ],
+      "source": {
+        "document": "ADD Volume 01 - Artemis",
+        "section": "Elements and Assets > Communications and PNT > Networks Evolution",
+        "quote": "Initially, LCRNS will cover a service volume from 80° S to the South Pole of the Moon and up to 125 km altitude."
+      }
+    },
+    {
+      "id": "SS-LCRNS-EXPANDED",
+      "name": "LCRNS expanded service",
+      "kind": "ServiceSnapshot",
+      "doc": "As exploration progresses, LCRNS service will expand its service volume to 75° S and up to 200 km and include two bidirectional, simultaneous S-band and Ka-band links, as well as multiple Augmented Forward Signal links.",
+      "order": 2,
+      "attributes": {
+        "coverageLatitude": {
+          "value": 75,
+          "unit": "deg",
+          "op": ">="
+        },
+        "coverageHemisphere": "south (75° S to the South Pole)",
+        "altitude": {
+          "value": 200,
+          "unit": "km",
+          "op": "<="
+        },
+        "sBandKaBandBidirectionalLinks": 2,
+        "augmentedForwardSignal": "multiple links"
+      },
+      "links": [
+        {
+          "rel": "about",
+          "to": "LCRNS",
+          "stated": true,
+          "note": "service level of this element as exploration progresses"
+        }
+      ],
+      "source": {
+        "document": "ADD Volume 01 - Artemis",
+        "section": "Elements and Assets > Communications and PNT > Networks Evolution",
+        "quote": "LCRNS service will expand its service volume to 75° S and up to 200 km and include two bidirectional, simultaneous S-band and Ka-band links"
+      }
+    },
+    {
+      "id": "SS-SURFACE-COMMS-LEGACY",
+      "name": "Surface-to-surface communications on legacy systems",
+      "kind": "ServiceSnapshot",
+      "doc": "Surface-to-surface communications may initially rely on legacy systems (e.g., ultra-high frequency and Wi-Fi).",
+      "order": 1,
+      "attributes": {
+        "technology": "UHF and Wi-Fi"
+      },
+      "links": [
+        {
+          "rel": "about",
+          "to": "EC-CPNT",
+          "stated": false,
+          "note": "surface-to-surface communications service of the C&PNT class"
+        }
+      ],
+      "source": {
+        "document": "ADD Volume 01 - Artemis",
+        "section": "Elements and Assets > Communications and PNT > Networks Evolution",
+        "quote": "Surface-to-surface communications may initially rely on legacy systems (e.g., ultra-high frequency and Wi-Fi)."
+      }
+    },
+    {
+      "id": "SS-SURFACE-COMMS-3GPP",
+      "name": "Surface-to-surface communications on terrestrial standards",
+      "kind": "ServiceSnapshot",
+      "doc": "NASA is leveraging terrestrial standards (e.g., 3GPP/5G) to increase mobility, positioning, and system capacity as Artemis missions continue.",
+      "order": 2,
+      "attributes": {
+        "technology": "3GPP/5G"
+      },
+      "links": [
+        {
+          "rel": "about",
+          "to": "EC-CPNT",
+          "stated": false,
+          "note": "surface-to-surface communications service of the C&PNT class"
+        },
+        {
+          "rel": "about",
+          "to": "IS-3GPP",
+          "stated": true,
+          "note": "standard used"
+        }
+      ],
+      "source": {
+        "document": "ADD Volume 01 - Artemis",
+        "section": "Elements and Assets > Communications and PNT > Networks Evolution",
+        "quote": "NASA is leveraging terrestrial standards (e.g., 3GPP/5G) to increase mobility, positioning, and system capacity"
+      }
+    },
+    {
+      "id": "SS-NSN",
+      "name": "Near Space Network service reach",
+      "kind": "ServiceSnapshot",
+      "doc": "The Near Space Network, a SCaN subnet, comprises geographically distributed ground stations and space relay assets operated by NASA and government, industry and international partners, and provides services out to two million kilometers from Earth. Through the commercial services contract it is contracting commercial providers for cislunar C&PNT; its LCRNS project validates commercial lunar relay services.",
+      "attributes": {
+        "serviceRange": {
+          "value": 2000000,
+          "unit": "km",
+          "op": "<="
+        }
+      },
+      "links": [
+        {
+          "rel": "about",
+          "to": "SCAN",
+          "stated": true,
+          "note": "subnet of SCaN"
+        },
+        {
+          "rel": "about",
+          "to": "LCRNS",
+          "stated": true,
+          "note": "NSN project"
+        }
+      ],
+      "source": {
+        "document": "ADD Volume 01 - Artemis",
+        "section": "Elements and Assets > Communications and PNT > Networks Overview",
+        "quote": "The Near Space Network provides services out to two million kilometers from Earth"
+      }
+    },
+    {
+      "id": "SS-DSN",
+      "name": "Deep Space Network ground sites",
+      "kind": "ServiceSnapshot",
+      "doc": "The Deep Space Network, a SCaN subnet, comprises three facilities around the globe approximately 120 degrees apart in longitude (Goldstone California; Madrid Spain; Canberra Australia) with large diameter antennas supporting missions throughout the solar system including at the Moon and Mars. It supports the Mars Communications Relay Network and will support the first human missions to Mars.",
+      "attributes": {
+        "groundSites": 3,
+        "siteLongitudeSpacing": {
+          "value": 120,
+          "unit": "deg"
+        }
+      },
+      "links": [
+        {
+          "rel": "about",
+          "to": "SCAN",
+          "stated": true,
+          "note": "subnet of SCaN"
+        }
+      ],
+      "source": {
+        "document": "ADD Volume 01 - Artemis",
+        "section": "Elements and Assets > Communications and PNT > Networks Overview",
+        "quote": "The Deep Space Network comprises three facilities around the globe, approximately 120 degrees apart in longitude."
+      }
+    },
+    {
+      "id": "N-PNT-USER-SIDE",
+      "name": "PNT providers and user-side capabilities",
+      "kind": "Note",
+      "doc": "PNT capabilities comprise direct-with-Earth and space relay assets as radionavigation sources. User-side capabilities include onboard sensors and systems that collect, process and filter navigation data: optical sensors (cameras, lidar payloads), solar compasses, and inertial measurement units.",
+      "links": [
+        {
+          "rel": "about",
+          "to": "EC-CPNT",
+          "stated": false,
+          "note": "PNT capabilities of the C&PNT class"
+        }
+      ],
+      "source": {
+        "document": "ADD Volume 01 - Artemis",
+        "section": "Elements and Assets > Communications and PNT > Networks Evolution",
+        "quote": "User-side capabilities include onboard sensors and systems that collect, process, and filter navigation data."
+      }
+    },
+    {
+      "id": "IS-LUNANET",
+      "name": "LunaNet Interoperability Specification",
+      "kind": "InterfaceStandard",
+      "doc": "LunaNet is an internationally coordinated framework for lunar C&PNT service interoperability extensible to Mars and beyond: a set of cooperating networks serving users in transit to, around and on the Moon. The specification is a structure of mutually agreed-upon standards, protocols and interface requirements. It also provides implementation support for NASA's spectrum plans.",
+      "attributes": {
+        "url": "https://www.nasa.gov/directorates/somd/space-communications-navigation-program/lunanet-interoperability-specification/"
+      },
+      "links": [
+        {
+          "rel": "about",
+          "to": "LCRNS",
+          "stated": false,
+          "note": "lunar C&PNT services interoperate under it"
+        }
+      ],
+      "source": {
+        "document": "ADD Volume 01 - Artemis",
+        "section": "Elements and Assets > Communications and PNT > Interoperability Considerations",
+        "quote": "The LunaNet Interoperability Specification is a structure of mutually agreed-upon standards, protocols, and interface requirements"
+      }
+    },
+    {
+      "id": "IS-ICSIS",
+      "name": "International Communications System Interoperability Standard",
+      "kind": "InterfaceStandard",
+      "doc": "Enables collaborative operations for the user community. NASA's current spectrum plans, developed in coordination with the International Telecommunications Union and the Space Frequency Coordination Group, are documented in it. Industry standards that deviate from its protocols may be implemented if the result is a more robust, industry-proven telecommunications approach.",
+      "attributes": {
+        "url": "https://ntrs.nasa.gov/citations/20240016079"
+      },
+      "source": {
+        "document": "ADD Volume 01 - Artemis",
+        "section": "Elements and Assets > Communications and PNT > Interoperability Considerations",
+        "quote": "the International Communications System Interoperability Standard enables collaborative operations for the user community"
+      }
+    },
+    {
+      "id": "IS-CCSDS",
+      "name": "Consultative Committee for Space Data Systems standards",
+      "kind": "InterfaceStandard",
+      "doc": "The Consultative Committee for Space Data Systems provides implementation support for NASA's spectrum plans, alongside the International Communication System Interoperability Standards and the LunaNet Interoperability Standard.",
+      "source": {
+        "document": "ADD Volume 01 - Artemis",
+        "section": "Elements and Assets > Communications and PNT > Interoperability Considerations",
+        "quote": "Implementation support for these plans come from the Consultative Committee for Space Data Systems"
+      }
+    },
+    {
+      "id": "IS-IDSS",
+      "name": "International Deep Space Standards",
+      "kind": "InterfaceStandard",
+      "doc": "Listed as a reference for C&PNT interoperability.",
+      "attributes": {
+        "url": "https://www.nasa.gov/international-deep-space-standards/"
+      },
+      "source": {
+        "document": "ADD Volume 01 - Artemis",
+        "section": "Elements and Assets > Communications and PNT > Interoperability Considerations",
+        "quote": "International Deep Space Standards"
+      }
+    },
+    {
+      "id": "IS-3GPP",
+      "name": "3GPP 5G terrestrial standards",
+      "kind": "InterfaceStandard",
+      "doc": "Terrestrial standards (e.g., 3GPP/5G) NASA is leveraging for surface-to-surface communications to increase mobility, positioning and system capacity.",
+      "source": {
+        "document": "ADD Volume 01 - Artemis",
+        "section": "Elements and Assets > Communications and PNT > Networks Evolution",
+        "quote": "NASA is leveraging terrestrial standards (e.g., 3GPP/5G)"
+      }
+    },
+    {
+      "id": "N-LUNAR-REFERENCE",
+      "name": "Define lunar reference systems and time early",
+      "kind": "Note",
+      "doc": "Reference systems and time are fundamental to safe navigation, precision science, communications and interoperability at the Moon. NASA must define, adopt and implement lunar reference systems (including reference frames) in the early stages of architecture development; individual nations implement international standards, so close coordination is essential. U.S. policy is available and international coordination is underway.",
+      "source": {
+        "document": "ADD Volume 01 - Artemis",
+        "section": "Elements and Assets > Communications and PNT > Interoperability Considerations",
+        "quote": "NASA must define, adopt, and implement lunar reference systems (including reference frames) in the early stages of architecture development."
+      }
+    },
+    {
+      "id": "WP-LUNAR-REFERENCE-FRAME",
+      "name": "Lunar reference frame considerations",
+      "kind": "WhitePaper",
+      "doc": "The 2024 architecture white paper on lunar reference frame considerations (title not given in the source).",
+      "attributes": {
+        "year": 2024
+      },
+      "links": [
+        {
+          "rel": "inform",
+          "to": "N-LUNAR-REFERENCE",
+          "stated": true
+        }
+      ],
+      "source": {
+        "document": "ADD Volume 01 - Artemis",
+        "section": "Elements and Assets > Communications and PNT > Interoperability Considerations",
+        "quote": "For more information about lunar reference frame considerations, see the associated 2024 architecture white paper."
+      }
+    },
+    {
+      "id": "N-XEVAS-PROVIDER",
+      "name": "Axiom Space develops the Exploration Extravehicular System",
+      "kind": "Note",
+      "doc": "Industry partner Axiom Space is developing the Exploration Extravehicular System suits for NASA. The xEVA System includes suits, tools and vehicle interface equipment and a portable life support system; NASA could procure suits from different vendors or include upgrades.",
+      "links": [
+        {
+          "rel": "about",
+          "to": "XEVAS",
+          "stated": true,
+          "note": "developer of this element"
+        }
+      ],
+      "source": {
+        "document": "ADD Volume 01 - Artemis",
+        "section": "Elements and Assets > Extravehicular Activities",
+        "quote": "Industry partner Axiom Space is developing these suits for NASA."
+      }
+    },
+    {
+      "id": "N-SLS-SECONDARY-PAYLOADS",
+      "name": "SLS delivers supplemental payloads to cislunar locations",
+      "kind": "Note",
+      "doc": "The Space Launch System architecture enables NASA to deliver supplemental payloads to a variety of cislunar locations, including CubeSats developed by NASA, industry or international partners. Artemis science also includes human research by astronauts on Orion and investigations enabled by other Orion payloads.",
+      "links": [
+        {
+          "rel": "about",
+          "to": "SLS",
+          "stated": true,
+          "note": "capability of this element"
+        }
+      ],
+      "source": {
+        "document": "ADD Volume 01 - Artemis",
+        "section": "Utilization Activities > Science Investigations",
+        "quote": "the Space Launch System architecture enables NASA to deliver supplemental payloads to a variety of cislunar locations"
+      }
+    },
+    {
+      "id": "FD-A01",
+      "name": "Unexplained identifier TH-2 in the Artemis missions text",
+      "kind": "Discrepancy",
+      "doc": "The text cites \"(TH-2)\" after landing humans on the Moon without explanation; objective IDs elsewhere use the form TH-02 L.",
+      "attributes": {
+        "category": "unexplained-id"
+      },
+      "links": [
+        {
+          "rel": "about",
+          "to": "M-CREWED-LANDING",
+          "stated": true
+        }
+      ],
+      "source": {
+        "document": "ADD Volume 01 - Artemis",
+        "section": "Artemis Objectives > Artemis Missions",
+        "quote": "landing humans on the Moon (TH-2)"
+      }
+    },
+    {
+      "id": "FD-A02",
+      "name": "Inconsistent naming of the Exploration Extravehicular Activity System",
+      "kind": "Discrepancy",
+      "doc": "The same element is called \"Exploration Extravehicular Activity (xEVA) System\", \"Exploration Extravehicular Activity Systems\" and \"Exploration Extravehicular System\" in the same volume.",
+      "attributes": {
+        "category": "naming"
+      },
+      "links": [
+        {
+          "rel": "about",
+          "to": "XEVAS",
+          "stated": true
+        }
+      ],
+      "source": {
+        "document": "ADD Volume 01 - Artemis",
+        "section": "Elements and Assets > Extravehicular Activities",
+        "quote": "The Exploration Extravehicular System element is a next-generation spacesuit designed to support Artemis mission EVAs."
+      }
+    },
+    {
+      "id": "FD-A03",
+      "name": "Inconsistent naming of the C&PNT interoperability standards",
+      "kind": "Discrepancy",
+      "doc": "The interoperability standard is called both \"International Communications System Interoperability Standard\" and \"International Communication System Interoperability Standard(s)\"; LunaNet is called both \"Interoperability Specification\" and \"Interoperability Standard\".",
+      "attributes": {
+        "category": "naming"
+      },
+      "links": [
+        {
+          "rel": "about",
+          "to": "IS-ICSIS",
+          "stated": true
+        },
+        {
+          "rel": "about",
+          "to": "IS-LUNANET",
+          "stated": true
+        }
+      ],
+      "source": {
+        "document": "ADD Volume 01 - Artemis",
+        "section": "Elements and Assets > Communications and PNT > Interoperability Considerations",
+        "quote": "the International Communication System Interoperability Standards, and the LunaNet Interoperability Standard"
+      }
+    },
+    {
+      "id": "FD-A04",
+      "name": "LCRNS expanded as both Systems and Services",
+      "kind": "Discrepancy",
+      "doc": "LCRNS is expanded as \"Lunar Communications Relay and Navigation Systems\" in the text but the evolution figure caption reads \"Lunar Communications, Relay, and Navigation Services Evolution\".",
+      "attributes": {
+        "category": "naming"
+      },
+      "links": [
+        {
+          "rel": "about",
+          "to": "LCRNS",
+          "stated": true
+        }
+      ],
+      "source": {
+        "document": "ADD Volume 01 - Artemis",
+        "section": "Elements and Assets > Communications and PNT > Networks Evolution",
+        "quote": "Lunar Communications, Relay, and Navigation Services Evolution"
+      }
+    },
+    {
+      "id": "FD-A05",
+      "name": "LCRNS capabilities figure is a graphics placeholder",
+      "kind": "Discrepancy",
+      "doc": "The LCRNS capabilities overview figure is a placeholder.",
+      "attributes": {
+        "category": "placeholder"
+      },
+      "links": [
+        {
+          "rel": "about",
+          "to": "LCRNS",
+          "stated": true
+        }
+      ],
+      "source": {
+        "document": "ADD Volume 01 - Artemis",
+        "section": "Elements and Assets > Communications and PNT > Networks Evolution",
+        "quote": "GRAPHICS PLACEHOLDERUpdated LCRNS Capabilities Overview"
+      }
+    },
+    {
+      "id": "FD-A06",
+      "name": "Representative element functions are FN-X-XXX placeholders in Volume 01",
+      "kind": "Discrepancy",
+      "doc": "Every Representative Element Functions table (SCaN, HLS, Orion, SLS, EGS, xEVA System) holds six FN-X-XXX placeholder rows to be completed from the decomposition spreadsheets.",
+      "attributes": {
+        "category": "placeholder"
+      },
+      "links": [
+        {
+          "rel": "about",
+          "to": "SCAN",
+          "stated": true
+        },
+        {
+          "rel": "about",
+          "to": "HLS",
+          "stated": true
+        },
+        {
+          "rel": "about",
+          "to": "ORION",
+          "stated": true
+        },
+        {
+          "rel": "about",
+          "to": "SLS",
+          "stated": true
+        },
+        {
+          "rel": "about",
+          "to": "EGS",
+          "stated": true
+        },
+        {
+          "rel": "about",
+          "to": "XEVAS",
+          "stated": true
+        }
+      ],
+      "source": {
+        "document": "ADD Volume 01 - Artemis",
+        "section": "Elements and Assets > Representative Element Functions",
+        "quote": "FN-X-XXX | To be completed with content from decomposition spreadsheets after review period."
+      }
+    },
+    {
+      "id": "FD-A08",
+      "name": "Garbled sentence about the first Artemis success",
+      "kind": "Discrepancy",
+      "doc": "The sentence merges two phrasings (\"began successfully\" and \"saw its first success\").",
+      "attributes": {
+        "category": "typo"
+      },
+      "links": [
+        {
+          "rel": "about",
+          "to": "M-ARTEMIS-I",
+          "stated": true
+        }
+      ],
+      "source": {
+        "document": "ADD Volume 01 - Artemis",
+        "section": "Artemis Objectives > Artemis Missions",
+        "quote": "The Artemis campaign began successfully saw its first success in 2022"
+      }
+    },
+    {
+      "id": "FD-A09",
+      "name": "Uncrewed Human-Class Delivery Lander listed under crewed transport",
+      "kind": "Discrepancy",
+      "doc": "The Crewed Transport section lists the uncrewed Human-Class Delivery Lander among its elements, while the model classes it under Cargo Transport; the HLS section also spells it \"Human-class Delivery Landers\".",
+      "attributes": {
+        "category": "classification"
+      },
+      "links": [
+        {
+          "rel": "about",
+          "to": "HDL",
+          "stated": true
+        }
+      ],
+      "source": {
+        "document": "ADD Volume 01 - Artemis",
+        "section": "Elements and Assets > Crewed Transport",
+        "quote": "These currently include the Space Launch System rocket, Orion spacecraft, Human Landing System, and the Human-Class Delivery Lander."
+      }
+    },
+    {
+      "id": "FD-A10",
+      "name": "Missing sentence break in the operational vision",
+      "kind": "Discrepancy",
+      "doc": "Two sentences run together without a period after \"Human Landing System\".",
+      "attributes": {
+        "category": "typo"
+      },
+      "links": [
+        {
+          "rel": "about",
+          "to": "CONOPS-ARTEMIS",
+          "stated": true
+        }
+      ],
+      "source": {
+        "document": "ADD Volume 01 - Artemis",
+        "section": "Target State > Operational Vision",
+        "quote": "Orion will rendezvous with the Human Landing System Two crew members will prepare for descent"
+      }
+    },
+    {
+      "id": "MD-01",
+      "name": "Initial Human Mars Segment Science Objectives Priorities",
+      "kind": "DefinitionTask",
+      "doc": "Key Mars definition task to which the NASA-commissioned National Academies report contributes.",
+      "links": [
+        {
+          "rel": "about",
+          "to": "SEG-4",
+          "stated": false,
+          "note": "the initial Humans to Mars segment"
+        }
+      ],
+      "source": {
+        "document": "ADD Volume 03 - Mars",
+        "section": "Introduction > Revision Updates",
+        "quote": "contributing to key definition task MD-01: Initial Human Mars Segment Science Objectives Priorities"
+      }
+    },
+    {
+      "id": "ES-NASEM-2025",
+      "name": "A Science Strategy for the Human Exploration of Mars",
+      "kind": "ExternalStudy",
+      "doc": "Report of the National Academies of Sciences, Engineering, and Medicine responding to NASA's request to identify, with community consensus, the highest priority science objectives for human explorers on the surface of Mars. It named 11 science priorities and concluded that the search for existing or past life on Mars should be the top priority of a human Mars exploration campaign.",
+      "attributes": {
+        "year": 2025,
+        "organization": "National Academies of Sciences, Engineering, and Medicine",
+        "priorityCount": 11,
+        "url": "https://www.nationalacademies.org/projects/DEPS-SSB-23-02"
+      },
+      "links": [
+        {
+          "rel": "inform",
+          "to": "MD-01",
+          "stated": true
+        },
+        {
+          "rel": "inform",
+          "to": "SPR-01",
+          "stated": true
+        },
+        {
+          "rel": "inform",
+          "to": "SPR-02",
+          "stated": true
+        },
+        {
+          "rel": "inform",
+          "to": "SPR-03",
+          "stated": true
+        },
+        {
+          "rel": "inform",
+          "to": "SPR-04",
+          "stated": true
+        },
+        {
+          "rel": "inform",
+          "to": "SPR-05",
+          "stated": true
+        },
+        {
+          "rel": "inform",
+          "to": "SPR-06",
+          "stated": true
+        },
+        {
+          "rel": "inform",
+          "to": "SPR-07",
+          "stated": true
+        },
+        {
+          "rel": "inform",
+          "to": "SPR-08",
+          "stated": true
+        },
+        {
+          "rel": "inform",
+          "to": "SPR-09",
+          "stated": true
+        },
+        {
+          "rel": "inform",
+          "to": "SPR-10",
+          "stated": true
+        },
+        {
+          "rel": "inform",
+          "to": "SPR-11",
+          "stated": true
+        }
+      ],
+      "source": {
+        "document": "ADD Volume 03 - Mars",
+        "section": "Campaign Definition > National Academies Study",
+        "quote": "In 2025, the National Academies of Sciences, Engineering, and Medicine published “A Science Strategy for the Human Exploration of Mars.”"
+      }
+    },
+    {
+      "id": "SPR-01",
+      "name": "Search for Life",
+      "kind": "SciencePriority",
+      "parent": "ES-NASEM-2025",
+      "order": 1,
+      "doc": "Determine if evidence can be found on Mars of existing or extinct life, the planet’s habitability, or indigenous prebiotic chemistry.",
+      "source": {
+        "document": "ADD Volume 03 - Mars",
+        "section": "Campaign Definition > National Academies Study",
+        "quote": "Search for Life: Determine if evidence can be found on Mars of existing or extinct life"
+      }
+    },
+    {
+      "id": "SPR-02",
+      "name": "Water and CO2 on Mars",
+      "kind": "SciencePriority",
+      "parent": "ES-NASEM-2025",
+      "order": 2,
+      "doc": "Characterize the planet’s water and CO2 cycles to understand how they may have evolved.",
+      "source": {
+        "document": "ADD Volume 03 - Mars",
+        "section": "Campaign Definition > National Academies Study",
+        "quote": "Water and CO2 on Mars: Characterize the planet’s water and CO2 cycles to understand how they may have evolved"
+      }
+    },
+    {
+      "id": "SPR-03",
+      "name": "Mars Geology",
+      "kind": "SciencePriority",
+      "parent": "ES-NASEM-2025",
+      "order": 3,
+      "doc": "Characterize and map the geologic record to reveal Mars’ evolution.",
+      "source": {
+        "document": "ADD Volume 03 - Mars",
+        "section": "Campaign Definition > National Academies Study",
+        "quote": "Mars Geology: Characterize and map the geologic record to reveal Mars’ evolution."
+      }
+    },
+    {
+      "id": "SPR-04",
+      "name": "Impact on Crew",
+      "kind": "SciencePriority",
+      "parent": "ES-NASEM-2025",
+      "order": 4,
+      "doc": "Determine the impact of the Martian environment on crew physiological, cognitive, and emotional health, and on team dynamics.",
+      "source": {
+        "document": "ADD Volume 03 - Mars",
+        "section": "Campaign Definition > National Academies Study",
+        "quote": "Impact on Crew: Determine the impact of the Martian environment on crew physiological, cognitive, and emotional health"
+      }
+    },
+    {
+      "id": "SPR-05",
+      "name": "Dust Storms",
+      "kind": "SciencePriority",
+      "parent": "ES-NASEM-2025",
+      "order": 5,
+      "doc": "Determine what controls the onset and evolution of the major dust storms that make Mars’ atmosphere so variable.",
+      "source": {
+        "document": "ADD Volume 03 - Mars",
+        "section": "Campaign Definition > National Academies Study",
+        "quote": "Dust Storms: Determine what controls the onset and evolution of the major dust storms"
+      }
+    },
+    {
+      "id": "SPR-06",
+      "name": "Explore Resources",
+      "kind": "SciencePriority",
+      "parent": "ES-NASEM-2025",
+      "order": 6,
+      "doc": "Characterize the Martian environment for in situ resource utilization and processing needs, with an early focus on water and propellants, ultimately to explore materials that support permanent habitation.",
+      "source": {
+        "document": "ADD Volume 03 - Mars",
+        "section": "Campaign Definition > National Academies Study",
+        "quote": "Explore Resources: Characterize the Martian environment for in situ resource utilization and processing needs"
+      }
+    },
+    {
+      "id": "SPR-07",
+      "name": "Effect of Mars on Genomes and Reproduction",
+      "kind": "SciencePriority",
+      "parent": "ES-NASEM-2025",
+      "order": 7,
+      "doc": "Determine whether the Martian environment affects reproduction or the functional genome across multiple generations in at least one plant species and one animal species.",
+      "source": {
+        "document": "ADD Volume 03 - Mars",
+        "section": "Campaign Definition > National Academies Study",
+        "quote": "Effect of Mars on Genomes and Reproduction: Determine whether the Martian environment affects reproduction or the functional genome"
+      }
+    },
+    {
+      "id": "SPR-08",
+      "name": "Understanding Microbes",
+      "kind": "SciencePriority",
+      "parent": "ES-NASEM-2025",
+      "order": 8,
+      "doc": "Determine if microbial population dynamics and the distribution of microbial species in biological systems are stable on Mars, and are not detrimental to astronaut health and performance.",
+      "source": {
+        "document": "ADD Volume 03 - Mars",
+        "section": "Campaign Definition > National Academies Study",
+        "quote": "Understanding Microbes: Determine if microbial population dynamics and the distribution of microbial species in biological systems are stable on Mars"
+      }
+    },
+    {
+      "id": "SPR-09",
+      "name": "Martian Dust",
+      "kind": "SciencePriority",
+      "parent": "ES-NASEM-2025",
+      "order": 9,
+      "doc": "Characterize the effects of Martian dust on the human body and on hardware.",
+      "source": {
+        "document": "ADD Volume 03 - Mars",
+        "section": "Campaign Definition > National Academies Study",
+        "quote": "Martian Dust: Characterize the effects of Martian dust on the human body and on hardware."
+      }
+    },
+    {
+      "id": "SPR-10",
+      "name": "Plants and Animals in an Ecosystem",
+      "kind": "SciencePriority",
+      "parent": "ES-NASEM-2025",
+      "order": 10,
+      "doc": "Determine the impact of the Martian environment on plant and animal physiology and development across multiple generations, as part of an integrated ecosystem of plants, microbes, and animals.",
+      "source": {
+        "document": "ADD Volume 03 - Mars",
+        "section": "Campaign Definition > National Academies Study",
+        "quote": "Plants and Animals in an Ecosystem: Determine the impact of the Martian environment on plant and animal physiology"
+      }
+    },
+    {
+      "id": "SPR-11",
+      "name": "Radiation Sampling",
+      "kind": "SciencePriority",
+      "parent": "ES-NASEM-2025",
+      "order": 11,
+      "doc": "Characterize radiation at key locations in the crew habitat and at astrobiological sampling sites, both to contextualize sample collection and improve our estimates of the risk to future missions.",
+      "source": {
+        "document": "ADD Volume 03 - Mars",
+        "section": "Campaign Definition > National Academies Study",
+        "quote": "Radiation Sampling: Characterize radiation at key locations in the crew habitat and at astrobiological sampling sites"
+      }
+    },
+    {
+      "id": "MFA-NUCLEAR",
+      "name": "Nuclear Technologies",
+      "kind": "MarsForwardArea",
+      "order": 1,
+      "doc": "Developing Moon Base nuclear power systems empowers Mars exploration, where NASA has already selected nuclear fission as primary power generation technology for its robustness to the planet’s environment (i.e., to dust storms). These efforts also benefit nuclear propulsion development for Mars transportation systems.",
+      "links": [
+        {
+          "rel": "about",
+          "to": "MD-07",
+          "stated": true,
+          "note": "refers to the fission selection"
+        },
+        {
+          "rel": "about",
+          "to": "EC-PWR",
+          "stated": false,
+          "note": "power element class"
+        }
+      ],
+      "source": {
+        "document": "ADD Volume 03 - Mars",
+        "section": "Introduction > Revision Updates > Moon Base and Mars",
+        "quote": "NASA has already selected nuclear fission as primary power generation technology for its robustness to the planet’s environment"
+      }
+    },
+    {
+      "id": "MFA-INDEPENDENT-OPS",
+      "name": "Independent Operations",
+      "kind": "MarsForwardArea",
+      "order": 2,
+      "doc": "As explorers venture further for longer durations, Earth-independent operations become increasingly important. NASA can test many enabling capabilities and operational principles at the Moon Base, including autonomous systems, human/robotic interactions, and astronaut autonomy.",
+      "source": {
+        "document": "ADD Volume 03 - Mars",
+        "section": "Introduction > Revision Updates > Moon Base and Mars",
+        "quote": "Earth-independent operations become increasingly important"
+      }
+    },
+    {
+      "id": "MFA-HUMAN-FACTORS",
+      "name": "Human Factors",
+      "kind": "MarsForwardArea",
+      "order": 3,
+      "doc": "A continuous presence at the Moon Base means more data on astronaut performance in deep space than ever before, giving insight into human responses to spaceflight hazards and helping plan for prolonged missions, gravity adaptations, and partial gravity EVAs.",
+      "source": {
+        "document": "ADD Volume 03 - Mars",
+        "section": "Introduction > Revision Updates > Moon Base and Mars",
+        "quote": "A continuous presence at the Moon Base means more data on astronaut performance in deep space than ever before."
+      }
+    },
+    {
+      "id": "MFA-LOGISTICS",
+      "name": "Logistics Strategies",
+      "kind": "MarsForwardArea",
+      "order": 4,
+      "doc": "Long-term habitation at the Moon Base means developing long-term strategies for deep space logistics. Fostering a marketplace for lunar logistics will empower government and industry to develop capabilities and competencies needed for crewed Mars missions.",
+      "source": {
+        "document": "ADD Volume 03 - Mars",
+        "section": "Introduction > Revision Updates > Moon Base and Mars",
+        "quote": "Long-term habitation at the Moon Base means developing long-term strategies for deep space logistics."
+      }
+    },
+    {
+      "id": "MFA-DUST",
+      "name": "Dust Tolerance",
+      "kind": "MarsForwardArea",
+      "order": 5,
+      "doc": "Systems for the lunar and Martian surfaces both contend with dusty regolith that can damage systems or impede operations. Developing dust-tolerant systems or dust mitigation strategies at the Moon Base will advance capabilities for Mars.",
+      "source": {
+        "document": "ADD Volume 03 - Mars",
+        "section": "Introduction > Revision Updates > Moon Base and Mars",
+        "quote": "Developing dust-tolerant systems or dust mitigation strategies as a part of Moon Base implementation"
+      }
+    },
+    {
+      "id": "MFA-PLANETARY-PROTECTION",
+      "name": "Planetary Protection",
+      "kind": "MarsForwardArea",
+      "order": 6,
+      "doc": "Planetary protection protects the Moon and Mars from Earth-based contamination (forward contamination) and Earth from extraterrestrial contamination (backward contamination). Developing its principles and technologies for the Moon Base will help guide planetary protection for Mars missions.",
+      "source": {
+        "document": "ADD Volume 03 - Mars",
+        "section": "Introduction > Revision Updates > Moon Base and Mars",
+        "quote": "Developing planetary protection principles and technologies for the Moon Base will help guide planetary protection for Mars missions."
+      }
+    },
+    {
+      "id": "MFA-SYSTEMS",
+      "name": "Systems Development",
+      "kind": "MarsForwardArea",
+      "order": 7,
+      "doc": "Developing systems, technologies and capabilities for the Moon Base that can also be used at Mars benefits Mars architecture development; sharing systems between destinations can reduce cost, development times and risk, with shared engineering expertise adding synergies.",
+      "source": {
+        "document": "ADD Volume 03 - Mars",
+        "section": "Introduction > Revision Updates > Moon Base and Mars",
+        "quote": "Sharing systems between destinations can reduce cost, development times, and risk."
+      }
+    },
+    {
+      "id": "WP-2022-MARS-TRANSPORTATION",
+      "name": "Mars Transportation",
+      "kind": "WhitePaper",
+      "order": 1,
+      "doc": "White paper relevant to Mars (listed as \"Mars Transporatation\").",
+      "attributes": {
+        "year": 2022
+      },
+      "source": {
+        "document": "ADD Volume 03 - Mars",
+        "section": "Campaign Definition > Unique Considerations for Mars > White Papers",
+        "quote": "2022 | Mars Transporatation"
+      }
+    },
+    {
+      "id": "WP-2022-MARS-FORWARD",
+      "name": "Mars-Forward Capabilities to be Tested at the Moon",
+      "kind": "WhitePaper",
+      "order": 2,
+      "doc": "White paper relevant to Mars.",
+      "attributes": {
+        "year": 2022
+      },
+      "source": {
+        "document": "ADD Volume 03 - Mars",
+        "section": "Campaign Definition > Unique Considerations for Mars > White Papers",
+        "quote": "2022 | Mars-Forward Capabilities to be Tested at the Moon"
+      }
+    },
+    {
+      "id": "WP-2023-HHP",
+      "name": "Human Health and Performance for Mars Missions",
+      "kind": "WhitePaper",
+      "order": 3,
+      "doc": "White paper relevant to Mars.",
+      "attributes": {
+        "year": 2023
+      },
+      "source": {
+        "document": "ADD Volume 03 - Mars",
+        "section": "Campaign Definition > Unique Considerations for Mars > White Papers",
+        "quote": "2023 | Human Health and Performance for Mars Missions"
+      }
+    },
+    {
+      "id": "WP-2023-MASS",
+      "name": "Round-Trip Mars Mission Mass Challenges",
+      "kind": "WhitePaper",
+      "order": 4,
+      "doc": "White paper relevant to Mars.",
+      "attributes": {
+        "year": 2023
+      },
+      "source": {
+        "document": "ADD Volume 03 - Mars",
+        "section": "Campaign Definition > Unique Considerations for Mars > White Papers",
+        "quote": "2023 | Round-Trip Mars Mission Mass Challenges"
+      }
+    },
+    {
+      "id": "WP-2023-SURFACE-POWER",
+      "name": "Mars Surface Power Generation",
+      "kind": "WhitePaper",
+      "order": 5,
+      "doc": "White paper relevant to Mars.",
+      "attributes": {
+        "year": 2023
+      },
+      "links": [
+        {
+          "rel": "inform",
+          "to": "MD-07",
+          "stated": false,
+          "note": "same subject as the surface power generation technology decision"
+        }
+      ],
+      "source": {
+        "document": "ADD Volume 03 - Mars",
+        "section": "Campaign Definition > Unique Considerations for Mars > White Papers",
+        "quote": "2023 | Mars Surface Power Generation"
+      }
+    },
+    {
+      "id": "WP-2023-ABORT",
+      "name": "Mars Mission Abort Considerations",
+      "kind": "WhitePaper",
+      "order": 6,
+      "doc": "White paper relevant to Mars.",
+      "attributes": {
+        "year": 2023
+      },
+      "source": {
+        "document": "ADD Volume 03 - Mars",
+        "section": "Campaign Definition > Unique Considerations for Mars > White Papers",
+        "quote": "2023 | Mars Mission Abort Considerations"
+      }
+    },
+    {
+      "id": "WP-2023-COMMS-DISRUPTION",
+      "name": "Mars Communications Disruption and Delay",
+      "kind": "WhitePaper",
+      "order": 7,
+      "doc": "White paper relevant to Mars.",
+      "attributes": {
+        "year": 2023
+      },
+      "links": [
+        {
+          "rel": "inform",
+          "to": "MD-12",
+          "stated": false,
+          "note": "same subject as the crew communications disruption decision"
+        }
+      ],
+      "source": {
+        "document": "ADD Volume 03 - Mars",
+        "section": "Campaign Definition > Unique Considerations for Mars > White Papers",
+        "quote": "2023 | Mars Communications Disruption and Delay"
+      }
+    },
+    {
+      "id": "WP-2023-SURFACE-EVA",
+      "name": "Surface Extravehicular Activity Architecture Drivers",
+      "kind": "WhitePaper",
+      "order": 8,
+      "doc": "White paper relevant to Mars.",
+      "attributes": {
+        "year": 2023
+      },
+      "source": {
+        "document": "ADD Volume 03 - Mars",
+        "section": "Campaign Definition > Unique Considerations for Mars > White Papers",
+        "quote": "2023 | Surface Extravehicular Activity Architecture Drivers"
+      }
+    },
+    {
+      "id": "WP-2024-PROPELLANT",
+      "name": "Mars Architecture Propellant Considerations",
+      "kind": "WhitePaper",
+      "order": 9,
+      "doc": "White paper relevant to Mars.",
+      "attributes": {
+        "year": 2024
+      },
+      "source": {
+        "document": "ADD Volume 03 - Mars",
+        "section": "Campaign Definition > Unique Considerations for Mars > White Papers",
+        "quote": "2024 | Mars Architecture Propellant Considerations"
+      }
+    },
+    {
+      "id": "WP-2024-EDL",
+      "name": "Mars Entry Descent and Landing Challenges",
+      "kind": "WhitePaper",
+      "order": 10,
+      "doc": "White paper relevant to Mars: \"Mars Entry, Descent, and Landing Challenges\".",
+      "attributes": {
+        "year": 2024
+      },
+      "source": {
+        "document": "ADD Volume 03 - Mars",
+        "section": "Campaign Definition > Unique Considerations for Mars > White Papers",
+        "quote": "2024 | Mars Entry, Descent, and Landing Challenges"
+      }
+    },
+    {
+      "id": "WP-2024-POWER-DECISION",
+      "name": "Mars Surface Power Technology Decision",
+      "kind": "WhitePaper",
+      "order": 11,
+      "doc": "White paper relevant to Mars.",
+      "attributes": {
+        "year": 2024
+      },
+      "links": [
+        {
+          "rel": "inform",
+          "to": "MD-07",
+          "stated": true,
+          "note": "the title names the surface power technology decision"
+        }
+      ],
+      "source": {
+        "document": "ADD Volume 03 - Mars",
+        "section": "Campaign Definition > Unique Considerations for Mars > White Papers",
+        "quote": "2024 | Mars Surface Power Technology Decision"
+      }
+    },
+    {
+      "id": "WP-2024-CREW-COMPLEMENT",
+      "name": "Mars Crew Complement Considerations",
+      "kind": "WhitePaper",
+      "order": 12,
+      "doc": "White paper relevant to Mars.",
+      "attributes": {
+        "year": 2024
+      },
+      "links": [
+        {
+          "rel": "inform",
+          "to": "MD-05",
+          "stated": false,
+          "note": "crew complement is the subject of the number of crew decision"
+        }
+      ],
+      "source": {
+        "document": "ADD Volume 03 - Mars",
+        "section": "Campaign Definition > Unique Considerations for Mars > White Papers",
+        "quote": "2024 | Mars Crew Complement Considerations"
+      }
+    },
+    {
+      "id": "WP-2025-PLANETARY-PROTECTION",
+      "name": "Architecture-Driven Planetary Protection Considerations",
+      "kind": "WhitePaper",
+      "order": 13,
+      "doc": "White paper relevant to Mars.",
+      "attributes": {
+        "year": 2025
+      },
+      "source": {
+        "document": "ADD Volume 03 - Mars",
+        "section": "Campaign Definition > Unique Considerations for Mars > White Papers",
+        "quote": "2025 | Architecture-Driven Planetary Protection Considerations"
+      }
+    },
+    {
+      "id": "WP-2025-WHY-MOON-MARS",
+      "name": "Why Moon and Mars: Building an Evolutionary Architecture",
+      "kind": "WhitePaper",
+      "order": 14,
+      "doc": "White paper relevant to Mars.",
+      "attributes": {
+        "year": 2025
+      },
+      "source": {
+        "document": "ADD Volume 03 - Mars",
+        "section": "Campaign Definition > Unique Considerations for Mars > White Papers",
+        "quote": "2025 | Why Moon and Mars: Building an Evolutionary Architecture"
+      }
+    },
+    {
+      "id": "AR-ACR-2024",
+      "name": "2024 Architecture Concept Review",
+      "kind": "ArchitectureReview",
+      "doc": "At the 2024 Architecture Concept Review the agency selected fission power as the baseline primary surface power generation technology for the initial Humans to Mars segment (MD-07).",
+      "attributes": {
+        "year": 2024
+      },
+      "links": [
+        {
+          "rel": "about",
+          "to": "MD-07",
+          "stated": true,
+          "note": "decision made at this review"
+        }
+      ],
+      "source": {
+        "document": "ADD Volume 03 - Mars",
+        "section": "Campaign Definition > Mars Architecture Definition > MD-07",
+        "quote": "At the 2024 Architecture Concept Review, the agency selected nuclear power technology (specifically, fission power)"
+      }
+    },
+    {
+      "id": "AR-ACR-2025",
+      "name": "2025 Architecture Concept Review",
+      "kind": "ArchitectureReview",
+      "doc": "At the 2025 Architecture Concept Review the agency completed the down-select for the initial Humans to Mars segment target state (MD-02) and approved the loss of crew risk methodology (MD-04).",
+      "attributes": {
+        "year": 2025
+      },
+      "links": [
+        {
+          "rel": "about",
+          "to": "MD-02",
+          "stated": true,
+          "note": "decision made at this review"
+        },
+        {
+          "rel": "about",
+          "to": "MD-04",
+          "stated": true,
+          "note": "decision made at this review"
+        }
+      ],
+      "source": {
+        "document": "ADD Volume 03 - Mars",
+        "section": "Campaign Definition > Mars Architecture Definition > MD-02",
+        "quote": "At the 2025 Architecture Concept Review, the agency completed a down-select for the initial Humans to Mars segment target state"
+      }
+    },
+    {
+      "id": "AR-ACR-2026",
+      "name": "2026 Architecture Concept Review",
+      "kind": "ArchitectureReview",
+      "doc": "At the 2026 Architecture Concept Review the agency approved the loss of mission risk methodology (MD-08).",
+      "attributes": {
+        "year": 2026
+      },
+      "links": [
+        {
+          "rel": "about",
+          "to": "MD-08",
+          "stated": true,
+          "note": "decision made at this review"
+        }
+      ],
+      "source": {
+        "document": "ADD Volume 03 - Mars",
+        "section": "Campaign Definition > Mars Architecture Definition > MD-08",
+        "quote": "At the 2026 Architecture Concept Review, the agency approved a loss of mission risk methodology"
+      }
+    },
+    {
+      "id": "MR-MD05-MIN-CREW",
+      "name": "No fewer than four crew to the Mars surface",
+      "kind": "MissionRequirement",
+      "parent": "MD-05",
+      "doc": "The initial Humans to Mars segment will target no fewer than four (4) crew to the surface. Crew health and performance and mission and operational risk were the main drivers; there is stakeholder consensus that fewer than four crew would present unacceptable crew risk.",
+      "attributes": {
+        "surfaceCrew": {
+          "value": 4,
+          "op": ">="
+        }
+      },
+      "links": [
+        {
+          "rel": "inform",
+          "from": "MD-05",
+          "to": "MR-MD05-MIN-CREW",
+          "stated": true,
+          "note": "MD-05 states this requirement"
+        },
+        {
+          "rel": "about",
+          "to": "SEG-4",
+          "stated": true,
+          "note": "initial Humans to Mars segment"
+        }
+      ],
+      "source": {
+        "document": "ADD Volume 03 - Mars",
+        "section": "Campaign Definition > Mars Architecture Definition > MD-05",
+        "quote": "will target no fewer than four (4) crew to the surface"
+      }
+    },
+    {
+      "id": "MR-MD05-SIX-CREW",
+      "name": "Consider no fewer than six crew to the Mars surface",
+      "kind": "MissionRequirement",
+      "parent": "MD-05",
+      "doc": "Consideration for no fewer than six (6) crew to enhance mission capability and/or provide risk reduction. A minimum of six crew, while providing crew task redundancy and mission and utilization opportunity, will increase challenge to architecture feasibility.",
+      "attributes": {
+        "surfaceCrew": {
+          "value": 6,
+          "op": ">="
+        },
+        "consideration": true
+      },
+      "links": [
+        {
+          "rel": "inform",
+          "from": "MD-05",
+          "to": "MR-MD05-SIX-CREW",
+          "stated": true,
+          "note": "MD-05 states this consideration"
+        },
+        {
+          "rel": "about",
+          "to": "SEG-4",
+          "stated": true,
+          "note": "initial Humans to Mars segment"
+        }
+      ],
+      "source": {
+        "document": "ADD Volume 03 - Mars",
+        "section": "Campaign Definition > Mars Architecture Definition > MD-05",
+        "quote": "with consideration for no fewer than six (6) crew to enhance mission capability and/or provide risk reduction"
+      }
+    },
+    {
+      "id": "MR-MD07-FISSION",
+      "name": "Fission as the primary Mars surface power generation technology",
+      "kind": "MissionRequirement",
+      "parent": "MD-07",
+      "doc": "Fission power is baselined over photovoltaic arrays with energy storage as the primary surface power generation technology in the initial Humans to Mars segment. Mitigating loss-of-mission risk was the primary driver: fission is more robust to Martian environmental and atmospheric conditions, giving consistent power across a wide range of landing sites, around the clock and during global dust storms, plus a landed mass and volume advantage at the needed power levels. NASA's Moon Base nuclear and other power work will serve as a foundation for the Mars surface power strategy.",
+      "attributes": {
+        "technology": "fission"
+      },
+      "links": [
+        {
+          "rel": "inform",
+          "from": "MD-07",
+          "to": "MR-MD07-FISSION",
+          "stated": true,
+          "note": "MD-07 states this selection"
+        },
+        {
+          "rel": "inform",
+          "from": "MD-07",
+          "to": "EC-PWR",
+          "stated": true,
+          "note": "the Power element class section cites the 2024 fission selection"
+        },
+        {
+          "rel": "subject",
+          "to": "EC-PWR",
+          "stated": true
+        },
+        {
+          "rel": "about",
+          "to": "SEG-4",
+          "stated": true,
+          "note": "initial Humans to Mars segment"
+        }
+      ],
+      "source": {
+        "document": "ADD Volume 03 - Mars",
+        "section": "Elements and Assets > Power",
+        "quote": "In 2024, NASA selected nuclear fission as the primary surface power generation technology"
+      }
+    },
+    {
+      "id": "MR-MD12-TWO-WAY-COMMS",
+      "name": "Two-way crew-Earth communication including during solar conjunction",
+      "kind": "MissionRequirement",
+      "parent": "MD-12",
+      "doc": "The architecture shall provide systems that enable two-way communication between the crew and Earth during nominal operations, including periods during which line-of-sight to Earth is obscured (such as during a solar conjunction event). Unmitigated conjunction blackouts increase loss of mission or crew risk from a failure needing MCC response; a communication relay is one potential mitigation option.",
+      "links": [
+        {
+          "rel": "inform",
+          "from": "MD-12",
+          "to": "MR-MD12-TWO-WAY-COMMS",
+          "stated": true,
+          "note": "MD-12 states this requirement"
+        },
+        {
+          "rel": "subject",
+          "to": "EC-CPNT",
+          "stated": false
+        },
+        {
+          "rel": "about",
+          "to": "EF-CONJUNCTION",
+          "stated": true,
+          "note": "covers solar conjunction outages"
+        }
+      ],
+      "source": {
+        "document": "ADD Volume 03 - Mars",
+        "section": "Campaign Definition > Mars Architecture Definition > MD-12",
+        "quote": "the architecture shall provide systems that enable two-way communication between the crew and Earth during nominal operations"
+      }
+    },
+    {
+      "id": "N-MD12-AUTONOMY",
+      "name": "On-board autonomous systems remain an essential enabling capability",
+      "kind": "Note",
+      "parent": "MD-12",
+      "doc": "Additionally to communications coverage, providing the crew with on-board autonomous systems remains an essential enabling capability.",
+      "links": [
+        {
+          "rel": "inform",
+          "from": "MD-12",
+          "to": "N-MD12-AUTONOMY",
+          "stated": true
+        }
+      ],
+      "source": {
+        "document": "ADD Volume 03 - Mars",
+        "section": "Campaign Definition > Mars Architecture Definition > MD-12",
+        "quote": "providing the crew with on-board autonomous systems remains an essential enabling capability"
+      }
+    },
+    {
+      "id": "EF-ROUND-TRIP",
+      "name": "Earth-Mars round-trip distance",
+      "kind": "EnvironmentFact",
+      "doc": "A single round-trip journey between Earth and Mars could put about 2 billion kilometers on the odometer, roughly equivalent to 950 round trips to the Moon.",
+      "attributes": {
+        "distance": {
+          "value": 2000000000,
+          "unit": "km"
+        },
+        "moonRoundTripEquivalent": 950
+      },
+      "source": {
+        "document": "ADD Volume 03 - Mars",
+        "section": "Campaign Definition > Unique Considerations for Mars",
+        "quote": "A single round-trip journey between Earth and Mars could put about 2 billion kilometers on the odometer"
+      }
+    },
+    {
+      "id": "EF-CLOSEST",
+      "name": "Closest Earth-Mars distance",
+      "kind": "EnvironmentFact",
+      "doc": "At closest, Mars approaches Earth to about 54 million kilometers.",
+      "attributes": {
+        "distance": {
+          "value": 54000000,
+          "unit": "km"
+        }
+      },
+      "source": {
+        "document": "ADD Volume 03 - Mars",
+        "section": "Campaign Definition > Unique Considerations for Mars",
+        "quote": "At closest Mars ever approaches Earth is about 54 million kilometers"
+      }
+    },
+    {
+      "id": "EF-FARTHEST",
+      "name": "Farthest Earth-Mars separation",
+      "kind": "EnvironmentFact",
+      "doc": "The farthest separation of Earth and Mars can exceed 400 million kilometers.",
+      "attributes": {
+        "distance": {
+          "value": 400000000,
+          "unit": "km",
+          "op": ">"
+        }
+      },
+      "source": {
+        "document": "ADD Volume 03 - Mars",
+        "section": "Campaign Definition > Unique Considerations for Mars",
+        "quote": "their farthest separation can exceed 400 million kilometers"
+      }
+    },
+    {
+      "id": "EF-LATENCY",
+      "name": "One-way Earth-Mars communication latency",
+      "kind": "EnvironmentFact",
+      "doc": "Communications can take between four and 24 minutes in one direction depending on orbital dynamics; opportunities to abort may not be feasible, and planetary dynamics can limit launch opportunities or require energy intensive transit trajectories.",
+      "attributes": {
+        "oneWayLatency": {
+          "value": 4,
+          "max": 24,
+          "unit": "min"
+        }
+      },
+      "source": {
+        "document": "ADD Volume 03 - Mars",
+        "section": "Campaign Definition > Unique Considerations for Mars",
+        "quote": "communications can take between four and 24 minutes in one direction"
+      }
+    },
+    {
+      "id": "EF-CONJUNCTION",
+      "name": "Solar conjunction obscures Mars from Earth",
+      "kind": "EnvironmentFact",
+      "doc": "Mars is obscured from Earth by the Sun during solar conjunction, rendering direct-with-Earth communications challenging or impossible. Human data needs may far exceed robotic missions, requiring innovative communications (e.g., optical/laser) and networking paradigms (e.g., delay/disruption-tolerant networking).",
+      "source": {
+        "document": "ADD Volume 03 - Mars",
+        "section": "Elements and Assets > Communications and PNT",
+        "quote": "Mars is obscured from Earth by the Sun during solar conjunction, rendering direct-with-Earth communications challenging or impossible."
+      }
+    },
+    {
+      "id": "N-SR1-SKYFALL",
+      "name": "Space Reactor-1 Freedom carries the SkyFall helicopters",
+      "kind": "Note",
+      "doc": "Space Reactor-1 Freedom is a pathfinder mission demonstrating nuclear electric propulsion, a key technology of the Mars transit propulsion trade space, and is delivering the SkyFall payload: three Mars helicopters evolved from NASA's heritage Ingenuity Mars Helicopter design.",
+      "attributes": {
+        "helicopterCount": 3
+      },
+      "links": [
+        {
+          "rel": "uses",
+          "from": "SR1",
+          "to": "SKYFALL",
+          "stated": true,
+          "note": "SR1 carries the SkyFall payload"
+        },
+        {
+          "rel": "about",
+          "to": "SR1",
+          "stated": true
+        },
+        {
+          "rel": "about",
+          "to": "SKYFALL",
+          "stated": true
+        }
+      ],
+      "source": {
+        "document": "ADD Volume 03 - Mars",
+        "section": "Elements and Assets > Cargo Transport > Space Reactor-1 Freedom",
+        "quote": "The spacecraft will also carry the SkyFall payload: three Mars helicopters"
+      }
+    },
+    {
+      "id": "N-MTN-PROVIDER",
+      "name": "Blue Origin selected to develop the Mars Telecommunications Network",
+      "kind": "Note",
+      "doc": "NASA has selected Blue Origin to develop the Mars Telecommunications Network, a next generation system enabling high-bandwidth communications for users on the Mars surface, supporting current and future Mars missions including initial human missions.",
+      "links": [
+        {
+          "rel": "about",
+          "to": "MTN",
+          "stated": true,
+          "note": "developer of this element"
+        }
+      ],
+      "source": {
+        "document": "ADD Volume 03 - Mars",
+        "section": "Elements and Assets > Communications and PNT > Mars Telecommunications Network",
+        "quote": "NASA has selected Blue Origin to develop the develop the Mars Telecommunications Network."
+      }
+    },
+    {
+      "id": "N-MARS-EC-CT",
+      "name": "Mars cargo transport must address human-class EDL",
+      "kind": "Note",
+      "doc": "For the Humans to Mars segment, cargo transport delivers infrastructure, logistics and payloads alongside or in advance of crew, from Earth to Mars orbit and to the surface; it must address atmospheric entry, descent and landing for human-class elements, which can exceed the mass enabled by existing EDL technologies, and offers opportunities for new propulsion techniques.",
+      "links": [
+        {
+          "rel": "about",
+          "to": "EC-CT",
+          "stated": true,
+          "note": "Mars role of this element class"
+        }
+      ],
+      "source": {
+        "document": "ADD Volume 03 - Mars",
+        "section": "Elements and Assets > Cargo Transport",
+        "quote": "which can exceed the mass enabled by existing entry, descent, and landing technologies"
+      }
+    },
+    {
+      "id": "N-MARS-EC-CPNT",
+      "name": "Mars C&PNT enables local and Mars-Earth communications and navigation",
+      "kind": "Note",
+      "doc": "For the Humans to Mars segment, the C&PNT class enables communications and data exchange between local users at Mars and between Mars assets and Earth, and provides PNT data for navigation on and around Mars.",
+      "links": [
+        {
+          "rel": "about",
+          "to": "EC-CPNT",
+          "stated": true,
+          "note": "Mars role of this element class"
+        }
+      ],
+      "source": {
+        "document": "ADD Volume 03 - Mars",
+        "section": "Elements and Assets > Communications and PNT",
+        "quote": "enables communications and data exchange between local users at Mars and between Mars assets and Earth"
+      }
+    },
+    {
+      "id": "N-MARS-EC-CM",
+      "name": "Mars crewed mobility rovers must address dust and dust storms",
+      "kind": "Note",
+      "doc": "Crewed mobility aggregates rovers enabling traverses across the Mars surface, designed for the Mars environment including Martian dust and dust storms. No Mars elements are formally instantiated for this class.",
+      "links": [
+        {
+          "rel": "about",
+          "to": "EC-CM",
+          "stated": true,
+          "note": "Mars role of this element class"
+        }
+      ],
+      "source": {
+        "document": "ADD Volume 03 - Mars",
+        "section": "Elements and Assets > Crewed Mobility",
+        "quote": "addressing the challenges including Martian dust and dust storms"
+      }
+    },
+    {
+      "id": "N-MARS-EC-CRT",
+      "name": "Mars crewed transport depends on propulsion and EDL definition tasks",
+      "kind": "Note",
+      "doc": "Crewed transport aggregates vehicles delivering crew from Earth to Mars vicinity and from Mars vicinity to the surface; it depends heavily on the outcomes of Mars definition tasks defining propulsion and entry, descent and landing technologies. No Mars elements are formally instantiated for this class.",
+      "links": [
+        {
+          "rel": "about",
+          "to": "EC-CRT",
+          "stated": true,
+          "note": "Mars role of this element class"
+        }
+      ],
+      "source": {
+        "document": "ADD Volume 03 - Mars",
+        "section": "Elements and Assets > Crewed Transport",
+        "quote": "depends heavily on the outcomes of Mars definition tasks defining propulsion and entry, descent, and landing technologies"
+      }
+    },
+    {
+      "id": "N-MARS-EC-EGS",
+      "name": "Mars ground services support nuclear propulsion and sample curation",
+      "kind": "Note",
+      "doc": "Earth ground services enable launch, landing and recovery of Mars crew, cargo and systems, possibly including ground systems for nuclear propulsion and planetary protection for landing and recovery, and terrestrial facilities for handling and curation of samples returned from Mars. No Mars elements are formally instantiated for this class.",
+      "links": [
+        {
+          "rel": "about",
+          "to": "EC-EGS",
+          "stated": true,
+          "note": "Mars role of this element class"
+        }
+      ],
+      "source": {
+        "document": "ADD Volume 03 - Mars",
+        "section": "Elements and Assets > Earth Ground Services",
+        "quote": "terrestrial facilities for the handling and curation of samples returned from Mars surface"
+      }
+    },
+    {
+      "id": "N-MARS-EC-EVA",
+      "name": "Mars EVA systems must address dust and dust storms",
+      "kind": "Note",
+      "doc": "Extravehicular activities aggregate suits, tools and equipment for EVAs en route to, in the vicinity of, on, and returning from Mars, supporting utilization, maintenance, logistics and more; Mars surface suits must address Martian dust and dust storms. No Mars elements are formally instantiated for this class.",
+      "links": [
+        {
+          "rel": "about",
+          "to": "EC-EVA",
+          "stated": true,
+          "note": "Mars role of this element class"
+        }
+      ],
+      "source": {
+        "document": "ADD Volume 03 - Mars",
+        "section": "Elements and Assets > Extravehicular Activities",
+        "quote": "Suits designed for Mars surface must address the unique challenges of the Red Planet"
+      }
+    },
+    {
+      "id": "N-MARS-EC-HAB",
+      "name": "Mars habitation in transit in orbit and on the surface",
+      "kind": "Note",
+      "doc": "Habitation aggregates habitable volumes for journeying to and living on Mars: modules attached to the crewed transportation system, in Mars orbit or at surface sites, and possibly mobile shirt-sleeve environments. No Mars elements are formally instantiated for this class.",
+      "links": [
+        {
+          "rel": "about",
+          "to": "EC-HAB",
+          "stated": true,
+          "note": "Mars role of this element class"
+        }
+      ],
+      "source": {
+        "document": "ADD Volume 03 - Mars",
+        "section": "Elements and Assets > Habitation",
+        "quote": "habitation modules attached to the crewed transportation system, in orbit around Mars, or at sites across Mars surface"
+      }
+    },
+    {
+      "id": "N-MARS-EC-LOG",
+      "name": "Mars logistics may be emplaced before crew",
+      "kind": "Note",
+      "doc": "Logistics aggregates systems packaging, sustaining and delivering food, water, gases, clothing, spares and other supplies; unique Mars considerations include emplacing logistics before crew and extended logistics conditioning. No Mars elements are formally instantiated for this class.",
+      "links": [
+        {
+          "rel": "about",
+          "to": "EC-LOG",
+          "stated": true,
+          "note": "Mars role of this element class"
+        }
+      ],
+      "source": {
+        "document": "ADD Volume 03 - Mars",
+        "section": "Elements and Assets > Logistics",
+        "quote": "potentially emplacing needed logistics before crew and the associated challenges of extended logistics conditioning"
+      }
+    },
+    {
+      "id": "N-MARS-EC-UM",
+      "name": "Mars uncrewed mobility transports cargo and conducts reconnaissance",
+      "kind": "Note",
+      "doc": "Uncrewed mobility aggregates autonomous and telerobotic systems that transport cargo, emplace infrastructure and conduct reconnaissance on Mars. No Mars elements are formally instantiated for this class.",
+      "links": [
+        {
+          "rel": "about",
+          "to": "EC-UM",
+          "stated": true,
+          "note": "Mars role of this element class"
+        }
+      ],
+      "source": {
+        "document": "ADD Volume 03 - Mars",
+        "section": "Elements and Assets > Uncrewed Mobility",
+        "quote": "autonomous and telerobotic systems that transport cargo, emplace infrastructure, and conduct reconnaissance on the surface of Mars"
+      }
+    },
+    {
+      "id": "MO-MARS-LPS",
+      "name": "Mars lunar and planetary science",
+      "kind": "MissionObjective",
+      "order": 1,
+      "doc": "Initial crewed missions to Mars will advance understanding of the inner solar system, the geologic processes on rocky worlds beyond Earth, and the origins of life.",
+      "links": [
+        {
+          "rel": "refine",
+          "to": "LPS",
+          "stated": true
+        },
+        {
+          "rel": "about",
+          "to": "SEG-4",
+          "stated": true,
+          "note": "Humans to Mars segment"
+        }
+      ],
+      "source": {
+        "document": "ADD Volume 03 - Mars",
+        "section": "Utilization Activities > Science Investigations",
+        "quote": "For lunar and planetary science objectives, initial crewed missions to Mars will advance humanity’s understanding of the inner solar system"
+      }
+    },
+    {
+      "id": "MO-MARS-HS",
+      "name": "Mars heliophysics science",
+      "kind": "MissionObjective",
+      "order": 2,
+      "doc": "Initial crewed missions to Mars will advance understanding of the Sun, including improving space weather observation and prediction, characterizing fundamental plasma processes, and documenting the history of the Sun as recorded in Martian regolith.",
+      "links": [
+        {
+          "rel": "refine",
+          "to": "HS",
+          "stated": true
+        },
+        {
+          "rel": "about",
+          "to": "SEG-4",
+          "stated": true,
+          "note": "Humans to Mars segment"
+        }
+      ],
+      "source": {
+        "document": "ADD Volume 03 - Mars",
+        "section": "Utilization Activities > Science Investigations",
+        "quote": "For heliophysics science objectives, initial crewed missions to Mars will advance humanity’s understanding of the Sun"
+      }
+    },
+    {
+      "id": "MO-MARS-HBS",
+      "name": "Mars human and biological science",
+      "kind": "MissionObjective",
+      "order": 3,
+      "doc": "Initial crewed missions to Mars will advance understanding of long-duration spaceflight effects on human health and performance and the development of effective countermeasures.",
+      "links": [
+        {
+          "rel": "refine",
+          "to": "HBS",
+          "stated": true
+        },
+        {
+          "rel": "about",
+          "to": "SEG-4",
+          "stated": true,
+          "note": "Humans to Mars segment"
+        }
+      ],
+      "source": {
+        "document": "ADD Volume 03 - Mars",
+        "section": "Utilization Activities > Science Investigations",
+        "quote": "For human and biological science objectives, initial crewed missions to Mars will advance humanity’s understanding of the long-duration spaceflight"
+      }
+    },
+    {
+      "id": "MO-MARS-PPS",
+      "name": "Mars physics and physical science",
+      "kind": "MissionObjective",
+      "order": 4,
+      "doc": "Initial crewed missions to Mars will advance understanding of fundamental physics utilizing the unique environments at and in transit to Mars.",
+      "links": [
+        {
+          "rel": "refine",
+          "to": "PPS",
+          "stated": true
+        },
+        {
+          "rel": "about",
+          "to": "SEG-4",
+          "stated": true,
+          "note": "Humans to Mars segment"
+        }
+      ],
+      "source": {
+        "document": "ADD Volume 03 - Mars",
+        "section": "Utilization Activities > Science Investigations",
+        "quote": "For physics and physical science objectives, initial crewed missions to Mars will advance humanity’s understanding of fundamental physics"
+      }
+    },
+    {
+      "id": "MO-MARS-SE",
+      "name": "Mars science-enabling technologies and competencies",
+      "kind": "MissionObjective",
+      "order": 5,
+      "doc": "Initial crewed missions to Mars will advance key technologies and operational competencies for science, including telerobotics, in-situ analysis, sample return, and more.",
+      "links": [
+        {
+          "rel": "refine",
+          "to": "SE",
+          "stated": true
+        },
+        {
+          "rel": "about",
+          "to": "SEG-4",
+          "stated": true,
+          "note": "Humans to Mars segment"
+        }
+      ],
+      "source": {
+        "document": "ADD Volume 03 - Mars",
+        "section": "Utilization Activities > Science Investigations",
+        "quote": "For science-enabling objectives, initial crewed missions to Mars will advance key technologies and operational competencies for science"
+      }
+    },
+    {
+      "id": "MO-MARS-AS",
+      "name": "Mars applied science",
+      "kind": "MissionObjective",
+      "order": 6,
+      "doc": "Initial crewed missions to Mars will conduct research that advances future Mars mission design and lays the foundation for human missions to other destinations in the solar system.",
+      "links": [
+        {
+          "rel": "refine",
+          "to": "AS",
+          "stated": true
+        },
+        {
+          "rel": "about",
+          "to": "SEG-4",
+          "stated": true,
+          "note": "Humans to Mars segment"
+        }
+      ],
+      "source": {
+        "document": "ADD Volume 03 - Mars",
+        "section": "Utilization Activities > Science Investigations",
+        "quote": "For applied science objectives, initial crewed missions to Mars will conduct research that advances future Mars mission design"
+      }
+    },
+    {
+      "id": "FD-M01",
+      "name": "Round-trip distance does not match 950 Moon round trips",
+      "kind": "Discrepancy",
+      "doc": "About 2 billion km is said to be roughly 950 round trips to the Moon, but a lunar round trip is about 770,000 km, so 950 round trips is about 730 million km (2 billion km is about 2,600 round trips).",
+      "attributes": {
+        "category": "arithmetic"
+      },
+      "links": [
+        {
+          "rel": "about",
+          "to": "EF-ROUND-TRIP",
+          "stated": true
+        }
+      ],
+      "source": {
+        "document": "ADD Volume 03 - Mars",
+        "section": "Campaign Definition > Unique Considerations for Mars",
+        "quote": "about 2 billion kilometers on the odometer — roughly equivalent to 950 round trips to the Moon"
+      }
+    },
+    {
+      "id": "FD-M02",
+      "name": "Misspelled white paper title Mars Transporatation",
+      "kind": "Discrepancy",
+      "doc": "The 2022 white paper title is misspelled \"Transporatation\".",
+      "attributes": {
+        "category": "typo"
+      },
+      "links": [
+        {
+          "rel": "about",
+          "to": "WP-2022-MARS-TRANSPORTATION",
+          "stated": true
+        }
+      ],
+      "source": {
+        "document": "ADD Volume 03 - Mars",
+        "section": "Campaign Definition > Unique Considerations for Mars > White Papers",
+        "quote": "2022 | Mars Transporatation"
+      }
+    },
+    {
+      "id": "FD-M03",
+      "name": "Associated gap tables are TG-XXXX and DN-XXX XX placeholders",
+      "kind": "Discrepancy",
+      "doc": "The Associated Technology Gaps and Associated Data Gaps tables of SR1, MTN, SCaN and SkyFall each hold three placeholder rows; element functional mappings for Mars are forward work.",
+      "attributes": {
+        "category": "placeholder"
+      },
+      "links": [
+        {
+          "rel": "about",
+          "to": "SR1",
+          "stated": true
+        },
+        {
+          "rel": "about",
+          "to": "MTN",
+          "stated": true
+        },
+        {
+          "rel": "about",
+          "to": "SCAN",
+          "stated": true
+        },
+        {
+          "rel": "about",
+          "to": "SKYFALL",
+          "stated": true
+        }
+      ],
+      "source": {
+        "document": "ADD Volume 03 - Mars",
+        "section": "Elements and Assets > Associated Technology Gaps",
+        "quote": "TG-XXXX | To be completed with content from decomposition spreadsheets after review period."
+      }
+    },
+    {
+      "id": "FD-M04",
+      "name": "Duplicated words in the Mars Telecommunications Network description",
+      "kind": "Discrepancy",
+      "doc": "\"develop the develop the\" is repeated.",
+      "attributes": {
+        "category": "typo"
+      },
+      "links": [
+        {
+          "rel": "about",
+          "to": "MTN",
+          "stated": true
+        }
+      ],
+      "source": {
+        "document": "ADD Volume 03 - Mars",
+        "section": "Elements and Assets > Communications and PNT > Mars Telecommunications Network",
+        "quote": "NASA has selected Blue Origin to develop the develop the Mars Telecommunications Network."
+      }
+    },
+    {
+      "id": "FD-M05",
+      "name": "Power section cites a Definition Tasks section that is titled differently",
+      "kind": "Discrepancy",
+      "doc": "The Power section refers to the \"Definition Tasks\" section, but the heading is \"Definition Task Outcomes\" under Mars Architecture Definition; the parenthesis is also never closed.",
+      "attributes": {
+        "category": "cross-reference"
+      },
+      "links": [
+        {
+          "rel": "about",
+          "to": "MD-07",
+          "stated": true
+        }
+      ],
+      "source": {
+        "document": "ADD Volume 03 - Mars",
+        "section": "Elements and Assets > Power",
+        "quote": "for more details on rationale, see the “Definition Tasks” section of this volume."
+      }
+    },
+    {
+      "id": "FD-M06",
+      "name": "Mars technology gap priorities skip numbers and bins are sparse",
+      "kind": "Discrepancy",
+      "doc": "The Mars technology gap table's priorities are not contiguous (e.g. 1, 2, 5, 6, 7 ... 11, 13, 15) because shared ranks are omitted without explanation, and the Bin column is filled only on the first row of each bin.",
+      "attributes": {
+        "category": "table"
+      },
+      "source": {
+        "document": "ADD Volume 03 - Mars",
+        "section": "Capability Gaps > Technology Gaps",
+        "quote": "TG-0806 | Payload Offloading, Handling, and Manipulation for Surface Assets | 2 |  |"
+      }
+    },
+    {
+      "id": "FD-M07",
+      "name": "MD-12 dated by year while other outcomes cite an Architecture Concept Review",
+      "kind": "Discrepancy",
+      "doc": "MD-12 is said to be decided \"In 2026\" with no review named, while MD-02, MD-04, MD-07 and MD-08 cite the Architecture Concept Review where they were adopted; MD-05 gives neither date nor review.",
+      "attributes": {
+        "category": "missing-information"
+      },
+      "links": [
+        {
+          "rel": "about",
+          "to": "MD-12",
+          "stated": true
+        },
+        {
+          "rel": "about",
+          "to": "MD-05",
+          "stated": true
+        }
+      ],
+      "source": {
+        "document": "ADD Volume 03 - Mars",
+        "section": "Campaign Definition > Mars Architecture Definition > MD-12",
+        "quote": "In 2026, the agency formally decided that the architecture shall provide systems that enable two-way communication"
+      }
+    },
+    {
+      "id": "FD-M08",
+      "name": "Garbled sentences in the Mars volume",
+      "kind": "Discrepancy",
+      "doc": "Several sentences are ungrammatical: \"At closest Mars ever approaches Earth is about\", \"must addressing atmospheric entry\", \"two Mars new definition task outcomes\", \"NASA’s designs its human exploration architecture\".",
+      "attributes": {
+        "category": "typo"
+      },
+      "source": {
+        "document": "ADD Volume 03 - Mars",
+        "section": "Campaign Definition > Unique Considerations for Mars",
+        "quote": "At closest Mars ever approaches Earth is about 54 million kilometers"
+      }
+    }
+  ]
+}

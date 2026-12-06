@@ -1,21 +1,22 @@
-"""Write the layered model (as built by build_model.py) to SysML v2 textual notation.
+"""Write the model (as import_docs.py builds it from the sources) in SysML v2 textual notation.
 
-The SysML is the model of record: the dashboard and notebooks read it back with SPARQL (through Sysmantic),
-so everything they show is encoded here.
+The SysML is the model of record: the documents read it back with SPARQL (through Sysmantic), so everything
+they show is encoded here.
 
 Encoding:
-- method / tailoring / domain layers are library packages of definitions;
+- the method and tailoring layers are library packages of definitions;
 - content elements are usages or definitions typed by (or specializing) tailoring kinds; each is
   declared with its ADD ID as its short name and its ADD title as its name (its ID when it has no
-  title), `<'HLS'> 'Human Landing System'`, and is referenced by its ID; it carries a `source`
-  attribute and its narrative as `doc`;
+  title), `<'HLS'> 'Human Landing System'`, and is referenced by its ID; it carries where it comes
+  from as `@Source` metadata (the documents and the section), about the model element rather than a
+  property of what it models, and its narrative as `doc`;
 - relationships SysML has are written as SysML writes them: a use case's `satisfy` and `perform`, an
   `allocate`, a `#refinement` dependency, and the ConOps steps as actions of their scenario in
   `first ... then ...` order;
 - the others are dependencies tagged with a relationship metadata kind from the method library,
-  e.g. `#Enables dependency from 'DN-001 L' to 'LPS-01 LM';`. Links that are a modeling judgment
-  carry a second tag, `#ModelerAsserted` or `#Inferred`;
-- phase-specific allocations live in one package per Moon Base phase, `'Allocations PH-1'` etc.
+  e.g. `#Enables dependency from 'DN-001 L' to 'LPS-01 LM';`;
+- links the sources do not state are not relationships: each is a `ModelingJudgment` record (Judgments);
+- phase-specific allocations and performances live in the Moon Base's time slices (`moonBase::'PH-1'`).
 """
 import json
 import re
@@ -28,7 +29,7 @@ REL_METADATA = {
     'measures': 'Measures', 'concernOf': 'ConcernOf', 'motivates': 'Motivates', 'partOf': 'PartOf', 'succeeds': 'Succeeds',
     'enables': 'Enables', 'supports': 'Supports', 'primarySubArchitecture': 'PrimarySubArchitecture',
     'addresses': 'Addresses', 'objectiveOf': 'ObjectiveOf', 'stepOf': 'StepOf', 'realizes': 'Realizes',
-    'informs': 'Informs', 'declaredUnallocated': 'DeclaredUnallocated',
+    'informs': 'Informs', 'declaredUnallocated': 'DeclaredUnallocated', 'occursIn': 'OccursIn', 'uses': 'Uses', 'about': 'About',
 }
 # kinds written in SysML's own notation, not as tagged dependencies: a concern's `stakeholder`
 # members, a requirement's `frame`, `first … then …`, the concerns a sub-architecture view's
@@ -36,18 +37,18 @@ REL_METADATA = {
 # and nesting, a phase's parts
 STANDARD = {'satisfies', 'performs', 'refines', 'allocatedTo', 'allocatedToClass', 'stepOf', 'concernOf', 'motivates', 'succeeds',
             'primarySubArchitecture', 'objectiveOf', 'realizes', 'activeIn', 'addresses', 'categorizedBy', 'partOf'}
-ASSERTION_TAG = {'modeler': 'ModelerAsserted', 'inferred from gap ID': 'Inferred'}
+ASSERTION_TAG = {}  # judgments are records (Judgments), not tagged links
 
 # method kind -> SysML v2 definition keyword
 METHOD_DEF = {
     'Need': 'requirement def', 'Goal': 'requirement def', 'Objective': 'requirement def',
     'MissionSuccessCriterion': 'requirement def', 'TechnicalRequirement': 'requirement def',
-    'KPP': 'requirement def', 'MOP': 'requirement def', 'TPM': 'requirement def', 'TechnologyNeed': 'concern def',
+    'KPP': 'requirement def', 'TechnologyNeed': 'concern def',
     'Stakeholder': 'part def', 'Concern': 'concern def', 'Risk': 'concern def', 'Scenario': 'use case def',
     'MissionPhase': 'occurrence def', 'Function': 'action def', 'LogicalElement': 'part def', 'View': 'view def',
     'Interface': 'interface def', 'ProductElement': 'part def', 'DesignAlternative': 'part def',
     'Decision': 'occurrence def', 'TradeStudy': 'analysis def', 'Baseline': 'occurrence def',
-    'Discrepancy': 'occurrence def',
+    'Discrepancy': 'occurrence def', 'TechnicalData': 'item def', 'Mission': 'occurrence def', 'TechnicalReview': 'occurrence def',
 }
 USAGE = {'requirement def': 'requirement', 'concern def': 'concern', 'part def': 'part', 'occurrence def': 'occurrence',
          'view def': 'view'}
@@ -72,19 +73,23 @@ TAILORING_ATTRS = {
     'OperationalDomain': [('order', INT, '[0..1]', 'order')],
     'ScenarioStep': [('order', INT, '[0..1]', 'order')],
     'SubArchitecture': [('letter', STR, '[0..1]', 'letter')],
-    'Element': [('volumes', STR, '[0..*]', 'volumes')],
     'TechnologyGap': [('priority', INT, '[0..1]', 'priority'), ('bin', INT, '[0..1]', 'bin'),
                       ('priorityLists', STR, '[0..*]', 'priority_lists'),
                       ('stateOfTheArt', STR, '[0..1]', None), ('performanceTarget', STR, '[0..1]', None),
-                      ('trl', INT, '[0..1]', None)],
+                      # Vol 00's four priority metrics, unscored in the sources
+                      ('criticality', 'ScalarValues::Real', '[0..1]', None), ('urgency', 'ScalarValues::Real', '[0..1]', None),
+                      ('breadth', 'ScalarValues::Real', '[0..1]', None), ('depth', 'ScalarValues::Real', '[0..1]', None)],
     'DataGap': [('tier', INT, '[0..1]', 'tier'), ('destinations', STR, '[0..*]', 'destinations'),
                 ('location', STR, '[0..*]', 'location'), ('dataType', STR, '[0..*]', 'data_type'),
                 ('targetMeasurement', STR, '[0..1]', 'target'), ('currentState', STR, '[0..1]', 'current_state'),
                 ('impactStatement', STR, '[0..1]', 'impact_statement'), ('benefitStatement', STR, '[0..1]', 'benefit_statement'),
-                ('impactDrivers', STR, '[0..*]', 'impact_drivers'), ('benefitDrivers', STR, '[0..*]', 'benefit_drivers')],
+                ('impactDrivers', STR, '[0..*]', 'impact_drivers'), ('benefitDrivers', STR, '[0..*]', 'benefit_drivers'),
+                ('priorityLists', STR, '[0..*]', 'priority_lists')],
     'DesignImplementation': [('vendor', STR, '[0..1]', 'vendor')],
-    'DefinitionTask': [('decided', STR, '[0..1]', 'decided'), ('review', STR, '[0..1]', 'review')],
+    'DefinitionTask': [('decided', INT, '[0..1]', 'decided'), ('review', STR, '[0..1]', 'review')],
     'SourceDiscrepancy': [('category', STR, '[0..1]', 'category')],
+    'ModelingJudgment': [('relation', STR, '[0..1]', 'relation'), ('linkedFrom', STR, '[0..1]', 'linked_from'),
+                         ('linkedTo', STR, '[0..1]', 'linked_to'), ('basis', STR, '[0..1]', 'basis')],
 }
 
 
@@ -99,6 +104,52 @@ def s(v):
 def decl(e):
     """A content element's declared short name (its ADD ID) and name (its title, else its ID)."""
     return f'<{q(e["id"])}> {q(e.get("decl_name") or e["id"])}'
+
+
+VOLUMES = {'00': 'ADD Volume 00 - Foundations', '01': 'ADD Volume 01 - Artemis', '02': 'ADD Volume 02 - Moon Base',
+           '03': 'ADD Volume 03 - Mars'}
+DECOMPOSITION, DATA_GAPS = 'Lunar Objective Decomposition (2026)', 'Architecture-Driven Data Gaps (2026)'
+
+
+def source_of(text, volumes=None):
+    """Where an element comes from, as one style: the documents (by their titles) and the section."""
+    text = (text or '').strip()
+    if not text or text == 'Model build':
+        return [], None  # made in building the model (a discrepancy found, a judgment): no source document
+    if volumes:
+        return [VOLUMES[v] for v in volumes if v in VOLUMES], None
+    m = re.match(r'Vols? (\d\d)(?:-(\d\d))?\s*(.*)$', text)
+    if m:
+        first, last = int(m.group(1)), int(m.group(2) or m.group(1))
+        section = re.sub(r'\s*\(RT-[^)]*\)|\s*\(Phase Three\+\)', '', m.group(3)).strip(' /') or None
+        return [VOLUMES[f'{v:02d}'] for v in range(first, last + 1)], section
+    if text.startswith('Decomposition workbook'):
+        section = re.sub(r'^Decomposition workbook[: ]*', '', text).replace(' CLEAN', '').strip(' ()') or None
+        return [DECOMPOSITION], (None if section and section.startswith('not described') else section)
+    if text.startswith('Data gaps workbook'):
+        return [DATA_GAPS], None
+    return [text], None
+
+
+def title_of(text):
+    """A source discrepancy's short title (its full statement is its doc)."""
+    rules = [
+        (r'^(\S+ \S) uses functional area (\S+) which is not defined in the Key sheet$', r'\2 used by \1 is undefined'),
+        (r'^Full Decomp lists a placeholder function "BLANK" under (.+)$', r'Placeholder function under \1'),
+        (r'^Full Decomp contains a placeholder use case "BLANK"$', 'Placeholder use case'),
+        (r'^Use case (\S+) appears in Full Decomp without its suffix.*$', r'\1 cited without its suffix'),
+        (r'^(\S+ \S+) text in Vol 02 \((\S+)\) differs from workbook$', r'\1 text differs between the volume and the workbook'),
+        (r'^(\S+ \S+) \(Objectives (\w+)\) cites (\S+ \S+) but Vol 00 defines (\S+ \S+)$', r'\1 cites \3 for \4'),
+        (r'^Goal "Lunar Infrastructure" abbreviated \(LS\).*$', 'Goal LS numbers its objectives LI'),
+        (r'^Characteristics & Needs.*$', 'Characteristics and needs not in the workbook'),
+        (r'^No off-nominal ConOps scenarios.*$', 'No off-nominal scenarios'),
+        (r'^(\d+) data gaps name a segment.*$', r'Segment in the Phase column of \1 data gaps'),
+        (r'^(\S+ \S) is in the (PH-\S+) allocation sheets but.*$', r'\1 allocated in \2 but not needed there'),
+    ]
+    for pattern, title in rules:
+        if re.match(pattern, text):
+            return re.sub(pattern, title, text)
+    return text
 
 
 def doc(text, indent):
@@ -162,9 +213,9 @@ KPP_MEASURES = {
     'KPP-01': ([('landedMass', 'ISQ::MassValue')], 'landedMass >= 1 [SI::tonne]'),
     'KPP-02': ([('deliveredMass', 'ISQ::MassValue')], 'deliveredMass > 5 [SI::tonne]'),
     'KPP-03': ([('offSurfaceCapacityMbps', 'ScalarValues::Real'), ('surfaceTerminals', 'ScalarValues::Integer'), ('usersPerTerminal', 'ScalarValues::Integer')],
-               'offSurfaceCapacityMbps <= 150 and surfaceTerminals >= 1 and usersPerTerminal >= 3'),
+               'offSurfaceCapacityMbps >= 150 and surfaceTerminals >= 1 and usersPerTerminal >= 3'),
     'KPP-04': ([('offSurfaceCapacityMbps', 'ScalarValues::Real'), ('surfaceTerminals', 'ScalarValues::Integer'), ('usersPerTerminal', 'ScalarValues::Integer')],
-               'offSurfaceCapacityMbps <= 550 and surfaceTerminals >= 3 and usersPerTerminal >= 5'),
+               'offSurfaceCapacityMbps >= 550 and surfaceTerminals >= 3 and usersPerTerminal >= 5'),
     'KPP-05': ([('powerSystems', 'ScalarValues::Integer'), ('generationPerSystem', 'ISQ::PowerValue'), ('hibernationDuration', 'ISQ::DurationValue')],
                'powerSystems >= 2 and generationPerSystem > 1 [SI::kW] and hibernationDuration > 120 [SI::h]'),
     'KPP-06': ([('distributedPower', 'ISQ::PowerValue'), ('powerLocations', 'ScalarValues::Integer'), ('centralPower', 'ISQ::PowerValue')],
@@ -197,7 +248,7 @@ TRADES = {
                'Multiple short-duration missions to different sites'],
               None,
               'A down-select by benefit and risk and cost removed all single-mission scenarios and the most expensive one.'),
-    'MD-05': ('Crew size trade', ['Crew of four', 'Crew of six'], 'Crew of four',
+    'MD-05': ('Crew size trade', ['Crew of four', 'Crew of six'], None,
               'Crew health and performance and mission and operational risk drove the decision: fewer than four crew is an unacceptable crew risk; six adds redundancy and opportunity but challenges feasibility.'),
     'MD-07': ('Surface power trade', ['Fission power', 'Photovoltaic arrays with energy storage'], 'Fission power',
               'Mitigating loss-of-mission risk: fission is robust to Martian environmental and atmospheric conditions and gives consistent power across landing sites and around the clock and through global dust storms.'),
@@ -205,7 +256,7 @@ TRADES = {
 
 def write_sysml(model, out_dir: Path):
     out_dir = Path(out_dir)
-    for sub in ('method', 'tailoring', 'domain', 'content'):
+    for sub in ('method', 'tailoring', 'content'):
         (out_dir / sub).mkdir(parents=True, exist_ok=True)
         for old in (out_dir / sub).glob('*.sysml'):  # drop files from earlier builds
             old.unlink()
@@ -228,14 +279,16 @@ def write_sysml(model, out_dir: Path):
             lines.append(f'        @SEProcess {{ process = {s(v["process"])}; section = {s(v["section"])}; }}')
             if k == 'Objective':
                 lines.append('        attribute isBinding : Boolean = false;  // objectives are not requirements (SEHB 4.1.1.2.3)')
-            for a in ('source', 'rationale', 'owner'):
-                lines.append(f'        attribute {a} : String[0..1];')
             lines.append('    }')
         lines.append('')
     lines += ['    // --- Annotations ---',
               '    metadata def SEProcess { attribute process : String; attribute section : String; }',
-              '    metadata def ModelerAsserted { doc /* A link asserted by the modeler, not stated in the sources. */ }',
-              '    metadata def Inferred { doc /* A link inferred from identifiers, not published in the sources. */ }',
+              '    metadata def Source {',
+              '        doc /* Where a model element comes from: the source document (and sheet), and the ADD volumes it appears in. */',
+              '        attribute document : String[0..*];',
+              '        attribute section : String[0..1];',
+              '        attribute quote : String[0..1];',
+              '    }',
               '', '    // --- Relationship kinds (applied as metadata on dependencies) ---']
     for m in sorted({v for k, v in REL_METADATA.items() if k not in STANDARD}):
         lines.append(f'    metadata def {m};')
@@ -246,29 +299,31 @@ def write_sysml(model, out_dir: Path):
     lines = ['library package ADDTailoring {',
              '    doc /* ADD-specific kinds, each specializing a SE Handbook concept. */',
              '    private import SEMethod::*;', '']
+    # what each field of a gap record means, as the sources define it
+    from extracted_writer import field_docs
+    field_doc, kind_fields = field_docs(model.get('extracted', []))
     for k, v in meta['tailoring'].items():
         # a Moon Base phase is a time slice of the Moon Base, so a part: the Moon Base during it
         kw = 'part def' if k in PHASE_KINDS else METHOD_DEF[v['specializes']]
-        if k == 'SubArchitecture':
-            # what every sub-architecture view looks at: each frames its own concerns in its `vp`
-            lines += ['    viewpoint def SubArchitectureViewpoint {',
-                      '        doc /* The concerns a sub-architecture addresses. */', '    }']
-        lines.append(f'    {kw} {k} :> {v["specializes"]} {{')
-        lines.append(f'        doc /* {v["description"]} Source: {v["source"]}. */')
+        if k in ('SubArchitecture', 'OperationalDomain'):
+            # what every sub-architecture or domain view looks at: each frames its own concerns in its `vp`
+            what = 'a sub-architecture' if k == 'SubArchitecture' else 'an operational domain'
+            lines += [f'    viewpoint def {k}Viewpoint {{',
+                      f'        doc /* The concerns {what} addresses. */', '    }']
+        lines.append(f'    {"abstract " if kw == "interface def" else ""}{kw} {k} :> {v["specializes"]} {{')
+        fields = ''.join(f'\n{f}: {t}' for f, t in kind_fields.get(k, []))
+        lines.append(f'        doc /* {v["description"]}' + (f'\n\nIts other fields:{fields}' if fields else '') + ' */')
         for name, typ, mult, _ in TAILORING_ATTRS.get(k, []):
-            lines.append(f'        attribute {name} : {typ}{mult};')
-        if k == 'SubArchitecture':
-            lines.append('        viewpoint vp : SubArchitectureViewpoint;')
+            d = field_doc.get((k, name), '').replace('*/', '* /')
+            lines.append(f'        attribute {name} : {typ}{mult}' + (f' {{ doc /* {d} */ }}' if d else ';'))
+        if k in ('SubArchitecture', 'OperationalDomain'):
+            lines.append(f'        viewpoint vp : {k}Viewpoint;')
         lines.append('    }')
     lines.append('}')
     (out_dir / 'tailoring' / 'ADDTailoring.sysml').write_text('\n'.join(lines) + '\n')
 
     # --- domain library ----------------------------------------------------------------
-    lines = ['library package SpaceDomain {', '    doc /* Space exploration domain vocabulary. */']
-    for k, vals in meta['domain'].items():
-        lines.append(f'    enum def {k} {{ ' + ' '.join(f'{v};' for v in vals) + ' }')
-    lines.append('}')
-    (out_dir / 'domain' / 'SpaceDomain.sysml').write_text('\n'.join(lines) + '\n')
+    # (no domain library: destinations are the volumes' words, Moon and Mars)
 
     # --- content -----------------------------------------------------------------------
     els = {e['id']: e for e in model['elements']}
@@ -298,15 +353,31 @@ def write_sysml(model, out_dir: Path):
         'Gaps': ['TechnologyGap', 'DataGap'],
         'Decisions': ['DefinitionTask'],
         'Discrepancies': ['SourceDiscrepancy'],
+        'Judgments': ['ModelingJudgment'],
     }
-    content_pkgs = list(FILES) + ['Traces']
+    # what was read from the sources' lists and prose (tools/extracted): its packages, and what it adds
+    # to elements the script import made
+    from extracted_writer import render as render_extracted, UNIMPORTED
+    existing_kind = {i: e['kind'] for i, e in els.items()}
+    fds = sum(1 for e in els.values() if e['kind'] == 'SourceDiscrepancy')
+    x_packages, x_extra, _, _ = render_extracted(model.get('extracted', []), existing_kind, q, s, doc,
+                                                 lambda i: (f'{phase_owner(els[i]["kind"])}::{q(i)}' if els[i]['kind'] in PHASE_KINDS else q(i)), fds)
+    # imported by the others: not the glossary and notes, whose names (Element, Mission) are not the kinds'
+    content_pkgs = list(FILES) + ['Traces'] + sorted(set(x_packages) - set(FILES) - {'Traces'} - set(UNIMPORTED))
     imports = ['    private import SEMethod::*;', '    private import ADDTailoring::*;'] + \
               [f'    private import {p}::*;' for p in content_pkgs]
 
     def body_of(e):
         out = []
-        if e['source']:
-            out.append(f'attribute :>> source = {s(e["source"])};')
+        # where it comes from: metadata about the model element, not an attribute of what it models
+        prov = []
+        docs, section = source_of(e['source'], e['attrs'].get('volumes') if e['kind'] == 'Element' else None)
+        if docs:
+            prov.append('document = ' + (s(docs[0]) if len(docs) == 1 else '(' + ', '.join(s(d) for d in docs) + ')') + ';')
+        if section:
+            prov.append(f'section = {s(section)};')
+        if prov:
+            out.append('@Source { ' + ' '.join(prov) + ' }')
         for name, _, mult, key in TAILORING_ATTRS.get(e['kind'], []):
             v = e['attrs'].get(key) if key else None
             if v is None or v == [] or v == '':
@@ -411,6 +482,10 @@ def write_sysml(model, out_dir: Path):
         for x in owned:
             namespace_of[x['id']] = owner
     reserved = set(els) | set(meta['method']) | set(meta['tailoring']) | set(meta['domain']) | {n for n, _ in PHASE_KINDS.values()} | {phase_owner(k) for k in PHASE_KINDS}
+    # a source discrepancy by a short title; its full statement is its doc
+    for e in els.values():
+        if e['kind'] == 'SourceDiscrepancy':
+            e['name'] = title_of(e['text'] or e['name'])
     titled = defaultdict(list)
     for e in els.values():
         if e['name'] and e['name'] != e['id']:
@@ -524,7 +599,7 @@ def write_sysml(model, out_dir: Path):
     def criteria(e):
         out = []
         for c in criteria_of.get(e['id'], []):
-            body = doc(c['text'], '            ') + ''.join(f'            {a}\n' for a in body_of(c))
+            body = doc(c['text'], '            ') + ''.join(f'            {a}\n' for a in body_of(c)) + ''.join(f'    {x}\n' for x in x_extra.get(c['id'], []))
             out.append(f'        requirement {decl(c)} : {c["kind"]}' + (' {\n' + body + '        }' if body else ';'))
         return ''.join(f'{x}\n' for x in out)
 
@@ -553,19 +628,7 @@ def write_sysml(model, out_dir: Path):
         # a KPP: its subject (the element class, inferred) and its constraint on the subject's measures
         if e['id'] in KPP_MEASURES:
             attrs, constraint = KPP_MEASURES[e['id']]
-            cls = KPP_SUBJECT[e['id']]
-            subj = subject_name(cls)
-            for name, _ in attrs:
-                constraint = re.sub(rf'\b{name}\b', f'{subj}.{name}', constraint)
-            return [f'subject {subj} : Elements::{q(cls)} {{ @Inferred; }}', f'require constraint {{ {constraint} }}']
-        # an element class: the measures its KPPs constrain, each once
-        if e['kind'] == 'ElementClass':
-            seen = {}
-            for kpp, cls in KPP_SUBJECT.items():
-                if cls == e['id']:
-                    for name, typ in KPP_MEASURES[kpp][0]:
-                        seen.setdefault(name, typ)
-            return [f'{MOP} {name} : {typ};' for name, typ in seen.items()]
+            return [f'{MOP} {name} : {typ};' for name, typ in attrs] + [f'require constraint {{ {constraint} }}']
         return []
 
     def satisfies(e):
@@ -589,13 +652,15 @@ def write_sysml(model, out_dir: Path):
             items = [e for e in els.values() if e['kind'] == kind and e['id'] not in in_scenario]
             if not items:
                 continue
-            lines.append(f'    // {kind} ({len(items)})')
             if kind in PHASE_KINDS:
                 lines += phases(kind, items) + ['']
                 continue
             kw = METHOD_DEF[tail[kind]['specializes']]
             for e in items:
-                body = doc(e['text'], '        ') + ''.join(f'        {a}\n' for a in body_of(e) + realizes(e) + measures(e) + trade(e) + stakeholder_members(e) + members(e) + satisfies(e) + viewpoint(e) + exposes(e)) + steps(e) + criteria(e) + areas(e)
+                # its description, unless it only repeats its name
+                said = (e['text'] or '').strip()
+                said = '' if said in (e['name'], f'Key Performance Parameter: {e["name"]}', f'{e["name"]}.') else said
+                body = doc(said, '        ') + ''.join(f'        {a}\n' for a in body_of(e) + realizes(e) + measures(e) + trade(e) + stakeholder_members(e) + members(e) + satisfies(e) + viewpoint(e) + exposes(e)) + steps(e) + criteria(e) + areas(e) + ''.join(f'{x}\n' for x in x_extra.get(e['id'], []))
                 if kw in ('use case def', 'action def'):
                     head = f'    {kw} {decl(e)} :> {kind}'
                 elif kind == 'ElementClass':
@@ -623,11 +688,23 @@ def write_sysml(model, out_dir: Path):
             continue  # written inside the element
         by_kind[r['kind']].append(r)
     for kind, rs in by_kind.items():
-        lines.append(f'    // {kind} ({len(rs)})')
         lines += [dep(r) for r in rs]
         lines.append('')
     lines.append('}')
     (out_dir / 'content' / 'Traces.sysml').write_text('\n'.join(lines) + '\n')
+
+    for pkg in [p for p in x_packages if p in FILES or p == 'Traces']:
+        path = out_dir / 'content' / f'{pkg}.sysml'
+        text = path.read_text().rstrip()
+        assert text.endswith('}')
+        path.write_text(text[:-1].rstrip() + '\n' + '\n'.join(x_packages.pop(pkg)) + '\n}\n')
+    for pkg, decls in x_packages.items():
+        if pkg == 'Glossary':
+            # terms and their definitions: nothing to import
+            (out_dir / 'content' / f'{pkg}.sysml').write_text('\n'.join([f'package {pkg} {{'] + decls + ['}']) + '\n')
+            continue
+        lines = [f'package {pkg} {{', '    private import ModelingMetadata::*;'] + [i for i in imports if not i.endswith(f' {pkg}::*;')] + [''] + decls + ['}']
+        (out_dir / 'content' / f'{pkg}.sysml').write_text('\n'.join(lines) + '\n')
 
     # phase-specific allocations are written in their phases
     (out_dir / 'content' / 'FunctionAllocations.sysml').unlink(missing_ok=True)

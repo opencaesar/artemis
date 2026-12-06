@@ -1,0 +1,1180 @@
+{
+ "records": [
+  {
+   "id": "N-GF-1",
+   "name": "Moon Base cargo transport grows in frequency and mass",
+   "kind": "Note",
+   "doc": "For the Moon Base, cargo transport elements and assets deliver infrastructure, logistics, and other payloads with increasing frequency and total mass. This is an essential capability for enabling any Moon Base capability; cargo landers form the backbone of the surface access and cargo delivery capability domain. As the Moon Base evolves, this element class can grow to include additional transportation systems, more frequent missions, and larger masses.",
+   "attributes": {
+    "campaign": "Moon Base"
+   },
+   "links": [
+    {
+     "rel": "about",
+     "to": "EC-CT",
+     "stated": true,
+     "note": "Moon Base capability evolution of this element class"
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Elements and Assets > Cargo Transport > Capability Evolution",
+    "quote": "cargo landers form the backbone of the surface access and cargo delivery capability domain described above"
+   }
+  },
+  {
+   "id": "N-GF-2",
+   "name": "Moon Base C&PNT networks serve nearly every element",
+   "kind": "Note",
+   "doc": "The communications, positioning, navigation, and timing element class includes the networks and systems that enable communication and data exchange between Moon Base users on the surface, in cislunar space, and on Earth. It enables the operations described in the communications and PNT operational domain. Nearly every Moon Base element and asset is a user of communications and positioning, navigation, and timing.",
+   "attributes": {
+    "campaign": "Moon Base"
+   },
+   "links": [
+    {
+     "rel": "about",
+     "to": "EC-CPNT",
+     "stated": true,
+     "note": "Moon Base capability evolution of this element class"
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Elements and Assets > Communications and Positioning, Navigation, and Timing > Capability Evolution",
+    "quote": "Nearly every Moon Base element and asset is a user of communications and positioning, navigation, and timing."
+   }
+  },
+  {
+   "id": "N-GF-3",
+   "name": "Moon Base crewed mobility expands range and capacity",
+   "kind": "Note",
+   "doc": "The crewed mobility element class includes the systems that enable astronauts to move around, within, and beyond the Moon Base. Early systems, like the initial Lunar Terrain Vehicle, will provide basic mobility capabilities, with future systems expanding range and capacity to enable more ambitious exploration. Future iterations of mobility systems can increase capabilities and respond to emergent needs identified by early Moon Base operations.",
+   "attributes": {
+    "campaign": "Moon Base"
+   },
+   "links": [
+    {
+     "rel": "about",
+     "to": "EC-CM",
+     "stated": true,
+     "note": "Moon Base capability evolution of this element class"
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Elements and Assets > Crewed Mobility > Capability Evolution",
+    "quote": "Early systems, like the initial Lunar Terrain Vehicle, will provide basic mobility capabilities, with future systems expanding range and capacity"
+   }
+  },
+  {
+   "id": "N-GF-4",
+   "name": "Artemis provides crewed transport to the Moon Base",
+   "kind": "Note",
+   "doc": "The Artemis program provides transportation to and from the Moon Base. The Human Landing System is also captured here, as it provides important functions on the surface during Moon Base operations.",
+   "attributes": {
+    "campaign": "Moon Base"
+   },
+   "links": [
+    {
+     "rel": "about",
+     "to": "EC-CRT",
+     "stated": true,
+     "note": "Moon Base capability evolution of this element class"
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Elements and Assets > Crewed Transport > Capability Evolution",
+    "quote": "The Artemis program provides transportation to and from the Moon Base."
+   }
+  },
+  {
+   "id": "N-GF-5",
+   "name": "Moon Base Earth ground services evolve to more launch and recovery",
+   "kind": "Note",
+   "doc": "For the Moon Base, the Earth ground services element class includes all of the systems that enable launch, landing, and recovery, including future sample return handling and curation facilities and command centers, as well as commercial services. As exploration and Moon Base operations expand, this element class can evolve to support additional launch capacity, more frequent recovery, refurbishment of reusable systems, and handling of sensitive materials (e.g., nuclear reactor fuel).",
+   "attributes": {
+    "campaign": "Moon Base"
+   },
+   "links": [
+    {
+     "rel": "about",
+     "to": "EC-EGS",
+     "stated": true,
+     "note": "Moon Base capability evolution of this element class"
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Elements and Assets > Earth Ground Services > Capability Evolution",
+    "quote": "this element class can evolve to support additional launch capacity, more frequent recovery, refurbishment of reusable systems, and handling of sensitive materials"
+   }
+  },
+  {
+   "id": "N-GF-6",
+   "name": "Moon Base EVA systems enhanced by further procurement",
+   "kind": "Note",
+   "doc": "For the Moon Base, the extravehicular activities element class includes the systems that enable astronauts to conduct EVAs and Moonwalks: space suits, tools, and equipment. As the Moon Base evolves, NASA can procure additional systems to continue to enhance EVA capabilities and maximize exploration returns.",
+   "attributes": {
+    "campaign": "Moon Base"
+   },
+   "links": [
+    {
+     "rel": "about",
+     "to": "EC-EVA",
+     "stated": true,
+     "note": "Moon Base capability evolution of this element class"
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Elements and Assets > Extravehicular Activities > Capability Evolution",
+    "quote": "NASA can procure additional systems to continue to enhance EVA capabilities and maximize exploration returns."
+   }
+  },
+  {
+   "id": "N-GF-7",
+   "name": "Moon Base habitation grows from Pressurized Rover to modular habitats",
+   "kind": "Note",
+   "doc": "For the Moon Base, the habitation element class provides habitable volumes for crew to live and work on the Moon. Initial systems like the Pressurized Rover will provide small-scale habitation, but as the Moon Base evolves, additional modular habitats will add scalable volume, enabling more crew, longer mission durations, modular logistics capabilities, and increasing intravehicular activities.",
+   "attributes": {
+    "campaign": "Moon Base"
+   },
+   "links": [
+    {
+     "rel": "about",
+     "to": "EC-HAB",
+     "stated": true,
+     "note": "Moon Base capability evolution of this element class"
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Elements and Assets > Habitation > Capability Evolution",
+    "quote": "Initial systems like the Pressurized Rover will provide small-scale habitation"
+   }
+  },
+  {
+   "id": "N-GF-8",
+   "name": "Moon Base logistics scale with crew and mission duration",
+   "kind": "Note",
+   "doc": "Logistics (food, water, gasses, clothing, and other supplies) are essential for sustaining crewed missions to the Moon Base. The logistics element class includes the systems that package, sustain, and deliver logistics to the Moon Base. As the Moon Base grows to accommodate more crew and longer mission durations, logistics capabilities scale up to include regular deliveries, larger masses, and more robust containers and packaging.",
+   "attributes": {
+    "campaign": "Moon Base"
+   },
+   "links": [
+    {
+     "rel": "about",
+     "to": "EC-LOG",
+     "stated": true,
+     "note": "Moon Base capability evolution of this element class"
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Elements and Assets > Logistics > Capability Evolution",
+    "quote": "logistics capabilities scale up accordingly to include regular deliveries, larger masses, and more robust containers and packaging"
+   }
+  },
+  {
+   "id": "N-GF-9",
+   "name": "Moon Base power grows from self-sufficient systems to external augmentation",
+   "kind": "Note",
+   "doc": "The Moon Base power grid generates, stores, and distributes power among many different systems; the power element class includes all of the systems that enable this capability. Initial Moon Base systems are self-sufficient from a power perspective, with additional power capabilities including thermal management and survive-the-night systems. As the Moon Base grows, power systems will scale up to provide external power augmentation to other systems (e.g., powering habitats and recharging mobility systems).",
+   "attributes": {
+    "campaign": "Moon Base"
+   },
+   "links": [
+    {
+     "rel": "about",
+     "to": "EC-PWR",
+     "stated": true,
+     "note": "Moon Base capability evolution of this element class"
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Elements and Assets > Power > Capability Evolution",
+    "quote": "Initial Moon Base systems are self-sufficient from a power perspective"
+   }
+  },
+  {
+   "id": "N-GF-10",
+   "name": "Moon Base uncrewed mobility transports more mass over longer distances",
+   "kind": "Note",
+   "doc": "For the Moon Base, the uncrewed mobility element class includes the autonomous and robotic mobility systems that transport cargo on the surface, emplace infrastructure, and conduct reconnaissance. Initial systems provide basic mobility and enable NASA to characterize the local environment. As other capabilities scale up, uncrewed mobility systems will transport more mass for longer distances and enable an increasing diversity of operations.",
+   "attributes": {
+    "campaign": "Moon Base"
+   },
+   "links": [
+    {
+     "rel": "about",
+     "to": "EC-UM",
+     "stated": true,
+     "note": "Moon Base capability evolution of this element class"
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Elements and Assets > Uncrewed Mobility > Capability Evolution",
+    "quote": "uncrewed mobility systems will transport more mass for longer distances and enable an increasing diversity of operations"
+   }
+  },
+  {
+   "id": "N-GF-11",
+   "name": "Moon Base utilization runs constantly in crewed and uncrewed periods",
+   "kind": "Note",
+   "doc": "For the Moon Base, the utilization element class includes the many systems and assets that enable utilization: scientific investigations, technology demonstrations, knowledge gathering, and inspiration activities. The Moon Base will conduct utilization activities constantly, during both crewed and uncrewed periods.",
+   "attributes": {
+    "campaign": "Moon Base"
+   },
+   "links": [
+    {
+     "rel": "about",
+     "to": "EC-UTL",
+     "stated": true,
+     "note": "Moon Base capability evolution of this element class"
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Elements and Assets > Utilization > Capability Evolution",
+    "quote": "The Moon Base will conduct utilization activities constantly, during both crewed and uncrewed periods."
+   }
+  },
+  {
+   "id": "N-GF-12",
+   "name": "Artemis C&PNT services from Earth lunar orbit and surface demonstrations",
+   "kind": "Note",
+   "doc": "Artemis users rely on communications and positioning, navigation, and timing (C&PNT) services provided through a combination of elements on Earth, in lunar orbit, and demonstrations of systems on the lunar surface.",
+   "attributes": {
+    "campaign": "Artemis"
+   },
+   "links": [
+    {
+     "rel": "about",
+     "to": "EC-CPNT",
+     "stated": true,
+     "note": "Artemis role of this element class"
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 01 - Artemis",
+    "section": "Elements and Assets > Communications and Positioning, Navigation, and Timing",
+    "quote": "Artemis users rely on communications and positioning, navigation, and timing (C&PNT) services"
+   }
+  },
+  {
+   "id": "N-GF-13",
+   "name": "Artemis transportation class carries crew and cargo to the lunar surface",
+   "kind": "Note",
+   "doc": "For the Artemis campaign, the transportation element class includes the elements that safely transport crew from Earth to the lunar surface and back, as well as uncrewed elements that can transport cargo and lunar surface elements to the lunar surface: currently the Space Launch System, Orion, the Human Landing System and the Human-Class Delivery Lander. Additional commercial providers may offer capabilities to replace or complement these elements.",
+   "attributes": {
+    "campaign": "Artemis"
+   },
+   "links": [
+    {
+     "rel": "about",
+     "to": "EC-CRT",
+     "stated": true,
+     "note": "Artemis role of this element class"
+    },
+    {
+     "rel": "about",
+     "to": "SLS",
+     "stated": true,
+     "note": "current member"
+    },
+    {
+     "rel": "about",
+     "to": "HLS",
+     "stated": true,
+     "note": "current member"
+    },
+    {
+     "rel": "about",
+     "to": "HDL",
+     "stated": true,
+     "note": "current member"
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 01 - Artemis",
+    "section": "Elements and Assets > Crewed Transport",
+    "quote": "These currently include the Space Launch System rocket, Orion spacecraft, Human Landing System, and the Human-Class Delivery Lander."
+   }
+  },
+  {
+   "id": "N-GF-14",
+   "name": "Artemis Earth ground services include EGS and commercial providers",
+   "kind": "Note",
+   "doc": "For the Artemis campaign, the Earth ground services element class includes the elements that enable launch and recovery of crew and spacecraft, as well as sample recovery and curation; currently NASA's Exploration Ground Systems program and activities by commercial providers (e.g., Human Landing System providers).",
+   "attributes": {
+    "campaign": "Artemis"
+   },
+   "links": [
+    {
+     "rel": "about",
+     "to": "EC-EGS",
+     "stated": true,
+     "note": "Artemis role of this element class"
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 01 - Artemis",
+    "section": "Elements and Assets > Earth Ground Services",
+    "quote": "This currently includes NASA’s Exploration Ground Systems program, as well as activities by commercial providers (e.g., Human Landing System providers)."
+   }
+  },
+  {
+   "id": "N-GF-15",
+   "name": "Artemis EVA class may procure xEVA suits from different vendors",
+   "kind": "Note",
+   "doc": "For the Artemis campaign, the extravehicular activities element class includes the spacesuits crewmembers will use to walk on the surface of the Moon and conduct other EVAs, currently the xEVA System. As the Artemis campaign evolves, NASA could procure xEVA suits from different vendors or include upgrades.",
+   "attributes": {
+    "campaign": "Artemis"
+   },
+   "links": [
+    {
+     "rel": "about",
+     "to": "EC-EVA",
+     "stated": true,
+     "note": "Artemis role of this element class"
+    },
+    {
+     "rel": "about",
+     "to": "XEVAS",
+     "stated": true,
+     "note": "current member"
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 01 - Artemis",
+    "section": "Elements and Assets > Extravehicular Activities > Capability Evolution",
+    "quote": "As the Artemis campaign evolves, NASA could procure xEVA suits from different vendors or include upgrades."
+   }
+  },
+  {
+   "id": "N-GF-16",
+   "name": "Artemis utilization payloads and equipment class",
+   "kind": "Note",
+   "doc": "For the Artemis campaign, the utilization payloads and equipment element class includes the elements, tools, and resources crewmembers will use to conduct scientific investigations, technology demonstrations, and inspiration and outreach activities on the lunar surface and in space. It represents a wide variety of individual assets as a single category, as the full list is highly dynamic.",
+   "attributes": {
+    "campaign": "Artemis"
+   },
+   "links": [
+    {
+     "rel": "about",
+     "to": "EC-UTL",
+     "stated": true,
+     "note": "the source names it the utilization payloads and equipment element class"
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 01 - Artemis",
+    "section": "Elements and Assets > Utilization Payloads and Equipment",
+    "quote": "This element class represents a wide variety of individual assets as a single category, as the full list is highly dynamic."
+   }
+  },
+  {
+   "id": "N-GF-17",
+   "name": "Mars cargo transport offers opportunities for new propulsion techniques",
+   "kind": "Note",
+   "doc": "For the Humans to Mars segment, the cargo transport element class also offers opportunities to advance new or innovative propulsion techniques, enabling features of the crewed transportation architecture.",
+   "attributes": {
+    "campaign": "Mars"
+   },
+   "links": [
+    {
+     "rel": "about",
+     "to": "EC-CT",
+     "stated": true,
+     "note": "Mars role of this element class"
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 03 - Mars",
+    "section": "Elements and Assets > Cargo Transport",
+    "quote": "The element class also offers opportunities to advance new or innovative propulsion techniques, enabling features of the crewed transportation architecture."
+   }
+  },
+  {
+   "id": "N-GF-18",
+   "name": "Mars power builds on Moon Base nuclear power development",
+   "kind": "Note",
+   "doc": "For the Humans to Mars segment, the power element class aggregates elements that generate, store, and distribute electrical power to human exploration assets on the Mars surface. In 2024, NASA selected nuclear fission as the primary surface power generation technology. NASA is currently developing nuclear and other power capabilities for the Moon Base; these efforts will serve as a foundation for NASA's surface power strategy for Mars. No Mars elements are formally instantiated for this class.",
+   "attributes": {
+    "campaign": "Mars"
+   },
+   "links": [
+    {
+     "rel": "about",
+     "to": "EC-PWR",
+     "stated": true,
+     "note": "Mars role of this element class"
+    },
+    {
+     "rel": "about",
+     "to": "MD-07",
+     "stated": true,
+     "note": "rationale for the fission selection is in this definition task"
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 03 - Mars",
+    "section": "Elements and Assets > Power",
+    "quote": "In 2024, NASA selected nuclear fission as the primary surface power generation technology"
+   }
+  },
+  {
+   "id": "N-GF-19",
+   "name": "Mars utilization enables science technology and inspiration",
+   "kind": "Note",
+   "doc": "For the Humans to Mars segment, the utilization element class aggregates Mars architecture systems enabling scientific investigations, technology demonstrations, and activities meant to inspire humanity.",
+   "attributes": {
+    "campaign": "Mars"
+   },
+   "links": [
+    {
+     "rel": "about",
+     "to": "EC-UTL",
+     "stated": true,
+     "note": "Mars role of this element class"
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 03 - Mars",
+    "section": "Elements and Assets > Utilization",
+    "quote": "the utilization element class aggregates Mars architecture systems enabling scientific investigations, technology demonstrations, and activities meant to inspire humanity"
+   }
+  },
+  {
+   "id": "N-GF-20",
+   "name": "HLS transports crew between a staging vehicle and the lunar surface",
+   "kind": "Note",
+   "doc": "The Human Landing System transports crew members, support payloads, cargo, and logistics between a crew staging vehicle orbiting the Moon (e.g., Orion) and the lunar surface. On the surface, HLS offers a habitable volume, consumables, and other features that enable crew surface stays and lunar surface EVAs. HLS also accommodates utilization payloads inside the cabin and attached to its exterior. Specific HLS capabilities depend on the design implementation approach of its commercial provider.",
+   "attributes": {
+    "campaign": "Moon Base"
+   },
+   "links": [
+    {
+     "rel": "about",
+     "to": "HLS",
+     "stated": true,
+     "note": "Moon Base volume description"
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Elements and Assets > Crewed Transport > Human Landing System",
+    "quote": "HLS also accommodates utilization payloads inside the cabin and attached to its exterior."
+   }
+  },
+  {
+   "id": "N-GF-21",
+   "name": "HLS is an Artemis element important to Moon Base operations",
+   "kind": "Note",
+   "doc": "The Human Landing System is an Artemis element, but provides important functionality for Moon Base operations.",
+   "attributes": {
+    "campaign": "Moon Base"
+   },
+   "links": [
+    {
+     "rel": "about",
+     "to": "HLS",
+     "stated": true
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Elements and Assets > Crewed Transport > Human Landing System",
+    "quote": "Note: The Human Landing System is an Artemis element, but provides important functionality for Moon Base operations."
+   }
+  },
+  {
+   "id": "N-GF-22",
+   "name": "SCaN provides C&PNT services through the NSN and DSN",
+   "kind": "Note",
+   "doc": "NASA's Space Communications and Navigation (SCaN) program provides communications, positioning, navigation, and timing services to missions through two subnets: the Near Space Network (NSN) and the Deep Space Network (DSN). These networks include direct-with-Earth, space relay, and surface assets and services offered through government, commercial, and international providers, and comprise efforts to augment or improve those assets and services. For the Moon Base, the C&PNT element class is captured by this element, which includes multiple subsidiary systems.",
+   "attributes": {
+    "campaign": "Moon Base"
+   },
+   "links": [
+    {
+     "rel": "about",
+     "to": "SCAN",
+     "stated": true,
+     "note": "Moon Base volume description"
+    },
+    {
+     "rel": "about",
+     "to": "EC-CPNT",
+     "stated": true,
+     "note": "captured by the SCAN element for the Moon Base"
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Elements and Assets > Communications and Positioning, Navigation, and Timing > Space Communications and Navigation Networks",
+    "quote": "provides communications, positioning, navigation, and timing services to missions through two subnets: the Near Space Network (NSN) and the Deep Space Network (DSN)"
+   }
+  },
+  {
+   "id": "N-GF-23",
+   "name": "LCRNS validates commercial lunar relay services",
+   "kind": "Note",
+   "doc": "The NSN Lunar Communications Relay and Navigation Systems (LCRNS) project validates commercial lunar relay services. The NSN, through the Commercial Services contract, is contracting with commercial service providers to establish communication and PNT services that will be able to support cislunar users.",
+   "attributes": {
+    "campaign": "Moon Base"
+   },
+   "links": [
+    {
+     "rel": "about",
+     "to": "LCRNS",
+     "stated": true
+    },
+    {
+     "rel": "about",
+     "to": "SCAN",
+     "stated": true,
+     "note": "LCRNS is an NSN project of SCaN"
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Elements and Assets > Communications and Positioning, Navigation, and Timing > Space Communications and Navigation Networks",
+    "quote": "The NSN Lunar Communications Relay and Navigation Systems (LCRNS) project validates commercial lunar relay services."
+   }
+  },
+  {
+   "id": "N-GF-24",
+   "name": "xEVA System is a next-generation lunar surface spacesuit",
+   "kind": "Note",
+   "doc": "The Exploration Extravehicular Activity (xEVA) System is a next-generation spacesuit that allows crew members to perform extravehicular exploration, research, construction, servicing, repairs, and utilization on the lunar surface. It includes a portable life support system and maximizes mobility and freedom of movement. The suit enables traverse and utilization activities, which may include augmentation by robotic systems and rovers. The xEVA System includes suits, tools, and vehicle interface equipment.",
+   "attributes": {
+    "campaign": "Moon Base"
+   },
+   "links": [
+    {
+     "rel": "about",
+     "to": "XEVAS",
+     "stated": true,
+     "note": "Moon Base volume description"
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Elements and Assets > Extravehicular Activities > Exploration Extravehicular Activity System",
+    "quote": "The suit enables traverse and utilization activities, which may include augmentation by robotic systems and rovers."
+   }
+  },
+  {
+   "id": "N-GF-25",
+   "name": "Artemis program office manages Human-class Delivery Lander development",
+   "kind": "Note",
+   "doc": "The Artemis program office also manages development of the Human-class Delivery Landers, uncrewed cargo delivery systems detailed in the Moon Base volume.",
+   "attributes": {
+    "campaign": "Artemis"
+   },
+   "links": [
+    {
+     "rel": "about",
+     "to": "HDL",
+     "stated": true
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 01 - Artemis",
+    "section": "Elements and Assets > Crewed Transport > Human Landing System",
+    "quote": "The Artemis program office also manages development of the Human-class Delivery Landers."
+   }
+  },
+  {
+   "id": "N-GF-26",
+   "name": "HLS docks with Orion and descends with crew to the South Pole region",
+   "kind": "Note",
+   "doc": "The Human Landing System is the mode of transportation that will take astronauts to the lunar surface as part of the Artemis program. Partner-provided Human Landing Systems will dock with the Orion Spacecraft in lunar orbit and then descend with crew to the lunar South Pole region. It is also included in the Moon Base volume to reflect the critical functions it enables for the Moon Base, particularly for habitation in early phases.",
+   "attributes": {
+    "campaign": "Artemis"
+   },
+   "links": [
+    {
+     "rel": "about",
+     "to": "HLS",
+     "stated": true,
+     "note": "Artemis volume description"
+    },
+    {
+     "rel": "about",
+     "to": "ORION",
+     "stated": true,
+     "note": "HLS docks with Orion in lunar orbit"
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 01 - Artemis",
+    "section": "Elements and Assets > Crewed Transport > Human Landing System",
+    "quote": "Partner-provided Human Landing Systems will dock with the Orion Spacecraft in lunar orbit and then descend with crew to the lunar South Pole region."
+   }
+  },
+  {
+   "id": "N-GF-27",
+   "name": "Iterative and modular approach replaces large monolithic assets",
+   "kind": "Note",
+   "doc": "Past assumptions were that lunar exploration would be feasible via large, monolithic, self-sufficient assets. However, analysis and early system definition efforts have revealed that large, fully independent systems are costly, time-consuming, and overburdened by the lunar surface environment. NASA is now employing an iterative and modular approach to initiate and grow the Moon Base. The advanced nature of the technologies involved and the need for robustness implore dissimilar redundancies along a focused developmental path.",
+   "attributes": {
+    "topic": "strategy"
+   },
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Moon Base Vision and Strategy",
+    "quote": "Past assumptions were that lunar exploration would be feasible via large, monolithic, self-sufficient assets."
+   }
+  },
+  {
+   "id": "N-GF-28",
+   "name": "Phase 1 uses an accelerated lander approach",
+   "kind": "Note",
+   "doc": "In Phase 1, NASA is using an accelerated lander approach to progress reliable landing capabilities and enable reconnaissance of key locations of interest to inform later planning.",
+   "attributes": {
+    "topic": "strategy"
+   },
+   "links": [
+    {
+     "rel": "about",
+     "to": "PH-1",
+     "stated": true
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Phased Implementation > Moon Base Phases",
+    "quote": "In Phase 1, NASA is using an accelerated lander approach to progress reliable landing capabilities"
+   }
+  },
+  {
+   "id": "N-GF-29",
+   "name": "Moon Base science in planetary science",
+   "kind": "Note",
+   "doc": "The Moon Base will enable cutting-edge science in a wide variety of disciplines, including planetary science.",
+   "attributes": {
+    "campaign": "Moon Base",
+    "activity": "science"
+   },
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Utilization Activities > Science Investigations",
+    "quote": "The Moon Base will enable cutting-edge science in a wide variety of disciplines, including planetary science, human health, heliophysics, astrophysics, and more."
+   }
+  },
+  {
+   "id": "N-GF-30",
+   "name": "Moon Base science in human health",
+   "kind": "Note",
+   "doc": "The Moon Base will enable cutting-edge science in a wide variety of disciplines, including human health.",
+   "attributes": {
+    "campaign": "Moon Base",
+    "activity": "science"
+   },
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Utilization Activities > Science Investigations",
+    "quote": "The Moon Base will enable cutting-edge science in a wide variety of disciplines, including planetary science, human health, heliophysics, astrophysics, and more."
+   }
+  },
+  {
+   "id": "N-GF-31",
+   "name": "Moon Base science in heliophysics",
+   "kind": "Note",
+   "doc": "The Moon Base will enable cutting-edge science in a wide variety of disciplines, including heliophysics.",
+   "attributes": {
+    "campaign": "Moon Base",
+    "activity": "science"
+   },
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Utilization Activities > Science Investigations",
+    "quote": "The Moon Base will enable cutting-edge science in a wide variety of disciplines, including planetary science, human health, heliophysics, astrophysics, and more."
+   }
+  },
+  {
+   "id": "N-GF-32",
+   "name": "Moon Base science in astrophysics",
+   "kind": "Note",
+   "doc": "The Moon Base will enable cutting-edge science in a wide variety of disciplines, including astrophysics.",
+   "attributes": {
+    "campaign": "Moon Base",
+    "activity": "science"
+   },
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Utilization Activities > Science Investigations",
+    "quote": "The Moon Base will enable cutting-edge science in a wide variety of disciplines, including planetary science, human health, heliophysics, astrophysics, and more."
+   }
+  },
+  {
+   "id": "N-GF-33",
+   "name": "Moon Base science through crewed EVA and IVA and robotic systems",
+   "kind": "Note",
+   "doc": "Crewed missions can enable specific investigations through a combination of extravehicular and intravehicular activities. During and between human missions, robotic systems can enable additional investigations. The communications approach enables the consistent, high-volume return of scientific data.",
+   "attributes": {
+    "campaign": "Moon Base",
+    "activity": "science"
+   },
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Utilization Activities > Science Investigations",
+    "quote": "During and between human missions, robotic systems can enable additional investigations."
+   }
+  },
+  {
+   "id": "N-GF-34",
+   "name": "Moon Base evolves demonstrations into operational capabilities",
+   "kind": "Note",
+   "doc": "The Moon Base will serve as a site for demonstrating and developing new and advancing technologies. Evolution from small-scale technology demonstrations to full-scale operational capabilities is a core feature of NASA's Moon Base approach.",
+   "attributes": {
+    "campaign": "Moon Base",
+    "activity": "technology demonstration"
+   },
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Utilization Activities > Technology Demonstrations",
+    "quote": "Evolution from small-scale technology demonstrations to full-scale operational capabilities is a core feature of NASA's Moon Base approach."
+   }
+  },
+  {
+   "id": "N-GF-35",
+   "name": "Moon Base as a site for large-scale ISRU",
+   "kind": "Note",
+   "doc": "The Moon Base will also serve as a site for advancing future technologies, like large-scale in-situ resource utilization.",
+   "attributes": {
+    "campaign": "Moon Base",
+    "activity": "technology demonstration"
+   },
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Utilization Activities > Technology Demonstrations",
+    "quote": "the Moon Base will also serve as a site for advancing future technologies, like large-scale in-situ resource utilization"
+   }
+  },
+  {
+   "id": "N-GF-36",
+   "name": "Cameras capture the building of the Moon Base",
+   "kind": "Note",
+   "doc": "The Moon Base Program will conduct extensive public engagement and outreach. A wide range of systems will carry high-definition cameras to capture the process of building the base, and the communications approach will provide high-data rate transfer of video back to Earth.",
+   "attributes": {
+    "campaign": "Moon Base",
+    "activity": "outreach"
+   },
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Utilization Activities > Inspiration and Outreach",
+    "quote": "A wide range of systems will carry high-definition cameras to capture the process of building the base"
+   }
+  },
+  {
+   "id": "N-GF-37",
+   "name": "Astronauts conduct inspiration and outreach alongside their work",
+   "kind": "Note",
+   "doc": "Astronauts will conduct inspiration and outreach activities alongside their scientific and operational work, achieving new firsts and inspiring the next generation.",
+   "attributes": {
+    "campaign": "Moon Base",
+    "activity": "outreach"
+   },
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Utilization Activities > Inspiration and Outreach",
+    "quote": "Astronauts will conduct inspiration and outreach activities alongside their scientific and operational work"
+   }
+  },
+  {
+   "id": "N-GF-38",
+   "name": "Artemis science may help close data gaps",
+   "kind": "Note",
+   "doc": "In some cases, Artemis science investigations may contribute to the closure of architecture-driven data gaps.",
+   "attributes": {
+    "campaign": "Artemis",
+    "activity": "science"
+   },
+   "source": {
+    "document": "ADD Volume 01 - Artemis",
+    "section": "Utilization Activities > Science Investigations",
+    "quote": "In some cases, Artemis science investigations may contribute to the closure of architecture-driven data gaps."
+   }
+  },
+  {
+   "id": "N-GF-39",
+   "name": "Artemis technology demonstrations by crew and secondary payloads",
+   "kind": "Note",
+   "doc": "For Artemis, technology demonstrations can include a wide variety of activities performed by crew and secondary payloads, seeking to advance the cutting edge of human spaceflight and the technological state of the art on Earth.",
+   "attributes": {
+    "campaign": "Artemis",
+    "activity": "technology demonstration"
+   },
+   "source": {
+    "document": "ADD Volume 01 - Artemis",
+    "section": "Utilization Activities > Technology Demonstrations",
+    "quote": "For Artemis, technology demonstrations can include a wide variety of activities performed by crew and secondary payloads."
+   }
+  },
+  {
+   "id": "N-GF-40",
+   "name": "Artemis technology demonstrations may help close technology gaps",
+   "kind": "Note",
+   "doc": "In some cases, Artemis technology demonstrations may contribute to the closure of architecture-driven technology gaps.",
+   "attributes": {
+    "campaign": "Artemis",
+    "activity": "technology demonstration"
+   },
+   "source": {
+    "document": "ADD Volume 01 - Artemis",
+    "section": "Utilization Activities > Technology Demonstrations",
+    "quote": "In some cases, Artemis technology demonstrations may contribute to the closure of architecture-driven technology gaps."
+   }
+  },
+  {
+   "id": "N-GF-41",
+   "name": "Artemis launch broadcasts and mission coverage inspire the public",
+   "kind": "Note",
+   "doc": "The launch of the Space Launch System and a crew's journey to the Moon on Orion offer ample opportunities to inspire the public. NASA maximizes the inspiration through launch broadcasts, extended mission coverage, and by connecting Artemis crews with the public after completion of their missions.",
+   "attributes": {
+    "campaign": "Artemis",
+    "activity": "outreach"
+   },
+   "links": [
+    {
+     "rel": "about",
+     "to": "SLS",
+     "stated": true,
+     "note": "its launch is an inspiration opportunity"
+    },
+    {
+     "rel": "about",
+     "to": "ORION",
+     "stated": true,
+     "note": "the crew's journey on it is an inspiration opportunity"
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 01 - Artemis",
+    "section": "Utilization Activities > Inspiration and Outreach",
+    "quote": "NASA maximizes the inspiration these missions provide through launch broadcasts, extended mission coverage, and by connecting Artemis crews with the public"
+   }
+  },
+  {
+   "id": "N-GF-42",
+   "name": "Technology gap priority metric Criticality",
+   "kind": "Note",
+   "doc": "Criticality measures the degree to which closing the technology gap would enable or enhance the architecture. Scored based upon architecture trade studies and alignment with the use case and function decomposition.",
+   "attributes": {
+    "weightRank": 1
+   },
+   "source": {
+    "document": "ADD Volume 00 - Foundations",
+    "section": "Gap Definition > Technology Gaps > Prioritization",
+    "quote": "Criticality measures the degree to which closing the technology gap would enable or enhance the architecture."
+   }
+  },
+  {
+   "id": "N-GF-43",
+   "name": "Technology gap priority metric Urgency",
+   "kind": "Note",
+   "doc": "Urgency measures how soon investment in a technology gap is needed to ensure the capability is available for future missions. Scored by comparing gap closure timelines with estimated technology development timelines to capture long-lead developments.",
+   "attributes": {
+    "weightRank": 2
+   },
+   "source": {
+    "document": "ADD Volume 00 - Foundations",
+    "section": "Gap Definition > Technology Gaps > Prioritization",
+    "quote": "Urgency measures how soon investment in a technology gap is needed to ensure the capability is available for future missions."
+   }
+  },
+  {
+   "id": "N-GF-44",
+   "name": "Technology gap priority metric Breadth",
+   "kind": "Note",
+   "doc": "Breadth measures the prevalence of a technology gap's applicability across sub-architectures. Gaps were mapped to sub-architectures; gaps that address cross-cutting capabilities scored higher relative to single-application gaps.",
+   "attributes": {
+    "weightRank": 3
+   },
+   "source": {
+    "document": "ADD Volume 00 - Foundations",
+    "section": "Gap Definition > Technology Gaps > Prioritization",
+    "quote": "Breadth measures the prevalence of a technology gap’s applicability across sub-architectures."
+   }
+  },
+  {
+   "id": "N-GF-45",
+   "name": "Technology gap priority metric Depth",
+   "kind": "Note",
+   "doc": "Depth measures the degree to which closing the gap is dependent on future architecture definition tasks. Gaps were scored based upon mapping to definition tasks and how much those outcomes affect the need for the gap's closure.",
+   "attributes": {
+    "weightRank": 4
+   },
+   "source": {
+    "document": "ADD Volume 00 - Foundations",
+    "section": "Gap Definition > Technology Gaps > Prioritization",
+    "quote": "Depth measures the degree to which closing the gap is dependent on future architecture definition tasks."
+   }
+  },
+  {
+   "id": "N-GF-46",
+   "name": "Technology gap prioritization and weighting method",
+   "kind": "Note",
+   "doc": "Four priority metrics (criticality, urgency, breadth, depth) are weighted and combined to determine an overall prioritization rating. The relative weightings were determined through comparison of each metric's importance to the architecture; NASA weighted the metrics in descending order: criticality, urgency, breadth, and depth. Overall ratings fall into distinct groupings called priority bins; all gaps, even in the lowest bin, are highly driven by architectural need. Implementation-specific metrics such as cost are not considered.",
+   "source": {
+    "document": "ADD Volume 00 - Foundations",
+    "section": "Gap Definition > Technology Gaps > Prioritization",
+    "quote": "NASA weighted the metrics in the following descending order: criticality, urgency, breadth, and depth."
+   }
+  },
+  {
+   "id": "N-GF-47",
+   "name": "Maintain flexibility to build the Moon Base incrementally toward Mars",
+   "kind": "Note",
+   "doc": "The current lunar architecture is significantly more complex than Apollo with many unique considerations; the architecture must maintain flexibility to incrementally build functionality at the Moon Base while laying the foundation for crewed missions to Mars.",
+   "attributes": {
+    "topic": "architecture consideration"
+   },
+   "source": {
+    "document": "ADD Volume 00 - Foundations",
+    "section": "Background > Architecture Considerations",
+    "quote": "must maintain flexibility to incrementally build functionality at the Moon Base while laying the foundation for crewed missions to Mars"
+   }
+  },
+  {
+   "id": "N-GF-48",
+   "name": "Lunar South Pole aborts and rescue take days versus hours from ISS",
+   "kind": "Note",
+   "doc": "Lunar concepts of operations differ significantly from low Earth orbit. Aborts or rescue operations for missions to the lunar South Pole are more complex and would take days (versus hours from the International Space Station).",
+   "attributes": {
+    "topic": "architecture consideration"
+   },
+   "source": {
+    "document": "ADD Volume 00 - Foundations",
+    "section": "Background > Architecture Considerations",
+    "quote": "aborts or rescue operations for missions to the lunar South Pole are more complex and would take days (versus hours from the International Space Station)"
+   }
+  },
+  {
+   "id": "N-GF-49",
+   "name": "South Pole lighting and terrain present planning challenges",
+   "kind": "Note",
+   "doc": "The lunar South Pole region's unique lighting, terrain, and other environmental conditions present unique strategic planning challenges; the Moon Base will need to address them with capabilities like power sharing, mobility, C&PNT, and others.",
+   "attributes": {
+    "topic": "architecture consideration"
+   },
+   "source": {
+    "document": "ADD Volume 00 - Foundations",
+    "section": "Background > Architecture Considerations",
+    "quote": "The lunar South Pole region’s unique lighting, terrain, and other environmental conditions present unique strategic planning challenges."
+   }
+  },
+  {
+   "id": "N-GF-50",
+   "name": "Crew transitions between microgravity and partial gravity",
+   "kind": "Note",
+   "doc": "Lunar and Mars missions will require crew members to transition between microgravity and partial gravity environments, eventually after extended durations in microgravity.",
+   "attributes": {
+    "topic": "architecture consideration"
+   },
+   "source": {
+    "document": "ADD Volume 00 - Foundations",
+    "section": "Background > Architecture Considerations",
+    "quote": "Lunar and Mars missions will also require crew members to transition between microgravity and partial gravity environments"
+   }
+  },
+  {
+   "id": "N-GF-51",
+   "name": "Deep space crews cannot rely on LEO ground support",
+   "kind": "Note",
+   "doc": "Deep space astronauts will not be able to rely on the ground support that astronauts returning from the International Space Station and other low Earth orbit missions count on.",
+   "attributes": {
+    "topic": "architecture consideration"
+   },
+   "source": {
+    "document": "ADD Volume 00 - Foundations",
+    "section": "Background > Architecture Considerations",
+    "quote": "Deep space astronauts will not be able to rely on the ground support that astronauts returning from the International Space Station"
+   }
+  },
+  {
+   "id": "N-GF-52",
+   "name": "Testing surface operations with deconditioned crew is Mars-forward",
+   "kind": "Note",
+   "doc": "Testing concepts of operations for surface exploration with deconditioned crew members at the Moon Base is a crucial Mars-forward activity.",
+   "attributes": {
+    "topic": "architecture consideration"
+   },
+   "source": {
+    "document": "ADD Volume 00 - Foundations",
+    "section": "Background > Architecture Considerations",
+    "quote": "Testing concepts of operations for surface exploration with deconditioned crew members at the Moon Base is also a crucial Mars-forward activity."
+   }
+  },
+  {
+   "id": "N-GF-53",
+   "name": "Mars missions are an orders-of-magnitude increase in difficulty",
+   "kind": "Note",
+   "doc": "Missions to Mars increase complexity in distance traveled, communications delays, Earth-independent operations, time in the deep space environment, and total mission duration, far exceeding LEO experience. Lunar missions create opportunities to address some of these challenges, but Mars missions still represent an orders-of-magnitude increase in difficulty.",
+   "attributes": {
+    "topic": "architecture consideration"
+   },
+   "source": {
+    "document": "ADD Volume 00 - Foundations",
+    "section": "Background > Architecture Considerations",
+    "quote": "Mars missions still represent an orders-of-magnitude increase in difficulty"
+   }
+  },
+  {
+   "id": "N-GF-54",
+   "name": "Initial Artemis missions include no unallocated functions",
+   "kind": "Note",
+   "doc": "Initial Artemis missions do not currently include unallocated functions (existing elements provide all the functions necessary to carry out near-term missions). As the campaign evolves, new objectives may create new unallocated functions fulfilled with new or evolved elements.",
+   "attributes": {
+    "campaign": "Artemis"
+   },
+   "source": {
+    "document": "ADD Volume 01 - Artemis",
+    "section": "Capability Gaps > Unallocated Functions",
+    "quote": "Initial Artemis missions do not currently include unallocated functions"
+   }
+  },
+  {
+   "id": "N-GF-55",
+   "name": "No architecture-driven technology gaps for initial Artemis missions",
+   "kind": "Note",
+   "doc": "There are no architecture-driven technology gaps associated with initial Artemis missions.",
+   "attributes": {
+    "campaign": "Artemis"
+   },
+   "source": {
+    "document": "ADD Volume 01 - Artemis",
+    "section": "Capability Gaps > Technology Gaps",
+    "quote": "There are no architecture-driven technology gaps associated with initial Artemis missions."
+   }
+  },
+  {
+   "id": "N-GF-56",
+   "name": "Artemis-related data gaps",
+   "kind": "Note",
+   "doc": "The Artemis volume lists these Artemis-related data gaps with tiers: DN-004 L (tier 1), DN-017 L (tier 1), DN-018 L (tier 1), DN-030 L (tier 2), DN-031 L (tier 2).",
+   "attributes": {
+    "campaign": "Artemis"
+   },
+   "links": [
+    {
+     "rel": "about",
+     "to": "DN-004 L",
+     "stated": true,
+     "note": "listed as Artemis-related, tier 1"
+    },
+    {
+     "rel": "about",
+     "to": "DN-017 L",
+     "stated": true,
+     "note": "listed as Artemis-related, tier 1"
+    },
+    {
+     "rel": "about",
+     "to": "DN-018 L",
+     "stated": true,
+     "note": "listed as Artemis-related, tier 1"
+    },
+    {
+     "rel": "about",
+     "to": "DN-030 L",
+     "stated": true,
+     "note": "listed as Artemis-related, tier 2"
+    },
+    {
+     "rel": "about",
+     "to": "DN-031 L",
+     "stated": true,
+     "note": "listed as Artemis-related, tier 2"
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 01 - Artemis",
+    "section": "Capability Gaps > Data Gaps",
+    "quote": "For ease of use, this volume lists Artemis-related gaps of each type in the sections below."
+   }
+  },
+  {
+   "id": "N-GF-57",
+   "name": "Loss of mission methodology extends the loss of crew methodology",
+   "kind": "Note",
+   "doc": "The Mars loss of mission risk methodology (MD-08) is an extension of the loss of crew risk methodology (MD-04) and is expected to be continually improved over time.",
+   "attributes": {
+    "campaign": "Mars"
+   },
+   "links": [
+    {
+     "rel": "about",
+     "to": "MD-08",
+     "stated": true,
+     "note": "the extending methodology"
+    },
+    {
+     "rel": "about",
+     "to": "MD-04",
+     "stated": true,
+     "note": "the methodology extended"
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 03 - Mars",
+    "section": "Campaign Definition > Mars Architecture Definition > Definition Task Outcomes > MD-08: Mars Architecture Loss of Mission Risk Methodology",
+    "quote": "This methodology is an extension of the loss of crew risk methodology and is expected to be continually improved over time."
+   }
+  },
+  {
+   "id": "N-GF-58",
+   "name": "Human lunar exploration heritage of Apollo",
+   "kind": "Note",
+   "doc": "Humanity has over 60 years of human spaceflight experience, mostly in low Earth orbit. NASA's history of human lunar exploration spans nine Apollo missions on and around the Moon over five years; only 12 humans have walked on the lunar surface. To date, only robotic missions have explored Mars.",
+   "source": {
+    "document": "ADD Volume 00 - Foundations",
+    "section": "Background > Architecture Strategy > Programmatic Considerations",
+    "quote": "history of human lunar exploration spans nine Apollo missions on and around the Moon over the course of five years; only 12 humans have walked"
+   }
+  },
+  {
+   "id": "N-GF-59",
+   "name": "Incremental approach of Mercury Gemini and Apollo",
+   "kind": "Note",
+   "doc": "To prepare to land on the Moon in 1969, NASA followed an incremental programmatic approach: humans could live in space (Mercury), operate in space (Gemini), and land on the Moon and return safely (Apollo); robotic precursors like Ranger and Surveyor paved the way. NASA's current architecture follows a similar developmental approach, building capabilities across four facets.",
+   "links": [
+    {
+     "rel": "about",
+     "to": "PC-1",
+     "stated": true,
+     "note": "one of the four facets of the similar developmental approach"
+    },
+    {
+     "rel": "about",
+     "to": "PC-2",
+     "stated": true,
+     "note": "one of the four facets of the similar developmental approach"
+    },
+    {
+     "rel": "about",
+     "to": "PC-3",
+     "stated": true,
+     "note": "one of the four facets of the similar developmental approach"
+    },
+    {
+     "rel": "about",
+     "to": "PC-4",
+     "stated": true,
+     "note": "one of the four facets of the similar developmental approach"
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 00 - Foundations",
+    "section": "Background > Architecture Strategy > Programmatic Considerations",
+    "quote": "The agency learned that humans could live in space through the Mercury Program; learned to operate in space through the Gemini Program"
+   }
+  }
+ ]
+}

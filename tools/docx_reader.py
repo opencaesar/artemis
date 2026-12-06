@@ -7,7 +7,14 @@ W = '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}'
 
 
 def _text(el):
-    return ''.join(t.text or '' for t in el.iter(W + 't')).strip()
+    # a line break or tab inside a paragraph separates words ('twice.' / 'Crewed'), it does not join them
+    parts = []
+    for x in el.iter():
+        if x.tag == W + 't':
+            parts.append(x.text or '')
+        elif x.tag in (W + 'br', W + 'cr', W + 'tab'):
+            parts.append('\n' if x.tag != W + 'tab' else ' ')
+    return ''.join(parts).strip()
 
 
 def read_blocks(path):

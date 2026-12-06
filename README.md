@@ -26,7 +26,7 @@ sysmantic check    # validates the model
 |---|---|---|
 | `docs/` | The source documents: ADD volumes, workbooks, the SE Handbook | [docs/README.md](docs/README.md) |
 | `model/` | The SysML model | [model/README.md](model/README.md) |
-| `Documents/` | The documents: a page per SE process, and the SPARQL queries pages share | [Documents/README.md](Documents/README.md) |
+| `Documents/` | The documents: a page per SE process, with its SPARQL queries | [Documents/README.md](Documents/README.md) |
 | `tools/` | The model check, and the one-time docs import | [tools/README.md](tools/README.md) |
 
 The model is the source of truth. Change it only with Sysmantic's `update` tool; see

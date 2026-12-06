@@ -1,0 +1,2828 @@
+{
+  "records": [
+    {
+      "id": "GT-1",
+      "name": "Architecture",
+      "kind": "GlossaryTerm",
+      "doc": "The high-level unifying structure that defines a system. It provides a set of rules, guidelines, and constraints that defines a cohesive and coherent structure consisting of constituent parts, relationships and connections that establish how those parts fit and work together. (Definition from NASA’s System Engineering Handbook)",
+      "order": 1,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Glossary of Terms",
+        "quote": "The high-level unifying structure that defines a system. It provides a set of rules,"
+      }
+    },
+    {
+      "id": "GT-2",
+      "name": "Architecture-driven Data Gap",
+      "kind": "GlossaryTerm",
+      "doc": "Data the agency needs to advance human exploration objectives that is not met by any existing information.",
+      "order": 2,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Glossary of Terms",
+        "quote": "Data the agency needs to advance human exploration objectives that is not met by"
+      }
+    },
+    {
+      "id": "GT-3",
+      "name": "Artemis Mission",
+      "kind": "GlossaryTerm",
+      "doc": "The crewed portion of an Artemis Campaign, beginning at crew liftoff from Earth and ending at crew return to Earth.",
+      "order": 3,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Glossary of Terms",
+        "quote": "The crewed portion of an Artemis Campaign, beginning at crew liftoff from Earth and"
+      }
+    },
+    {
+      "id": "GT-4",
+      "name": "Artemis Campaign",
+      "kind": "GlossaryTerm",
+      "doc": "A collective grouping of uncrewed missions and their associated crewed mission.",
+      "order": 4,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Glossary of Terms",
+        "quote": "A collective grouping of uncrewed missions and their associated crewed mission."
+      }
+    },
+    {
+      "id": "GT-5",
+      "name": "Automation",
+      "kind": "GlossaryTerm",
+      "doc": "Automatically controlled operation of an apparatus, process, or system by mechanical or electronic devices that take the place of human labor (e.g., computer control of a docking operation or vehicle surface traverse). Human intervention can be available, as determined by hazard controls (e.g., breakout or transition to safe mode), but not required to complete an automated operation.",
+      "order": 5,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Glossary of Terms",
+        "quote": "Automatically controlled operation of an apparatus, process, or system by mechanical or electronic devices"
+      }
+    },
+    {
+      "id": "GT-6",
+      "name": "Autonomous System",
+      "kind": "GlossaryTerm",
+      "doc": "A combination of elements that function together to achieve goals while operating independently of external controls. An autonomous system may involve any combination of elements (e.g., humans and machines) and is not limited to uncrewed capability.",
+      "order": 6,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Glossary of Terms",
+        "quote": "A combination of elements that function together to achieve goals while operating independently of"
+      }
+    },
+    {
+      "id": "GT-7",
+      "name": "Autonomy",
+      "kind": "GlossaryTerm",
+      "doc": "The ability of a system to achieve goals while operating independently of external controls. Autonomy does not preclude external reprioritization or generation of new goals. It only requires execution of existing goals without external control.",
+      "order": 7,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Glossary of Terms",
+        "quote": "The ability of a system to achieve goals while operating independently of external controls."
+      }
+    },
+    {
+      "id": "GT-8",
+      "name": "Baseline",
+      "kind": "GlossaryTerm",
+      "doc": "An agreed-to set of requirements, designs, or documents that will have changes controlled through a formal approval and monitoring process.",
+      "order": 8,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Glossary of Terms",
+        "quote": "An agreed-to set of requirements, designs, or documents that will have changes controlled through"
+      }
+    },
+    {
+      "id": "GT-9",
+      "name": "Campaign",
+      "kind": "GlossaryTerm",
+      "doc": "A series of interrelated missions that together achieve agency goals and objectives.",
+      "order": 9,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Glossary of Terms",
+        "quote": "A series of interrelated missions that together achieve agency goals and objectives."
+      }
+    },
+    {
+      "id": "GT-10",
+      "name": "Cargo",
+      "kind": "GlossaryTerm",
+      "doc": "Items that are transported from one location to another.",
+      "order": 10,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Glossary of Terms",
+        "quote": "Items that are transported from one location to another."
+      }
+    },
+    {
+      "id": "GT-11",
+      "name": "Carrier",
+      "kind": "GlossaryTerm",
+      "doc": "A transport structure or container used to secure and protect logistics items that require transport to the point of use.",
+      "order": 11,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Glossary of Terms",
+        "quote": "A transport structure or container used to secure and protect logistics items that require"
+      }
+    },
+    {
+      "id": "GT-12",
+      "name": "Characteristics",
+      "kind": "GlossaryTerm",
+      "doc": "Features or activities of exploration mission implementation that are necessary to satisfy the goals and objectives.",
+      "order": 12,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Glossary of Terms",
+        "quote": "Features or activities of exploration mission implementation that are necessary to satisfy the goals"
+      }
+    },
+    {
+      "id": "GT-13",
+      "name": "Cislunar Space",
+      "kind": "GlossaryTerm",
+      "doc": "The region of space from the Earth to the Moon. Specifically for the human exploration architecture, elements under the influence of lunar gravity, beyond Earth’s geosynchronous orbit and inclusive of low lunar orbit but distinct from the lunar surface.",
+      "order": 13,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Glossary of Terms",
+        "quote": "The region of space from the Earth to the Moon. Specifically for the human"
+      }
+    },
+    {
+      "id": "GT-14",
+      "name": "Co-Manifested Payload",
+      "kind": "GlossaryTerm",
+      "doc": "Cargo on a transportation element utilizing excess volume and mass (e.g., cargo located inside the payload attach fitting adapter ring).",
+      "order": 14,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Glossary of Terms",
+        "quote": "Cargo on a transportation element utilizing excess volume and mass (e.g., cargo located inside"
+      }
+    },
+    {
+      "id": "GT-15",
+      "name": "Concept of Operations",
+      "kind": "GlossaryTerm",
+      "doc": "Developed early in Pre-Phase A, describes the overall high-level concept of how the system will be used to meet stakeholder expectations, usually in a time-sequenced manner. It describes the system from an operational perspective and helps facilitate an understanding of the system goals. It stimulates the development of the requirements and architecture related to the user elements of the system. It serves as the basis for subsequent definition documents and provides the foundation for the long-range operational planning activities (for nominal and contingency operations). It provides the criteria for the validation of the system. In cases where an operations concept is developed, the concept of operations feeds into the operations concept and they evolve together. The concept of operations becomes part of the concept documentation.",
+      "order": 15,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Glossary of Terms",
+        "quote": "Developed early in Pre-Phase A, describes the overall high-level concept of how the system"
+      }
+    },
+    {
+      "id": "GT-16",
+      "name": "Consumables",
+      "kind": "GlossaryTerm",
+      "doc": "Supplies (not including propellant) that are needed to support mission activities.",
+      "order": 16,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Glossary of Terms",
+        "quote": "Supplies (not including propellant) that are needed to support mission activities."
+      }
+    },
+    {
+      "id": "GT-17",
+      "name": "Continuous Presence",
+      "kind": "GlossaryTerm",
+      "doc": "Steady cadence of human/robotic missions in subject orbit/surface with the desired endpoint of 24/7/365 operations.",
+      "order": 17,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Glossary of Terms",
+        "quote": "Steady cadence of human/robotic missions in subject orbit/surface with the desired endpoint of 24/7/365"
+      }
+    },
+    {
+      "id": "GT-18",
+      "name": "Control Mass",
+      "kind": "GlossaryTerm",
+      "doc": "Used to define the capability and baseline architecture of the system. It represents the controlled, not-to-exceed allocation of mass to an element.",
+      "order": 18,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Glossary of Terms",
+        "quote": "Used to define the capability and baseline architecture of the system. It represents the"
+      }
+    },
+    {
+      "id": "GT-19",
+      "name": "Crew Countermeasure System(s)",
+      "kind": "GlossaryTerm",
+      "doc": "Systems that enable aerobic and resistance exercise for crew inside habitable assets.",
+      "order": 19,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Glossary of Terms",
+        "quote": "Systems that enable aerobic and resistance exercise for crew inside habitable assets."
+      }
+    },
+    {
+      "id": "GT-20",
+      "name": "Cryogenic Samples",
+      "kind": "GlossaryTerm",
+      "doc": "Samples that are typically below -153°C/120K.",
+      "order": 20,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Glossary of Terms",
+        "quote": "Samples that are typically below -153°C/120K."
+      }
+    },
+    {
+      "id": "GT-21",
+      "name": "Deep Space Environments",
+      "kind": "GlossaryTerm",
+      "doc": "Deep space is the vast region of space that extends to interplanetary space, to Mars and beyond. It is the region of space beyond Earth’s Moon, including Lagrange 2, or L2, (274,000 miles from Earth). This environment has many defining factors, including harsh radiation (both solar particle events and galactic cosmic rays), space weather, and microgravity.",
+      "order": 21,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Glossary of Terms",
+        "quote": "Deep space is the vast region of space that extends to interplanetary space, to"
+      }
+    },
+    {
+      "id": "GT-22",
+      "name": "Deep Space Transport",
+      "kind": "GlossaryTerm",
+      "doc": "Deep Space Transport is used to describe the assembled Mars transit vehicle stack, which will consist of a propulsion and power transportation system backbone and attached cargo. There are two Deep Space Transport variants: in the crew variant, the cargo will consist of a transit habitat that may or may not be a separate free-flyer that docks with transport; in the cargo variant, the cargo will consist of orbital assets to be delivered to Mars orbit, or surface assets mounted to Mars descent systems that will be delivered to the Mars surface.",
+      "order": 22,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Glossary of Terms",
+        "quote": "Deep Space Transport is used to describe the assembled Mars transit vehicle stack, which"
+      }
+    },
+    {
+      "id": "GT-23",
+      "name": "Deep Sub-Surface Samples",
+      "kind": "GlossaryTerm",
+      "doc": "Samples collected from locations 10–100m below the lunar or Martian surface.",
+      "order": 23,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Glossary of Terms",
+        "quote": "Samples collected from locations 10–100m below the lunar or Martian surface."
+      }
+    },
+    {
+      "id": "GT-24",
+      "name": "Demonstrate",
+      "kind": "GlossaryTerm",
+      "doc": "Deploy an initial capability to enable system maturation and future industry growth in alignment with architecture objectives.",
+      "order": 24,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Glossary of Terms",
+        "quote": "Deploy an initial capability to enable system maturation and future industry growth in alignment"
+      }
+    },
+    {
+      "id": "GT-25",
+      "name": "Deploy",
+      "kind": "GlossaryTerm",
+      "doc": "To move into place or bring into effective action.",
+      "order": 25,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Glossary of Terms",
+        "quote": "To move into place or bring into effective action."
+      }
+    },
+    {
+      "id": "GT-26",
+      "name": "Develop",
+      "kind": "GlossaryTerm",
+      "doc": "Design, build, and deploy a system, ready to be operated by the user, to fully meet architectural objectives.",
+      "order": 26,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Glossary of Terms",
+        "quote": "Design, build, and deploy a system, ready to be operated by the user, to"
+      }
+    },
+    {
+      "id": "GT-27",
+      "name": "Earth Vicinity",
+      "kind": "GlossaryTerm",
+      "doc": "The region of space around the Earth-Moon system, including cislunar space, low Earth orbit, and orbits around the Earth-Moon barycenter.",
+      "order": 27,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Glossary of Terms",
+        "quote": "The region of space around the Earth-Moon system, including cislunar space, low Earth orbit,"
+      }
+    },
+    {
+      "id": "GT-28",
+      "name": "Effectivity",
+      "kind": "GlossaryTerm",
+      "doc": "The conditions or mission for which a requirement is initially applicable.",
+      "order": 28,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Glossary of Terms",
+        "quote": "The conditions or mission for which a requirement is initially applicable."
+      }
+    },
+    {
+      "id": "GT-29",
+      "name": "Element",
+      "kind": "GlossaryTerm",
+      "doc": "Any exploration system that enables a high-level functional allocation (e.g., crew transport, habitation, logistics delivery).",
+      "order": 29,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Glossary of Terms",
+        "quote": "Any exploration system that enables a high-level functional allocation (e.g., crew transport, habitation, logistics"
+      }
+    },
+    {
+      "id": "GT-30",
+      "name": "Element Class",
+      "kind": "GlossaryTerm",
+      "doc": "Group elements that share common functional capabilities. Mapped architecture functions are aggregate for all elements in that class.",
+      "order": 30,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Glossary of Terms",
+        "quote": "Group elements that share common functional capabilities. Mapped architecture functions are aggregate for all"
+      }
+    },
+    {
+      "id": "GT-31",
+      "name": "Excursion",
+      "kind": "GlossaryTerm",
+      "doc": "The activity of moving to and/or returning from a location on the lunar surface through extravehicular operations and/or surface mobility assets.",
+      "order": 31,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Glossary of Terms",
+        "quote": "The activity of moving to and/or returning from a location on the lunar surface"
+      }
+    },
+    {
+      "id": "GT-32",
+      "name": "Explore",
+      "kind": "GlossaryTerm",
+      "doc": "Excursion-based expeditions focused on science and technology tasks.",
+      "order": 32,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Glossary of Terms",
+        "quote": "Excursion-based expeditions focused on science and technology tasks."
+      }
+    },
+    {
+      "id": "GT-33",
+      "name": "Exploration Asset",
+      "kind": "GlossaryTerm",
+      "doc": "All items that are in place and being used as part of the exploration architecture.",
+      "order": 33,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Glossary of Terms",
+        "quote": "All items that are in place and being used as part of the exploration"
+      }
+    },
+    {
+      "id": "GT-34",
+      "name": "Exploration Strategy",
+      "kind": "GlossaryTerm",
+      "doc": "Establish the scenarios, conceptual missions, and systems needed to extend humanity’s reach beyond low Earth orbit, return to the Moon, and proceed on toward Mars and beyond.",
+      "order": 34,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Glossary of Terms",
+        "quote": "Establish the scenarios, conceptual missions, and systems needed to extend humanity’s reach beyond low"
+      }
+    },
+    {
+      "id": "GT-35",
+      "name": "Function",
+      "kind": "GlossaryTerm",
+      "doc": "Actions that an architecture would perform that are necessary to complete the desired use case.",
+      "order": 35,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Glossary of Terms",
+        "quote": "Actions that an architecture would perform that are necessary to complete the desired use"
+      }
+    },
+    {
+      "id": "GT-36",
+      "name": "Frozen Samples",
+      "kind": "GlossaryTerm",
+      "doc": "Samples that are typically around the -85°C range.",
+      "order": 36,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Glossary of Terms",
+        "quote": "Samples that are typically around the -85°C range."
+      }
+    },
+    {
+      "id": "GT-37",
+      "name": "Global",
+      "kind": "GlossaryTerm",
+      "doc": "Infrastructure and capabilities that support human and robotic operations and utilization across the subject planetary surface.",
+      "order": 37,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Glossary of Terms",
+        "quote": "Infrastructure and capabilities that support human and robotic operations and utilization across the subject"
+      }
+    },
+    {
+      "id": "GT-38",
+      "name": "Gravity",
+      "kind": "GlossaryTerm",
+      "doc": "“Gravity” refers to acceleration on Earth (~9.81 ms−2), and is expressed in the international system of units (SI) as g. A gravity level lower than 1 g is called “partial gravity” or “reduced gravity”.",
+      "order": 38,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Glossary of Terms",
+        "quote": "“Gravity” refers to acceleration on Earth (~9.81 ms−2), and is expressed in the international"
+      }
+    },
+    {
+      "id": "GT-39",
+      "name": "Habitable Environment",
+      "kind": "GlossaryTerm",
+      "doc": "The environment that is necessary to sustain the life of the crew and to allow the crew to perform their functions in an efficient manner.",
+      "order": 39,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Glossary of Terms",
+        "quote": "The environment that is necessary to sustain the life of the crew and to"
+      }
+    },
+    {
+      "id": "GT-40",
+      "name": "Human Landing System - Initial Configuration",
+      "kind": "GlossaryTerm",
+      "doc": "Any crewed mission to the lunar surface executed with the initial HLS configurations as defined in the HLS Broad Agency Announcement Option A. (Effectivity for requirements unique to this configuration are noted as “HLS Initial Configuration.”)",
+      "order": 40,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Glossary of Terms",
+        "quote": "Any crewed mission to the lunar surface executed with the initial HLS configurations as"
+      }
+    },
+    {
+      "id": "GT-41",
+      "name": "Human-Rating",
+      "kind": "GlossaryTerm",
+      "doc": "A human-rated system accommodates human needs, effectively utilizes human capabilities, controls hazard with sufficient certainty to be considered safe for human operations, and provides, to the maximum extent practical, the capability to safely recover the crew from hazardous situations. Human-rating consists of three fundamental tenets: Human-rating is the process of designing, evaluating, and assuring that the total system can safely conduct the required human missions. Human-rating includes the incorporation of design features and capabilities that accommodate human interaction with the system to enhance overall safety and mission success. Human-rating includes the incorporation of design features and capabilities to enable safe recovery of the crew from hazardous situations.",
+      "order": 41,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Glossary of Terms",
+        "quote": "A human-rated system accommodates human needs, effectively utilizes human capabilities, controls hazard with sufficient"
+      }
+    },
+    {
+      "id": "GT-42",
+      "name": "Hybrid Propulsion System",
+      "kind": "GlossaryTerm",
+      "doc": "A vehicle consisting of two or more unique propulsion systems, each optimized for different types of maneuvers. For the purpose of this document, two hybrid systems are considered: solar electric propulsion/chem, which combines a solar electric propulsion system with a chemical stage, and Nuclear Electric Propulsion/chem, which combines a nuclear electric propulsion system with a chemical stage.",
+      "order": 42,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Glossary of Terms",
+        "quote": "A vehicle consisting of two or more unique propulsion systems, each optimized for different"
+      }
+    },
+    {
+      "id": "GT-43",
+      "name": "Increment",
+      "kind": "GlossaryTerm",
+      "doc": "The period of time between the end of one crew mission (i.e., crew splashdown) and the end of a second crew mission, including the uncrewed activities and operations that commence during this defined timeframe.",
+      "order": 43,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Glossary of Terms",
+        "quote": "The period of time between the end of one crew mission (i.e., crew splashdown)"
+      }
+    },
+    {
+      "id": "GT-44",
+      "name": "Incremental",
+      "kind": "GlossaryTerm",
+      "doc": "Building compounding operational capabilities within the constraints of schedule, cost, risk, and access.",
+      "order": 44,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Glossary of Terms",
+        "quote": "Building compounding operational capabilities within the constraints of schedule, cost, risk, and access."
+      }
+    },
+    {
+      "id": "GT-45",
+      "name": "Integrated Element",
+      "kind": "GlossaryTerm",
+      "doc": "A portfolio that comprises multiple individual assets and provides a suite of integrated capabilities, offering flexible, evolvable concepts to achieve NASA's human exploration objectives.",
+      "order": 45,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Glossary of Terms",
+        "quote": "A portfolio that comprises multiple individual assets and provides a suite of integrated capabilities,"
+      }
+    },
+    {
+      "id": "GT-46",
+      "name": "Interoperability",
+      "kind": "GlossaryTerm",
+      "doc": "The ability of two or more systems to physically interact; exchange data, information, or consumables; or share common equipment while successfully performing intended functions.",
+      "order": 46,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Glossary of Terms",
+        "quote": "The ability of two or more systems to physically interact; exchange data, information, or"
+      }
+    },
+    {
+      "id": "GT-47",
+      "name": "Intravehicular Activity Facilities",
+      "kind": "GlossaryTerm",
+      "doc": "Facilities inside a habitable asset, sustained across crewed and uncrewed increments, that allow the hosting and operation of dedicated utilization payloads.",
+      "order": 47,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Glossary of Terms",
+        "quote": "Facilities inside a habitable asset, sustained across crewed and uncrewed increments, that allow the"
+      }
+    },
+    {
+      "id": "GT-48",
+      "name": "Key Architecture Definition Task",
+      "kind": "GlossaryTerm",
+      "doc": "An architecture definition task that influences the end-to-end architecture and warrants elevated scrutiny.",
+      "order": 48,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Glossary of Terms",
+        "quote": "An architecture definition task that influences the end-to-end architecture and warrants elevated scrutiny."
+      }
+    },
+    {
+      "id": "GT-49",
+      "name": "Large Cargo",
+      "kind": "GlossaryTerm",
+      "doc": "Items greater than 6t in mass that are transported from one location to another.",
+      "order": 49,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Glossary of Terms",
+        "quote": "Items greater than 6t in mass that are transported from one location to another."
+      }
+    },
+    {
+      "id": "GT-50",
+      "name": "Large Asset",
+      "kind": "GlossaryTerm",
+      "doc": "For lunar, an asset that is greater than 6t in mass.",
+      "order": 50,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Glossary of Terms",
+        "quote": "For lunar, an asset that is greater than 6t in mass."
+      }
+    },
+    {
+      "id": "GT-51",
+      "name": "Legacy Decision",
+      "kind": "GlossaryTerm",
+      "doc": "A decision made before the implementation of the architecture decision roadmapping process.",
+      "order": 51,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Glossary of Terms",
+        "quote": "A decision made before the implementation of the architecture decision roadmapping process."
+      }
+    },
+    {
+      "id": "GT-52",
+      "name": "Limited Capability Mission",
+      "kind": "GlossaryTerm",
+      "doc": "A mission to a polar landing site where the utilization capability of the mission is limited to the threshold capabilities of HLS and Orion, with no additional delivery or return mass available from goal capabilities or other elements. Additionally, certain missions may prioritize crew time and transportation mass to the delivery and outfitting of new elements on the lunar surface (e.g., Pressurized Rover and initial surface habitat). For the purposes of analysis, a two-crew, 6.5-day sortie was assumed as a representative case. In such a mission, it is expected that a significant amount of crew time will be needed to ingress, setup, outfit, and checkout new elements being delivered to or operated for the first time, leaving less time available for utilization activities. In addition to crew time, it is expected that the delivery and outfitting of these new elements will require a greater fraction of the overall logistics mass delivery capability, further reducing the utilization potential of the mission. Thus, this mission category represents a case in which only a threshold of utilization activities is expected to be performed.",
+      "order": 52,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Glossary of Terms",
+        "quote": "A mission to a polar landing site where the utilization capability of the mission"
+      }
+    },
+    {
+      "id": "GT-53",
+      "name": "Live",
+      "kind": "GlossaryTerm",
+      "doc": "The ability to conduct activities beyond tasks on a schedule. Engage in hobbies, maintain contact with friends and family, and maintain healthy work-life balance.",
+      "order": 53,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Glossary of Terms",
+        "quote": "The ability to conduct activities beyond tasks on a schedule. Engage in hobbies, maintain"
+      }
+    },
+    {
+      "id": "GT-54",
+      "name": "Logistics",
+      "kind": "GlossaryTerm",
+      "doc": "Capabilities associated with packaging, handling, storage, transportation, and tracking of logistics items and goods not initially delivered as part of an exploration element, including equipment, tools, consumables, maintenance items, spares, and subsystem components needed to support mission activities such as operations, outfitting, science, research, and utilization. Logistics also includes capabilities associated with reuse, recycling, and disposal of trash and waste.",
+      "order": 54,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Glossary of Terms",
+        "quote": "Capabilities associated with packaging, handling, storage, transportation, and tracking of logistics items and goods"
+      }
+    },
+    {
+      "id": "GT-55",
+      "name": "Logistic Items",
+      "kind": "GlossaryTerm",
+      "doc": "Supplies (not including propellant) that are needed to support mission activities.",
+      "order": 55,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Glossary of Terms",
+        "quote": "Supplies (not including propellant) that are needed to support mission activities."
+      }
+    },
+    {
+      "id": "GT-56",
+      "name": "Loss of Crew",
+      "kind": "GlossaryTerm",
+      "doc": "Death of or permanently debilitating injury to one or more crew members.",
+      "order": 56,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Glossary of Terms",
+        "quote": "Death of or permanently debilitating injury to one or more crew members."
+      }
+    },
+    {
+      "id": "GT-57",
+      "name": "Loss of Mission",
+      "kind": "GlossaryTerm",
+      "doc": "Loss of or inability to complete significant/primary mission objectives, which includes loss of crew. Each mission is defined with different assumptions and mission objectives. Therefore, specific mission loss-of-mission assessments are accomplished evaluating the attainment of specific mission objectives, using methods tailored to the specific mission risk drivers and each specific program but consistent with defined NASA Probabilistic Risk Assessment standards.",
+      "order": 57,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Glossary of Terms",
+        "quote": "Loss of or inability to complete significant/primary mission objectives, which includes loss of crew."
+      }
+    },
+    {
+      "id": "GT-58",
+      "name": "Maintenance",
+      "kind": "GlossaryTerm",
+      "doc": "The function of keeping items or equipment in, or restoring them to, a specified operational condition. It includes servicing, test, inspection, adjustment/alignment, removal, replacement, access, assembly/disassembly, lubrication, operation, decontamination, installation, fault location, calibration, condition determination, repair, modification, overhaul, rebuilding, and reclamation. Preventative maintenance is performed before a failure occurs, whereas corrective maintenance occurs in response to a failure.",
+      "order": 58,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Glossary of Terms",
+        "quote": "The function of keeping items or equipment in, or restoring them to, a specified"
+      }
+    },
+    {
+      "id": "GT-59",
+      "name": "Mechanical Assistance",
+      "kind": "GlossaryTerm",
+      "doc": "Device intended to allow the crew to transport more mass than they can hand carry while walking.",
+      "order": 59,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Glossary of Terms",
+        "quote": "Device intended to allow the crew to transport more mass than they can hand"
+      }
+    },
+    {
+      "id": "GT-60",
+      "name": "Mission",
+      "kind": "GlossaryTerm",
+      "doc": "A major activity required to accomplish an agency goal or to effectively pursue a scientific, technological, or engineering opportunity directly related to an Agency goal. Mission needs are independent of any particular system or technological solution.",
+      "order": 60,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Glossary of Terms",
+        "quote": "A major activity required to accomplish an agency goal or to effectively pursue a"
+      }
+    },
+    {
+      "id": "GT-61",
+      "name": "Mobility",
+      "kind": "GlossaryTerm",
+      "doc": "Powered surface travel that extends the exploration range beyond what is possible for astronauts to cover on foot. Spans robotic and crewed systems and can be accomplished on and above the surface.",
+      "order": 61,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Glossary of Terms",
+        "quote": "Powered surface travel that extends the exploration range beyond what is possible for astronauts"
+      }
+    },
+    {
+      "id": "GT-62",
+      "name": "Near-Surface Samples",
+      "kind": "GlossaryTerm",
+      "doc": "Samples collected from locations 1–2m below the lunar or Martian surface.",
+      "order": 62,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Glossary of Terms",
+        "quote": "Samples collected from locations 1–2m below the lunar or Martian surface."
+      }
+    },
+    {
+      "id": "GT-63",
+      "name": "Needs",
+      "kind": "GlossaryTerm",
+      "doc": "A statement that drives architecture capability, is necessary to satisfy human exploration objectives, and identifies a problem to be solved, but is not the solution.",
+      "order": 63,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Glossary of Terms",
+        "quote": "A statement that drives architecture capability, is necessary to satisfy human exploration objectives, and"
+      }
+    },
+    {
+      "id": "GT-64",
+      "name": "Permanently Shadowed Regions",
+      "kind": "GlossaryTerm",
+      "doc": "Areas of the lunar surface that never receive direct sunlight (or have not seen direct sunlight in billions of years). These extremely cold regions, often found in craters near the lunar poles, can contain frozen volatiles of interest for lunar science and ISRU.",
+      "order": 64,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Glossary of Terms",
+        "quote": "Areas of the lunar surface that never receive direct sunlight (or have not seen"
+      }
+    },
+    {
+      "id": "GT-65",
+      "name": "Planetary Protection",
+      "kind": "GlossaryTerm",
+      "doc": "Approaches used to avoid harmful contamination of solar system bodies during exploration activities, as well as avoiding possible harmful extraterrestrial contamination from material that may be returned from other solar system bodies, in compliance with Outer Space Treaty constraints.",
+      "order": 65,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Glossary of Terms",
+        "quote": "Approaches used to avoid harmful contamination of solar system bodies during exploration activities, as"
+      }
+    },
+    {
+      "id": "GT-66",
+      "name": "Position Navigation and Timing",
+      "kind": "GlossaryTerm",
+      "doc": "Position, navigation, and timing (PNT) encompasses the ability to enable broad awareness of a user’s location in space and time. Accomplishing PNT relies on both infrastructure and user capabilities. Infrastructure includes the critical foundations of lunar reference system components and lunar reference time, and the sources provided by a broad suite of network assets that rely on those foundations. These radionavigation sources act as distributed known reference and form the backbone for PNT services and are provided by signals and data from ground stations on Earth, satellites in orbit around the Moon, and assets on the lunar surface. User-provided sensors provide additional local observations to enable resilience to the PNT infrastructure and more accurate local relative knowledge. The user real-time solution computed in situ can be communicated to other lunar assets and back to Earth, and/or the measurements from all PNT sources and sensors can be post-processed on Earth. Together these foundational elements, radionavigation sources, and user-provided sensors enable a user, either in orbit or on the surface, to maintain awareness of their position, velocity, and time.",
+      "order": 66,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Glossary of Terms",
+        "quote": "Position, navigation, and timing (PNT) encompasses the ability to enable broad awareness of a"
+      },
+      "attributes": {
+        "sourceTerm": "Position, Navigation, and Timing"
+      }
+    },
+    {
+      "id": "GT-67",
+      "name": "Powered Mobility Asset",
+      "kind": "GlossaryTerm",
+      "doc": "Asset that allows the crew to travel further distances than they can walk (e.g., Lunar Terrain Vehicle or Pressurized Rover).",
+      "order": 67,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Glossary of Terms",
+        "quote": "Asset that allows the crew to travel further distances than they can walk (e.g.,"
+      }
+    },
+    {
+      "id": "GT-68",
+      "name": "Priority Key Definition Task",
+      "kind": "GlossaryTerm",
+      "doc": "A key definition task with many flow-down impacts upon subsequent tasks and which therefore was presented and approved at the Architecture Concept Review to be made early in the architecture roadmapping process.",
+      "order": 68,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Glossary of Terms",
+        "quote": "A key definition task with many flow-down impacts upon subsequent tasks and which therefore"
+      }
+    },
+    {
+      "id": "GT-69",
+      "name": "Reconfiguration",
+      "kind": "GlossaryTerm",
+      "doc": "If a system is required to provide a function, any time required by the crew associated with making that function available for use, including changing spaces and moving logistics to allow for use of the space for a different purpose (e.g., exercise, eating, sleeping, medical, training, working).",
+      "order": 69,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Glossary of Terms",
+        "quote": "If a system is required to provide a function, any time required by the"
+      }
+    },
+    {
+      "id": "GT-70",
+      "name": "Reference Mission",
+      "kind": "GlossaryTerm",
+      "doc": "A defined set of elements with assumed functional allocations working together in a focused mission context that serves as a common point of comparison for strategic analysis and early program formulation activities (prior to Authority to Proceed) and will be updated when necessary to remain in alignment with the overall exploration goals and objectives.",
+      "order": 70,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Glossary of Terms",
+        "quote": "A defined set of elements with assumed functional allocations working together in a focused"
+      }
+    },
+    {
+      "id": "GT-71",
+      "name": "Reference System",
+      "kind": "GlossaryTerm",
+      "doc": "A theoretical system of coordinates and standards sufficient to define the position and motion of objects in space and time. A reference system is composed of a specified origin, the directions of fundamental axes, and a set of conventional models, procedures, and constants used to realize the system.",
+      "order": 71,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Glossary of Terms",
+        "quote": "A theoretical system of coordinates and standards sufficient to define the position and motion"
+      }
+    },
+    {
+      "id": "GT-72",
+      "name": "Refrigerated Samples",
+      "kind": "GlossaryTerm",
+      "doc": "Samples that typically need to be maintained in the +4°C to -20°C range.",
+      "order": 72,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Glossary of Terms",
+        "quote": "Samples that typically need to be maintained in the +4°C to -20°C range."
+      }
+    },
+    {
+      "id": "GT-73",
+      "name": "Reposition/Relocate",
+      "kind": "GlossaryTerm",
+      "doc": "The act of moving cargo from one location to another on the lunar or Martian surface.",
+      "order": 73,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Glossary of Terms",
+        "quote": "The act of moving cargo from one location to another on the lunar or"
+      }
+    },
+    {
+      "id": "GT-74",
+      "name": "Robotic Systems",
+      "kind": "GlossaryTerm",
+      "doc": "Systems intended to interact with their environment and/or objects in the environment through powered motions and a controlled relationship between sensing and action. Robotic systems can perform physical tasks (e.g., manipulating or moving objects, mobility across terrain), and they may or may not exhibit some degree of autonomy. Habitation and transportation systems (as defined by those sub-architectures) and disembodied autonomous systems that lack the capacity for physical interaction are not robotic systems.",
+      "order": 74,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Glossary of Terms",
+        "quote": "Systems intended to interact with their environment and/or objects in the environment through powered"
+      }
+    },
+    {
+      "id": "GT-75",
+      "name": "Routine",
+      "kind": "GlossaryTerm",
+      "doc": "Recurring subject operations performed as part of a regular procedure rather than for a unique reason.",
+      "order": 75,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Glossary of Terms",
+        "quote": "Recurring subject operations performed as part of a regular procedure rather than for a"
+      }
+    },
+    {
+      "id": "GT-76",
+      "name": "Routine Preventative Maintenance",
+      "kind": "GlossaryTerm",
+      "doc": "Planned maintenance done on a regular (daily, weekly, monthly) basis that is part of the design, such as filter changes, lubrication, cleaning, etc.",
+      "order": 76,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Glossary of Terms",
+        "quote": "Planned maintenance done on a regular (daily, weekly, monthly) basis that is part of"
+      }
+    },
+    {
+      "id": "GT-77",
+      "name": "Samples/Commodities/Logistics Items",
+      "kind": "GlossaryTerm",
+      "doc": "Samples, commodities, and supplies (not including propellant) that are needed to support mission activities.",
+      "order": 77,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Glossary of Terms",
+        "quote": "Samples, commodities, and supplies (not including propellant) that are needed to support mission activities."
+      },
+      "attributes": {
+        "sourceTerm": "Samples/Commodities/ / Logistics Items"
+      }
+    },
+    {
+      "id": "GT-78",
+      "name": "Secondary Payloads",
+      "kind": "GlossaryTerm",
+      "doc": "Additional cargo carried on a transportation element, currently on an adapter ring, after the primary and co-manifested payloads are accommodated, limited by the remaining transportation element resources (e.g., mass, volume, power).",
+      "order": 78,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Glossary of Terms",
+        "quote": "Additional cargo carried on a transportation element, currently on an adapter ring, after the"
+      }
+    },
+    {
+      "id": "GT-79",
+      "name": "Semi-Autonomous System",
+      "kind": "GlossaryTerm",
+      "doc": "A system that operates independent of external control in the execution of a subset of its operational goals or task objectives while relying on operator control input (from crew and/or ground) for its complete end-to-end operations (i.e., a system that shares control with an external operator, exhibiting autonomy over some, but not all, of its operational goals/objectives).",
+      "order": 79,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Glossary of Terms",
+        "quote": "A system that operates independent of external control in the execution of a subset"
+      }
+    },
+    {
+      "id": "GT-80",
+      "name": "Scalability",
+      "kind": "GlossaryTerm",
+      "doc": "Initial systems designed such that minimal recurring DDT&E is needed to increase the scale of a design to meet end state requirements.",
+      "order": 80,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Glossary of Terms",
+        "quote": "Initial systems designed such that minimal recurring DDT&E is needed to increase the scale"
+      }
+    },
+    {
+      "id": "GT-81",
+      "name": "Segments",
+      "kind": "GlossaryTerm",
+      "doc": "A portion of the architecture, identified by one or more notional missions or integrated use cases, illustrating the interaction, relationships, and connections of the sub-architectures through progressively increasing operational complexity and objective satisfaction.",
+      "order": 81,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Glossary of Terms",
+        "quote": "A portion of the architecture, identified by one or more notional missions or integrated"
+      }
+    },
+    {
+      "id": "GT-82",
+      "name": "Small Asset",
+      "kind": "GlossaryTerm",
+      "doc": "For lunar other, non-utilization assets less than 6t in mass. Excludes utilization payloads, utilization equipment, and samples/commodities/logistics items.",
+      "order": 82,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Glossary of Terms",
+        "quote": "For lunar other, non-utilization assets less than 6t in mass. Excludes utilization payloads, utilization"
+      }
+    },
+    {
+      "id": "GT-83",
+      "name": "Small Cargo",
+      "kind": "GlossaryTerm",
+      "doc": "Any item less than 6t in mass that is transported from one location to another, including utilization payloads and equipment, small assets, or samples/commodities/logistics items.",
+      "order": 83,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Glossary of Terms",
+        "quote": "Any item less than 6t in mass that is transported from one location to"
+      }
+    },
+    {
+      "id": "GT-84",
+      "name": "Sol",
+      "kind": "GlossaryTerm",
+      "doc": "Martian day, approximately 24 hours and 39 minutes long. For the purpose of this document, operational timekeeping on the surface of Mars uses Martian sols to align with the Martian day/night cycle.",
+      "order": 84,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Glossary of Terms",
+        "quote": "Martian day, approximately 24 hours and 39 minutes long. For the purpose of this"
+      }
+    },
+    {
+      "id": "GT-85",
+      "name": "Sortie Missions",
+      "kind": "GlossaryTerm",
+      "doc": "A single crewed mission to a lunar surface location for a period of days supported solely by the lunar crewed lander. The main characteristics of the sortie mission are that crew habitation is provided by the crewed lander and the crew can perform all lunar surface activities using self-contained resources—although pre-deployment of resources is not necessarily precluded during a sortie mission.",
+      "order": 85,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Glossary of Terms",
+        "quote": "A single crewed mission to a lunar surface location for a period of days"
+      }
+    },
+    {
+      "id": "GT-86",
+      "name": "Stakeholder",
+      "kind": "GlossaryTerm",
+      "doc": "An organization with an interest in a particular architecture definition task because it can either affect or be affected by the definition outcome. Different architecture definition tasks may have different stakeholders who are responsible for contributing supporting data and analyses. In some cases, stakeholders are authorities for prerequisite definition tasks that feed into a particular key definition task.",
+      "order": 86,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Glossary of Terms",
+        "quote": "An organization with an interest in a particular architecture definition task because it can"
+      }
+    },
+    {
+      "id": "GT-87",
+      "name": "Stage",
+      "kind": "GlossaryTerm",
+      "doc": "Provide an area in which participants and logistics are brought together and readied for an activity.",
+      "order": 87,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Glossary of Terms",
+        "quote": "Provide an area in which participants and logistics are brought together and readied for"
+      }
+    },
+    {
+      "id": "GT-88",
+      "name": "Stow",
+      "kind": "GlossaryTerm",
+      "doc": "Provide physical space for the storage of items, usually samples that have been collected and placed in containers.",
+      "order": 88,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Glossary of Terms",
+        "quote": "Provide physical space for the storage of items, usually samples that have been collected"
+      }
+    },
+    {
+      "id": "GT-89",
+      "name": "Sub-Architecture",
+      "kind": "GlossaryTerm",
+      "doc": "A group of tightly coupled elements, functions, and capabilities that perform together to accomplish architecture objectives.",
+      "order": 89,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Glossary of Terms",
+        "quote": "A group of tightly coupled elements, functions, and capabilities that perform together to accomplish"
+      }
+    },
+    {
+      "id": "GT-90",
+      "name": "Sub-Surface Samples",
+      "kind": "GlossaryTerm",
+      "doc": "Samples collected from locations 2–10m below the lunar or Martian surface.",
+      "order": 90,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Glossary of Terms",
+        "quote": "Samples collected from locations 2–10m below the lunar or Martian surface."
+      }
+    },
+    {
+      "id": "GT-91",
+      "name": "System",
+      "kind": "GlossaryTerm",
+      "doc": "The combination of elements that function together to produce the capability required to meet a need. The elements include all hardware, software, equipment, facilities, personnel, processes, and procedures needed for this purpose. (Refer to NPR 7120.5.)",
+      "order": 91,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Glossary of Terms",
+        "quote": "The combination of elements that function together to produce the capability required to meet"
+      }
+    },
+    {
+      "id": "GT-92",
+      "name": "Definition Task",
+      "kind": "GlossaryTerm",
+      "doc": "An examination of a question within the architecture, typically to shape or reduce the trade space.",
+      "order": 92,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Glossary of Terms",
+        "quote": "An examination of a question within the architecture, typically to shape or reduce the"
+      }
+    },
+    {
+      "id": "GT-93",
+      "name": "Definition Outcome",
+      "kind": "GlossaryTerm",
+      "doc": "The result of an architecture definition task, which could include a decision, down-select, ground rule, methodology, or other narrowing of the trade space.",
+      "order": 93,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Glossary of Terms",
+        "quote": "The result of an architecture definition task, which could include a decision, down-select, ground"
+      }
+    },
+    {
+      "id": "GT-94",
+      "name": "Target State",
+      "kind": "GlossaryTerm",
+      "doc": "A candidate set of architecture level performance parameters and/or expected capabilities of the architecture at a given point.",
+      "order": 94,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Glossary of Terms",
+        "quote": "A candidate set of architecture level performance parameters and/or expected capabilities of the architecture"
+      }
+    },
+    {
+      "id": "GT-95",
+      "name": "Trade Space",
+      "kind": "GlossaryTerm",
+      "doc": "An exploratory part of the systems engineering process that identifies and analyzes potential solutions for an architectural concept, function, or component. The trade space includes assessments of state-of-the-art and anticipated future capabilities applied as part of a range of solutions, and assessments of impacts that each solution could have across a system’s development lifecycle or the architecture as a whole.",
+      "order": 95,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Glossary of Terms",
+        "quote": "An exploratory part of the systems engineering process that identifies and analyzes potential solutions"
+      }
+    },
+    {
+      "id": "GT-96",
+      "name": "Transit",
+      "kind": "GlossaryTerm",
+      "doc": "The carrying of people, goods, or materials from one place to another in space.",
+      "order": 96,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Glossary of Terms",
+        "quote": "The carrying of people, goods, or materials from one place to another in space."
+      }
+    },
+    {
+      "id": "GT-97",
+      "name": "Transport",
+      "kind": "GlossaryTerm",
+      "doc": "The act of moving crew or cargo from one location to another in space.",
+      "order": 97,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Glossary of Terms",
+        "quote": "The act of moving crew or cargo from one location to another in space."
+      }
+    },
+    {
+      "id": "GT-98",
+      "name": "Traverse",
+      "kind": "GlossaryTerm",
+      "doc": "To travel across or over the surface.",
+      "order": 98,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Glossary of Terms",
+        "quote": "To travel across or over the surface."
+      }
+    },
+    {
+      "id": "GT-99",
+      "name": "To Be Determined (TBD)",
+      "kind": "GlossaryTerm",
+      "doc": "Used when the value to be placed in a requirement is not known and there is open work to determine what it should be.",
+      "order": 99,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Glossary of Terms",
+        "quote": "Used when the value to be placed in a requirement is not known and"
+      }
+    },
+    {
+      "id": "GT-100",
+      "name": "To Be Resolved (TBR)",
+      "kind": "GlossaryTerm",
+      "doc": "Used when a value for a requirement is presented but it is to be resolved or refined as to whether it is the right number.",
+      "order": 100,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Glossary of Terms",
+        "quote": "Used when a value for a requirement is presented but it is to be"
+      }
+    },
+    {
+      "id": "GT-101",
+      "name": "Use Case",
+      "kind": "GlossaryTerm",
+      "doc": "Operations that would be executed to produce the desired needs and/or characteristics.",
+      "order": 101,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Glossary of Terms",
+        "quote": "Operations that would be executed to produce the desired needs and/or characteristics."
+      }
+    },
+    {
+      "id": "GT-102",
+      "name": "User Burden",
+      "kind": "GlossaryTerm",
+      "doc": "The demands imposed on exploration elements or assets seeking to access a service or capability (e.g., for missions or systems accessing C&PNT sub-architecture services)",
+      "order": 102,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Glossary of Terms",
+        "quote": "The demands imposed on exploration elements or assets seeking to access a service or"
+      }
+    },
+    {
+      "id": "GT-103",
+      "name": "Utilization",
+      "kind": "GlossaryTerm",
+      "doc": "Use of the platform, campaign, and/or mission to conduct science, research, test and evaluation, public outreach, education, and industrialization.",
+      "order": 103,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Glossary of Terms",
+        "quote": "Use of the platform, campaign, and/or mission to conduct science, research, test and evaluation,"
+      }
+    },
+    {
+      "id": "GT-104",
+      "name": "Utilization Mass",
+      "kind": "GlossaryTerm",
+      "doc": "The mass of utilization payloads.",
+      "order": 104,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Glossary of Terms",
+        "quote": "The mass of utilization payloads."
+      }
+    },
+    {
+      "id": "GT-105",
+      "name": "Utilization Payloads and Equipment",
+      "kind": "GlossaryTerm",
+      "doc": "Any item that is primarily in support of and attributed to utilization objectives. Utilization payloads include science/research payloads and technology demonstrations. Equipment includes other internal and external hardware, supporting tools, supplies, etc.",
+      "order": 105,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Glossary of Terms",
+        "quote": "Any item that is primarily in support of and attributed to utilization objectives. Utilization"
+      }
+    },
+    {
+      "id": "GT-106",
+      "name": "Validate",
+      "kind": "GlossaryTerm",
+      "doc": "Confirming that a system satisfies its intended use in the intended environment (i.e., did we build the right system?).",
+      "order": 106,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Glossary of Terms",
+        "quote": "Confirming that a system satisfies its intended use in the intended environment (i.e., did"
+      }
+    },
+    {
+      "id": "GT-107",
+      "name": "Verification (of a product)",
+      "kind": "GlossaryTerm",
+      "doc": "Proof of compliance with a requirement. Verification may be determined by testing, analysis, demonstration or inspection.",
+      "order": 107,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Glossary of Terms",
+        "quote": "Proof of compliance with a requirement. Verification may be determined by testing, analysis, demonstration"
+      }
+    },
+    {
+      "id": "GT-108",
+      "name": "Volatiles",
+      "kind": "GlossaryTerm",
+      "doc": "Elements, molecules, and compounds that readily vaporize, converting to their gaseous form (e.g., water and carbon dioxide). To preserve the scientific integrity of these materials, sample return efforts require preservation of their native environmental conditions (e.g., cold conditioning).",
+      "order": 108,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Glossary of Terms",
+        "quote": "Elements, molecules, and compounds that readily vaporize, converting to their gaseous form (e.g., water"
+      }
+    },
+    {
+      "id": "GT-109",
+      "name": "Work Time",
+      "kind": "GlossaryTerm",
+      "doc": "Non-personal time. Time during which the crew is in a duty status (e.g., typically 8–8.5 hours, but could be 11.5 hours for an EVA day or other mission-specific extension).",
+      "order": 109,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Glossary of Terms",
+        "quote": "Non-personal time. Time during which the crew is in a duty status (e.g., typically"
+      }
+    },
+    {
+      "id": "GT-110",
+      "name": "Unallocated Functions",
+      "kind": "GlossaryTerm",
+      "doc": "Architectural capabilities or operations that are not yet assigned to an element class, element, or exploration asset.",
+      "order": 110,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Introduction > Gap Definition",
+        "quote": "Architectural capabilities or operations that are not yet assigned to an element class, element,"
+      }
+    },
+    {
+      "id": "GT-111",
+      "name": "Tech Gaps",
+      "kind": "GlossaryTerm",
+      "doc": "A capability that NASA needs that exceeds the current technology state of the art.",
+      "order": 111,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Introduction > Gap Definition",
+        "quote": "A capability that NASA needs that exceeds the current technology state of the art."
+      }
+    },
+    {
+      "id": "GT-112",
+      "name": "Data Gaps",
+      "kind": "GlossaryTerm",
+      "doc": "A lack of information that affects NASA’s ability to achieve human exploration objectives.",
+      "order": 112,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Introduction > Gap Definition",
+        "quote": "A lack of information that affects NASA’s ability to achieve human exploration objectives."
+      }
+    },
+    {
+      "id": "QD-1",
+      "name": "Transport of cargo to the lunar surface",
+      "kind": "QuantityDescriptor",
+      "doc": "Operation context of the quantity descriptors used in the objective decomposition: transport of cargo to the lunar surface.",
+      "order": 1,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Quantity Descriptors",
+        "quote": "Transport of cargo to the lunar surface"
+      }
+    },
+    {
+      "id": "QD-1-1",
+      "name": "Limited Amount",
+      "kind": "QuantityDescriptor",
+      "doc": "100s of kg",
+      "parent": "QD-1",
+      "order": 1,
+      "attributes": {
+        "mass": {
+          "value": 100,
+          "max": 999,
+          "unit": "kg"
+        }
+      },
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Quantity Descriptors > Transport of cargo to the lunar surface",
+        "quote": "Limited Amount | 100s of kg"
+      }
+    },
+    {
+      "id": "QD-1-2",
+      "name": "Moderate Amount",
+      "kind": "QuantityDescriptor",
+      "doc": "1000s of kg",
+      "parent": "QD-1",
+      "order": 2,
+      "attributes": {
+        "mass": {
+          "value": 1000,
+          "max": 9999,
+          "unit": "kg"
+        }
+      },
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Quantity Descriptors > Transport of cargo to the lunar surface",
+        "quote": "Moderate Amount | 1000s of kg"
+      }
+    },
+    {
+      "id": "QD-1-3",
+      "name": "Large Exploration Assets",
+      "kind": "QuantityDescriptor",
+      "doc": "Assets greater than 6 tons in mass",
+      "parent": "QD-1",
+      "order": 3,
+      "attributes": {
+        "mass": {
+          "value": 6,
+          "unit": "t",
+          "op": ">"
+        }
+      },
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Quantity Descriptors > Transport of cargo to the lunar surface",
+        "quote": "Large Exploration Assets | Assets greater than 6 tons in mass"
+      }
+    },
+    {
+      "id": "QD-2",
+      "name": "Transport of cargo from the lunar surface",
+      "kind": "QuantityDescriptor",
+      "doc": "Operation context of the quantity descriptors used in the objective decomposition: transport of cargo from the lunar surface.",
+      "order": 2,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Quantity Descriptors",
+        "quote": "Transport of cargo from the lunar surface"
+      }
+    },
+    {
+      "id": "QD-2-1",
+      "name": "Small Amount",
+      "kind": "QuantityDescriptor",
+      "doc": "10s of kg",
+      "parent": "QD-2",
+      "order": 1,
+      "attributes": {
+        "mass": {
+          "value": 10,
+          "max": 99,
+          "unit": "kg"
+        }
+      },
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Quantity Descriptors > Transport of cargo from the lunar surface",
+        "quote": "Small Amount | 10s of kg"
+      }
+    },
+    {
+      "id": "QD-2-2",
+      "name": "Large Amount",
+      "kind": "QuantityDescriptor",
+      "doc": "100s of kg",
+      "parent": "QD-2",
+      "order": 2,
+      "attributes": {
+        "mass": {
+          "value": 100,
+          "max": 999,
+          "unit": "kg"
+        }
+      },
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Quantity Descriptors > Transport of cargo from the lunar surface",
+        "quote": "Large Amount | 100s of kg"
+      }
+    },
+    {
+      "id": "QD-3",
+      "name": "Unloading of cargo",
+      "kind": "QuantityDescriptor",
+      "doc": "Operation context of the quantity descriptors used in the objective decomposition: unloading of cargo.",
+      "order": 3,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Quantity Descriptors",
+        "quote": "Unloading of cargo"
+      }
+    },
+    {
+      "id": "QD-3-1",
+      "name": "Limited Amount",
+      "kind": "QuantityDescriptor",
+      "doc": "100s of kg",
+      "parent": "QD-3",
+      "order": 1,
+      "attributes": {
+        "mass": {
+          "value": 100,
+          "max": 999,
+          "unit": "kg"
+        }
+      },
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Quantity Descriptors > Unloading of cargo",
+        "quote": "Limited Amount | 100s of kg"
+      }
+    },
+    {
+      "id": "QD-3-2",
+      "name": "Moderate Amount",
+      "kind": "QuantityDescriptor",
+      "doc": "1000s of kg",
+      "parent": "QD-3",
+      "order": 2,
+      "attributes": {
+        "mass": {
+          "value": 1000,
+          "max": 9999,
+          "unit": "kg"
+        }
+      },
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Quantity Descriptors > Unloading of cargo",
+        "quote": "Moderate Amount | 1000s of kg"
+      }
+    },
+    {
+      "id": "QD-3-3",
+      "name": "Large Exploration Assets",
+      "kind": "QuantityDescriptor",
+      "doc": "Assets greater than 6 tons in mass",
+      "parent": "QD-3",
+      "order": 3,
+      "attributes": {
+        "mass": {
+          "value": 6,
+          "unit": "t",
+          "op": ">"
+        }
+      },
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Quantity Descriptors > Unloading of cargo",
+        "quote": "Large Exploration Assets | Assets greater than 6 tons in mass"
+      }
+    },
+    {
+      "id": "QD-4",
+      "name": "Repositioning of cargo",
+      "kind": "QuantityDescriptor",
+      "doc": "Operation context of the quantity descriptors used in the objective decomposition: repositioning of cargo.",
+      "order": 4,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Quantity Descriptors",
+        "quote": "Repositioning of cargo"
+      }
+    },
+    {
+      "id": "QD-4-1",
+      "name": "Limited Amount",
+      "kind": "QuantityDescriptor",
+      "doc": "100s of kg",
+      "parent": "QD-4",
+      "order": 1,
+      "attributes": {
+        "mass": {
+          "value": 100,
+          "max": 999,
+          "unit": "kg"
+        }
+      },
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Quantity Descriptors > Repositioning of cargo",
+        "quote": "Limited Amount | 100s of kg"
+      }
+    },
+    {
+      "id": "QD-4-2",
+      "name": "Moderate Amount",
+      "kind": "QuantityDescriptor",
+      "doc": "1000s of kg",
+      "parent": "QD-4",
+      "order": 2,
+      "attributes": {
+        "mass": {
+          "value": 1000,
+          "max": 9999,
+          "unit": "kg"
+        }
+      },
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Quantity Descriptors > Repositioning of cargo",
+        "quote": "Moderate Amount | 1000s of kg"
+      }
+    },
+    {
+      "id": "QD-4-3",
+      "name": "Exploration Assets",
+      "kind": "QuantityDescriptor",
+      "doc": "Assets greater than 6 tons in mass",
+      "parent": "QD-4",
+      "order": 3,
+      "attributes": {
+        "mass": {
+          "value": 6,
+          "unit": "t",
+          "op": ">"
+        }
+      },
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Quantity Descriptors > Repositioning of cargo",
+        "quote": "Exploration Assets | Assets greater than 6 tons in mass"
+      }
+    },
+    {
+      "id": "QD-5",
+      "name": "Repositioning of samples and containers",
+      "kind": "QuantityDescriptor",
+      "doc": "Operation context of the quantity descriptors used in the objective decomposition: repositioning of samples and containers.",
+      "order": 5,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Quantity Descriptors",
+        "quote": "Repositioning of samples and containers"
+      }
+    },
+    {
+      "id": "QD-5-1",
+      "name": "Small Amount",
+      "kind": "QuantityDescriptor",
+      "doc": "10s of kg",
+      "parent": "QD-5",
+      "order": 1,
+      "attributes": {
+        "mass": {
+          "value": 10,
+          "max": 99,
+          "unit": "kg"
+        }
+      },
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Quantity Descriptors > Repositioning of samples and containers",
+        "quote": "Small Amount | 10s of kg"
+      }
+    },
+    {
+      "id": "QD-5-2",
+      "name": "Large Amount",
+      "kind": "QuantityDescriptor",
+      "doc": "100s of kg",
+      "parent": "QD-5",
+      "order": 2,
+      "attributes": {
+        "mass": {
+          "value": 100,
+          "max": 999,
+          "unit": "kg"
+        }
+      },
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Quantity Descriptors > Repositioning of samples and containers",
+        "quote": "Large Amount | 100s of kg"
+      }
+    },
+    {
+      "id": "PC-1",
+      "name": "American Leadership",
+      "kind": "ProgrammaticConsideration",
+      "doc": "NASA’s human exploration campaign will reinforce the United States’ global leadership in space exploration. This includes developing the nation’s industrial base, advancing technologies, and expanding economic utilization at the Moon and Mars.",
+      "order": 1,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Background > Architecture Strategy > Programmatic Considerations",
+        "quote": "American Leadership: NASA’s human exploration campaign will reinforce the United States’ global leadership in"
+      }
+    },
+    {
+      "id": "PC-2",
+      "name": "Engineering and Design",
+      "kind": "ProgrammaticConsideration",
+      "doc": "The design and deployment of hardware necessary to reach a destination become increasingly challenging as the distance from Earth grows. The performance needed for a Mars mission is far greater than for a Moon mission, which is far greater than for a low Earth orbit mission.",
+      "order": 2,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Background > Architecture Strategy > Programmatic Considerations",
+        "quote": "Engineering and Design: The design and deployment of hardware necessary to reach a destination"
+      }
+    },
+    {
+      "id": "PC-3",
+      "name": "Operations",
+      "kind": "ProgrammaticConsideration",
+      "doc": "While NASA and partner space agencies have decades of human spaceflight experience, that experience has mostly been near the Earth. Humanity must develop experience and competency to operate in increasingly remote environments. Closing this gap is a key facet of human exploration activities.",
+      "order": 3,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Background > Architecture Strategy > Programmatic Considerations",
+        "quote": "Operations: While NASA and partner space agencies have decades of human spaceflight experience, that"
+      }
+    },
+    {
+      "id": "PC-4",
+      "name": "The Human System",
+      "kind": "ProgrammaticConsideration",
+      "doc": "Even the shortest missions to Mars will likely exceed the longest stays aboard the International Space Station; NASA will need to ensure that astronauts can respond to extended deconditioning in microgravity, changes in gravity, prolonged isolation and confinement, deep space radiation, and other hazards.",
+      "order": 4,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Background > Architecture Strategy > Programmatic Considerations",
+        "quote": "The Human System: Even the shortest missions to Mars will likely exceed the longest"
+      }
+    },
+    {
+      "id": "GQ-1",
+      "name": "Where do we go",
+      "kind": "GuidingQuestion",
+      "doc": "A guiding question an appropriately defined exploration architecture must answer: Where do we go?",
+      "order": 1,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Background > Architecture Definition > Roadmapping Approach",
+        "quote": "Where do we go?"
+      }
+    },
+    {
+      "id": "GQ-2",
+      "name": "Why do we go",
+      "kind": "GuidingQuestion",
+      "doc": "A guiding question an appropriately defined exploration architecture must answer: Why do we go?",
+      "order": 2,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Background > Architecture Definition > Roadmapping Approach",
+        "quote": "Why do we go?"
+      }
+    },
+    {
+      "id": "GQ-3",
+      "name": "How do we get there and back",
+      "kind": "GuidingQuestion",
+      "doc": "A guiding question an appropriately defined exploration architecture must answer: How do we get there and back?",
+      "order": 3,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Background > Architecture Definition > Roadmapping Approach",
+        "quote": "How do we get there and back?"
+      }
+    },
+    {
+      "id": "GQ-4",
+      "name": "What do we do there",
+      "kind": "GuidingQuestion",
+      "doc": "A guiding question an appropriately defined exploration architecture must answer: What do we do there?",
+      "order": 4,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Background > Architecture Definition > Roadmapping Approach",
+        "quote": "What do we do there?"
+      }
+    },
+    {
+      "id": "GQ-5",
+      "name": "Who is involved",
+      "kind": "GuidingQuestion",
+      "doc": "A guiding question an appropriately defined exploration architecture must answer: Who is involved?",
+      "order": 5,
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Background > Architecture Definition > Roadmapping Approach",
+        "quote": "Who is involved?"
+      }
+    },
+    {
+      "id": "N-TGF-1",
+      "name": "Gap ID No",
+      "kind": "Note",
+      "doc": "A four-digit unique identifier; the first two digits are determined by the gap’s most relevant sub-architecture",
+      "order": 1,
+      "attributes": {
+        "appliesTo": "TechnologyGap",
+        "noteType": "gap field definition"
+      },
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Introduction > Gap Definition > Technology Gaps > Key Terms",
+        "quote": "Gap ID No. | A four-digit unique identifier; the first two digits are determined by the"
+      }
+    },
+    {
+      "id": "N-TGF-2",
+      "name": "Gap Title",
+      "kind": "Note",
+      "doc": "Summary of the needed capability in the human exploration architecture",
+      "order": 2,
+      "attributes": {
+        "appliesTo": "TechnologyGap",
+        "noteType": "gap field definition"
+      },
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Introduction > Gap Definition > Technology Gaps > Key Terms",
+        "quote": "Gap Title | Summary of the needed capability in the human exploration architecture"
+      }
+    },
+    {
+      "id": "N-TGF-3",
+      "name": "Gap Description",
+      "kind": "Note",
+      "doc": "Description of the gap between the current state of the art and the human exploration architecture’s needed capabilities/performance targets",
+      "order": 3,
+      "attributes": {
+        "appliesTo": "TechnologyGap",
+        "noteType": "gap field definition"
+      },
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Introduction > Gap Definition > Technology Gaps > Key Terms",
+        "quote": "Gap Description | Description of the gap between the current state of the art and the"
+      }
+    },
+    {
+      "id": "N-TGF-4",
+      "name": "Architecture Impacts and Benefits",
+      "kind": "Note",
+      "doc": "High-level summary of positive benefits to the human exploration architecture if the gap is closed or negative impacts to the human exploration architecture if the gap is not closed",
+      "order": 4,
+      "attributes": {
+        "appliesTo": "TechnologyGap",
+        "noteType": "gap field definition"
+      },
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Introduction > Gap Definition > Technology Gaps > Key Terms",
+        "quote": "Architecture Impacts and Benefits | High-level summary of positive benefits to the human exploration architecture if"
+      }
+    },
+    {
+      "id": "N-TGF-5",
+      "name": "Metrics: Current State of the Art",
+      "kind": "Note",
+      "doc": "Description of the current state-of-the-art capabilities, including relevant capabilities that have flown or that are in development",
+      "order": 5,
+      "attributes": {
+        "appliesTo": "TechnologyGap",
+        "noteType": "gap field definition"
+      },
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Introduction > Gap Definition > Technology Gaps > Key Terms",
+        "quote": "Metrics: Current State of the Art | Description of the current state-of-the-art capabilities, including relevant capabilities"
+      }
+    },
+    {
+      "id": "N-TGF-6",
+      "name": "Metrics: Performance Target",
+      "kind": "Note",
+      "doc": "Description of the human exploration architecture’s needed capabilities/performance targets. Intermediate targets are included where available",
+      "order": 6,
+      "attributes": {
+        "appliesTo": "TechnologyGap",
+        "noteType": "gap field definition"
+      },
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Introduction > Gap Definition > Technology Gaps > Key Terms",
+        "quote": "Metrics: Performance Target | Description of the human exploration architecture’s needed capabilities/performance targets. Intermediate targets are"
+      }
+    },
+    {
+      "id": "N-TGF-7",
+      "name": "Architecture-Driven Child Gaps",
+      "kind": "Note",
+      "doc": "List of the titles of the child gaps related to this technology gap, which are also architecture-driven; the * symbol denotes a child gap with multiple parents",
+      "order": 7,
+      "attributes": {
+        "appliesTo": "TechnologyGap",
+        "noteType": "gap field definition"
+      },
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Introduction > Gap Definition > Technology Gaps > Key Terms",
+        "quote": "Architecture-Driven Child Gaps | List of the titles of the child gaps related to this technology"
+      }
+    },
+    {
+      "id": "N-TGF-8",
+      "name": "Architecture Traceability: Use Cases & Functions",
+      "kind": "Note",
+      "doc": "List of the use cases and functions from which the needed human exploration architecture capability was derived",
+      "order": 8,
+      "attributes": {
+        "appliesTo": "TechnologyGap",
+        "noteType": "gap field definition"
+      },
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Introduction > Gap Definition > Technology Gaps > Key Terms",
+        "quote": "Architecture Traceability: Use Cases & Functions | List of the use cases and functions from which"
+      }
+    },
+    {
+      "id": "N-TGF-9",
+      "name": "Segments and Phases",
+      "kind": "Note",
+      "doc": "The architecture segment(s) or phase(s) for which the gap’s capability (i.e., a capability beyond the state of the art) is needed. A gap's urgency score is partly based on the first phase or segment for which the capability is needed.",
+      "order": 9,
+      "attributes": {
+        "appliesTo": "TechnologyGap",
+        "noteType": "gap field definition"
+      },
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Introduction > Gap Definition > Technology Gaps > Key Terms",
+        "quote": "Segments and Phases | The architecture segment(s) or phase(s) for which the gap’s capability (i.e., a"
+      }
+    },
+    {
+      "id": "N-TGF-10",
+      "name": "Sub-Architectures",
+      "kind": "Note",
+      "doc": "List of sub-architecture(s) to which the gap is mapped, matching or encompassing the gap’s content and scope",
+      "order": 10,
+      "attributes": {
+        "appliesTo": "TechnologyGap",
+        "noteType": "gap field definition"
+      },
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Introduction > Gap Definition > Technology Gaps > Key Terms",
+        "quote": "Sub-Architectures | List of sub-architecture(s) to which the gap is mapped, matching or encompassing the gap’s"
+      }
+    },
+    {
+      "id": "N-TGF-11",
+      "name": "Priority Bin",
+      "kind": "Note",
+      "doc": "Distinct groupings of architecture preference of gap closure based upon prioritized list to show relative priority",
+      "order": 11,
+      "attributes": {
+        "appliesTo": "TechnologyGap",
+        "noteType": "gap field definition"
+      },
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Introduction > Gap Definition > Technology Gaps > Key Terms",
+        "quote": "Priority Bin | Distinct groupings of architecture preference of gap closure based upon prioritized list to"
+      }
+    },
+    {
+      "id": "N-TGF-12",
+      "name": "Overall Prioritization Rating",
+      "kind": "Note",
+      "doc": "The gap's location in the prioritized list of gaps, indicating architecture preference of gap closure based upon the weighted combination of the four priority metrics",
+      "order": 12,
+      "attributes": {
+        "appliesTo": "TechnologyGap",
+        "noteType": "gap field definition"
+      },
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Introduction > Gap Definition > Technology Gaps > Key Terms",
+        "quote": "Overall Prioritization Rating | The gap's location in the prioritized list of gaps, indicating architecture preference"
+      }
+    },
+    {
+      "id": "N-DGF-1",
+      "name": "ID",
+      "kind": "Note",
+      "doc": "A unique, three-digit identifier",
+      "order": 1,
+      "attributes": {
+        "appliesTo": "DataGap",
+        "noteType": "gap field definition"
+      },
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Introduction > Gap Definition > Data Gaps > Key Terms",
+        "quote": "ID | A unique, three-digit identifier"
+      }
+    },
+    {
+      "id": "N-DGF-2",
+      "name": "Title",
+      "kind": "Note",
+      "doc": "A brief description of the data gap, including keywords/terms",
+      "order": 2,
+      "attributes": {
+        "appliesTo": "DataGap",
+        "noteType": "gap field definition"
+      },
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Introduction > Gap Definition > Data Gaps > Key Terms",
+        "quote": "Title | A brief description of the data gap, including keywords/terms"
+      }
+    },
+    {
+      "id": "N-DGF-3",
+      "name": "Description",
+      "kind": "Note",
+      "doc": "An explanation of the data gap including a clear statement of need",
+      "order": 3,
+      "attributes": {
+        "appliesTo": "DataGap",
+        "noteType": "gap field definition"
+      },
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Introduction > Gap Definition > Data Gaps > Key Terms",
+        "quote": "Description | An explanation of the data gap including a clear statement of need"
+      }
+    },
+    {
+      "id": "N-DGF-4",
+      "name": "Target Measurement Parameters",
+      "kind": "Note",
+      "doc": "A set of measurable goals/metrics to define the criteria for the data gap being successfully fulfilled",
+      "order": 4,
+      "attributes": {
+        "appliesTo": "DataGap",
+        "noteType": "gap field definition"
+      },
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Introduction > Gap Definition > Data Gaps > Key Terms",
+        "quote": "Target Measurement Parameters | A set of measurable goals/metrics to define the criteria for the data"
+      }
+    },
+    {
+      "id": "N-DGF-5",
+      "name": "Location",
+      "kind": "Note",
+      "doc": "Category of where the data should be collected from (e.g. lunar South Pole, lunar orbit, Mars surface, etc.)",
+      "order": 5,
+      "attributes": {
+        "appliesTo": "DataGap",
+        "noteType": "gap field definition"
+      },
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Introduction > Gap Definition > Data Gaps > Key Terms",
+        "quote": "Location | Category of where the data should be collected from (e.g. lunar South Pole, lunar"
+      }
+    },
+    {
+      "id": "N-DGF-6",
+      "name": "Data Type",
+      "kind": "Note",
+      "doc": "Category of data (e.g., remote sensing, direct sensing, etc.)",
+      "order": 6,
+      "attributes": {
+        "appliesTo": "DataGap",
+        "noteType": "gap field definition"
+      },
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Introduction > Gap Definition > Data Gaps > Key Terms",
+        "quote": "Data Type | Category of data (e.g., remote sensing, direct sensing, etc.)"
+      }
+    },
+    {
+      "id": "N-DGF-7",
+      "name": "Current State of Data",
+      "kind": "Note",
+      "doc": "A summary of existing data sets and capabilities, with associated risks and insufficiencies",
+      "order": 7,
+      "attributes": {
+        "appliesTo": "DataGap",
+        "noteType": "gap field definition"
+      },
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Introduction > Gap Definition > Data Gaps > Key Terms",
+        "quote": "Current State of Data | A summary of existing data sets and capabilities, with associated risks"
+      }
+    },
+    {
+      "id": "N-DGF-8",
+      "name": "Objectives Enabled",
+      "kind": "Note",
+      "doc": "Agency objectives the data gap directly contributes to",
+      "order": 8,
+      "attributes": {
+        "appliesTo": "DataGap",
+        "noteType": "gap field definition"
+      },
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Introduction > Gap Definition > Data Gaps > Key Terms",
+        "quote": "Objectives Enabled | Agency objectives the data gap directly contributes to"
+      }
+    },
+    {
+      "id": "N-DGF-9",
+      "name": "Objectives Supported",
+      "kind": "Note",
+      "doc": "Agency objectives the data gap indirectly supports",
+      "order": 9,
+      "attributes": {
+        "appliesTo": "DataGap",
+        "noteType": "gap field definition"
+      },
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Introduction > Gap Definition > Data Gaps > Key Terms",
+        "quote": "Objectives Supported | Agency objectives the data gap indirectly supports"
+      }
+    },
+    {
+      "id": "N-DGF-10",
+      "name": "Need Driver: Impacts",
+      "kind": "Note",
+      "doc": "Areas in which the lack of data described by the gap would lead to negative impacts",
+      "order": 10,
+      "attributes": {
+        "appliesTo": "DataGap",
+        "noteType": "gap field definition"
+      },
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Introduction > Gap Definition > Data Gaps > Key Terms",
+        "quote": "Need Driver: Impacts | Areas in which the lack of data described by the gap would"
+      }
+    },
+    {
+      "id": "N-DGF-11",
+      "name": "Impact Statement",
+      "kind": "Note",
+      "doc": "An explanation of how the lack of data would be detrimental",
+      "order": 11,
+      "attributes": {
+        "appliesTo": "DataGap",
+        "noteType": "gap field definition"
+      },
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Introduction > Gap Definition > Data Gaps > Key Terms",
+        "quote": "Impact Statement | An explanation of how the lack of data would be detrimental"
+      }
+    },
+    {
+      "id": "N-DGF-12",
+      "name": "Need Driver: Benefits",
+      "kind": "Note",
+      "doc": "Areas in which the presence of data described by the gap would lead to positive outcomes",
+      "order": 12,
+      "attributes": {
+        "appliesTo": "DataGap",
+        "noteType": "gap field definition"
+      },
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Introduction > Gap Definition > Data Gaps > Key Terms",
+        "quote": "Need Driver: Benefits | Areas in which the presence of data described by the gap would"
+      }
+    },
+    {
+      "id": "N-DGF-13",
+      "name": "Benefit Statement",
+      "kind": "Note",
+      "doc": "An explanation of how the presence of data would be beneficial",
+      "order": 13,
+      "attributes": {
+        "appliesTo": "DataGap",
+        "noteType": "gap field definition"
+      },
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Introduction > Gap Definition > Data Gaps > Key Terms",
+        "quote": "Benefit Statement | An explanation of how the presence of data would be beneficial"
+      }
+    },
+    {
+      "id": "N-DGF-14",
+      "name": "Segment",
+      "kind": "Note",
+      "doc": "The segment during which the lack or presence of data would have impacts and benefits, but necessarily when data would be collected",
+      "order": 14,
+      "attributes": {
+        "appliesTo": "DataGap",
+        "noteType": "gap field definition"
+      },
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Introduction > Gap Definition > Data Gaps > Key Terms",
+        "quote": "Segment | The segment during which the lack or presence of data would have impacts and"
+      }
+    },
+    {
+      "id": "N-DGF-15",
+      "name": "Phase",
+      "kind": "Note",
+      "doc": "The Moon Base phase during which the lack or presence of data would have impacts and benefits, but necessarily when data would be collected",
+      "order": 15,
+      "attributes": {
+        "appliesTo": "DataGap",
+        "noteType": "gap field definition"
+      },
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Introduction > Gap Definition > Data Gaps > Key Terms",
+        "quote": "Phase | The Moon Base phase during which the lack or presence of data would have"
+      }
+    },
+    {
+      "id": "N-DGF-16",
+      "name": "Tier",
+      "kind": "Note",
+      "doc": "A categorization of relative impact and urgency to inform users, with tier one being the most impactful. Should not be confused with priority, all data gaps are mapped to specific need driver areas which provide more detail on why each data gap is important to the agency.",
+      "order": 16,
+      "attributes": {
+        "appliesTo": "DataGap",
+        "noteType": "gap field definition"
+      },
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Introduction > Gap Definition > Data Gaps > Key Terms",
+        "quote": "Tier | A categorization of relative impact and urgency to inform users, with tier one being"
+      }
+    },
+    {
+      "id": "N-VOL-00",
+      "name": "Volume 00 Foundations",
+      "kind": "Note",
+      "doc": "Frontmatter that explains the methodologies, taxonomies, and overarching concepts universal to the architecture approach.",
+      "order": 1,
+      "attributes": {
+        "noteType": "volume"
+      },
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Introduction > Scope > Volumes",
+        "quote": "This frontmatter explains the methodologies, taxonomies, and overarching concepts universal to the architecture approach."
+      }
+    },
+    {
+      "id": "N-VOL-01",
+      "name": "Volume 01 Artemis",
+      "kind": "Note",
+      "doc": "Covers Artemis, the transportation systems and missions that take astronauts to the Moon.",
+      "order": 2,
+      "attributes": {
+        "noteType": "volume"
+      },
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Introduction > Scope > Volumes",
+        "quote": "Volume 01 covers Artemis, the transportation systems and missions that take astronauts to the Moon."
+      }
+    },
+    {
+      "id": "N-VOL-02",
+      "name": "Volume 02 Moon Base",
+      "kind": "Note",
+      "doc": "Covers the Moon Base, humanity’s first outpost on the lunar surface and a home for Artemis astronauts.",
+      "order": 3,
+      "attributes": {
+        "noteType": "volume"
+      },
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Introduction > Scope > Volumes",
+        "quote": "Volume 02 covers the Moon Base, humanity’s first outpost on the lunar surface"
+      }
+    },
+    {
+      "id": "N-VOL-03",
+      "name": "Volume 03 Mars",
+      "kind": "Note",
+      "doc": "Covers Mars, outlining NASA’s roadmap for human missions to the Red Planet defining NASA’s first exploration elements dedicated to that journey.",
+      "order": 4,
+      "attributes": {
+        "noteType": "volume"
+      },
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Introduction > Scope > Volumes",
+        "quote": "Volume 03 covers Mars, outlining NASA’s roadmap for human missions to the Red Planet"
+      }
+    },
+    {
+      "id": "N-SUP-1",
+      "name": "Objective decomposition spreadsheet",
+      "kind": "Note",
+      "doc": "Decomposes exploration systems and operations from the agency’s broader goals for crewed exploration of deep space; also highlights capability gaps that NASA must close with new agency- or partner-developed systems.",
+      "order": 5,
+      "attributes": {
+        "noteType": "supplement"
+      },
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Introduction > Scope > Supplements",
+        "quote": "The objective decomposition spreadsheet decomposes exploration systems and operations from the agency’s broader goals"
+      }
+    },
+    {
+      "id": "N-SUP-2",
+      "name": "Architecture-driven technology gaps spreadsheet",
+      "kind": "Note",
+      "doc": "Highlights where a needed capability exceeds the current technological state of the art; the gaps represent areas where strategic research and development investments would enable future crewed exploration missions.",
+      "order": 6,
+      "attributes": {
+        "noteType": "supplement"
+      },
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Introduction > Scope > Supplements",
+        "quote": "The architecture-driven technology gaps spreadsheet highlights where a needed capability exceeds the current technological state of the art."
+      }
+    },
+    {
+      "id": "N-SUP-3",
+      "name": "Architecture-driven data gaps spreadsheet",
+      "kind": "Note",
+      "doc": "Highlights where a lack of information affects NASA’s ability to achieve human exploration objectives; the gaps represent areas where current or future NASA or partner missions can provide data to support future exploration.",
+      "order": 7,
+      "attributes": {
+        "noteType": "supplement"
+      },
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Introduction > Scope > Supplements",
+        "quote": "The architecture-driven data gaps spreadsheet highlights where a lack of information affects NASA’s ability"
+      }
+    },
+    {
+      "id": "N-LIM-0",
+      "name": "Limited to architecture development content",
+      "kind": "Note",
+      "doc": "This document limits itself to content related to human exploration architecture development and associated pre-formulation activities. This document intentionally excludes programmatic, partnership, and procurement information outside of that narrow scope.",
+      "order": 0,
+      "attributes": {
+        "noteType": "limitation"
+      },
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Introduction > Scope > Limitations",
+        "quote": "This document limits itself to content related to human exploration architecture development and associated"
+      }
+    },
+    {
+      "id": "N-LIM-1",
+      "name": "Not a replacement for existing processes or agreements",
+      "kind": "Note",
+      "doc": "The document is not a replacement for existing processes or agreements. Existing NASA mechanisms and processes for partnerships, procurements, etc., are unchanged. Existing formal governmental processes remain in effect. The architecture approach supports these processes; architecture products reflect formal process results.",
+      "order": 1,
+      "attributes": {
+        "noteType": "limitation"
+      },
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Introduction > Scope > Limitations",
+        "quote": "The document is not a replacement for existing processes or agreements. Existing NASA mechanisms"
+      }
+    },
+    {
+      "id": "N-LIM-2",
+      "name": "Not procurement direction",
+      "kind": "Note",
+      "doc": "The document is not procurement direction. NASA formally documents and manages procurement processes. The agency defines procurement timing, requirements definition, and contract methods within those processes. This document only informs procurement by articulating needed capabilities. Architecture products communicate needs; they do not presuppose solutions.",
+      "order": 2,
+      "attributes": {
+        "noteType": "limitation"
+      },
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Introduction > Scope > Limitations",
+        "quote": "The document is not procurement direction. NASA formally documents and manages procurement processes. The"
+      }
+    },
+    {
+      "id": "N-LIM-3",
+      "name": "Not a manifest",
+      "kind": "Note",
+      "doc": "The document is not a manifest. NASA’s Human Spaceflight Mission Directorate and constituent programs take responsibility for flight manifests, sequences, and mission design in concert with associated partners and/or contracts. The architecture reflects capabilities necessary to achieve objectives; the manifesting of flights to achieve objectives is subject to procurement, development, and implementation processes of implementing programs.",
+      "order": 3,
+      "attributes": {
+        "noteType": "limitation"
+      },
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Introduction > Scope > Limitations",
+        "quote": "The document is not a manifest. NASA’s Human Spaceflight Mission Directorate and constituent programs"
+      }
+    },
+    {
+      "id": "N-LIM-4",
+      "name": "Not a budget request",
+      "kind": "Note",
+      "doc": "This document is not a budget request. NASA may fulfill architecture needs through various means, coordinating through the existing processes, procedures, and budget analysis. Architecture products inform these processes but do not presuppose how the agency allocates resources.",
+      "order": 4,
+      "attributes": {
+        "noteType": "limitation"
+      },
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Introduction > Scope > Limitations",
+        "quote": "This document is not a budget request. NASA may fulfill architecture needs through various"
+      }
+    },
+    {
+      "id": "N-LIM-5",
+      "name": "Not a policy document",
+      "kind": "Note",
+      "doc": "This document is not a policy document. The Architecture Definition Document is a technical document that reflects the approved baseline for programs of record, contracts, partnerships, and funding.",
+      "order": 5,
+      "attributes": {
+        "noteType": "limitation"
+      },
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Introduction > Scope > Limitations",
+        "quote": "This document is not a policy document. The Architecture Definition Document is a technical"
+      }
+    },
+    {
+      "id": "FD-V00-01",
+      "name": "Guiding question Where do we go is listed twice",
+      "kind": "Discrepancy",
+      "doc": "The Roadmapping Approach lists six guiding questions, but 'Where do we go?' appears both first and third, so only five are distinct. The third was probably meant to be a different question.",
+      "attributes": {
+        "category": "duplicate"
+      },
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Background > Architecture Definition > Roadmapping Approach",
+        "quote": "Where do we go? Why do we go? Where do we go?"
+      },
+      "links": [
+        {
+          "rel": "about",
+          "to": "GQ-1",
+          "stated": true,
+          "note": "the repeated question"
+        }
+      ]
+    },
+    {
+      "id": "FD-V00-02",
+      "name": "RT-5 is titled Maintainability And Reuse in the source",
+      "kind": "Discrepancy",
+      "doc": "The Recurring Tenets table titles RT-5 'Maintainability And Reuse' (split over two cell lines), while the model names RT-5 'Maintainability'; the model title truncates the source title.",
+      "attributes": {
+        "category": "inconsistent title"
+      },
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Background > Recurring Tenets",
+        "quote": "RT-5: / Maintainability / And Reuse"
+      },
+      "links": [
+        {
+          "rel": "about",
+          "to": "RT-5",
+          "stated": true
+        }
+      ]
+    },
+    {
+      "id": "FD-V00-03",
+      "name": "Glossary terms Consumables and Logistic Items share one definition",
+      "kind": "Discrepancy",
+      "doc": "The glossary defines 'Consumables' and 'Logistic Items' with the identical text 'Supplies (not including propellant) that are needed to support mission activities.', and 'Samples/Commodities/Logistics Items' nearly repeats it; the difference between the terms is not stated.",
+      "attributes": {
+        "category": "duplicate"
+      },
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Glossary of Terms",
+        "quote": "Supplies (not including propellant) that are needed to support mission activities."
+      },
+      "links": [
+        {
+          "rel": "about",
+          "to": "GT-16",
+          "stated": true
+        },
+        {
+          "rel": "about",
+          "to": "GT-55",
+          "stated": true
+        },
+        {
+          "rel": "about",
+          "to": "GT-77",
+          "stated": true
+        }
+      ]
+    },
+    {
+      "id": "FD-V00-04",
+      "name": "Exploration Asset is defined two ways",
+      "kind": "Discrepancy",
+      "doc": "Methodology > Framework > Key Terms defines Exploration Asset as 'Any item that is in place and being used as part of the exploration architecture, including payloads.'; the glossary omits 'including payloads'.",
+      "attributes": {
+        "category": "inconsistent definition"
+      },
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Introduction > Methodology > Framework > Key Terms",
+        "quote": "Any item that is in place and being used as part of the exploration architecture, including payloads."
+      },
+      "links": [
+        {
+          "rel": "about",
+          "to": "GT-33",
+          "stated": true
+        }
+      ]
+    },
+    {
+      "id": "FD-V00-05",
+      "name": "Key definition task is glossed as Key Architecture Definition Task",
+      "kind": "Discrepancy",
+      "doc": "The text and the 'Priority Key Definition Task' entry use the term 'key definition task', but the glossary defines it only as 'Key Architecture Definition Task'.",
+      "attributes": {
+        "category": "inconsistent term"
+      },
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Glossary of Terms",
+        "quote": "A key definition task with many flow-down impacts upon subsequent tasks"
+      },
+      "links": [
+        {
+          "rel": "about",
+          "to": "GT-48",
+          "stated": true
+        },
+        {
+          "rel": "about",
+          "to": "GT-68",
+          "stated": true
+        }
+      ]
+    },
+    {
+      "id": "FD-V00-06",
+      "name": "Glossary entries out of alphabetical order",
+      "kind": "Discrepancy",
+      "doc": "The glossary is otherwise alphabetical, but 'Definition Task' and 'Definition Outcome' are placed after 'System', 'Function' precedes 'Frozen Samples', and 'Scalability' follows 'Semi-Autonomous System'.",
+      "attributes": {
+        "category": "ordering"
+      },
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Glossary of Terms",
+        "quote": "Definition Task | An examination of a question within the architecture"
+      }
+    },
+    {
+      "id": "FD-V00-07",
+      "name": "Data gap Segment and Phase definitions appear to lack a not",
+      "kind": "Discrepancy",
+      "doc": "The data gap fields Segment and Phase say the segment or phase is when the lack or presence of data would have impacts and benefits 'but necessarily when data would be collected'; the sense suggests 'but not necessarily'.",
+      "attributes": {
+        "category": "typo"
+      },
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Introduction > Gap Definition > Data Gaps > Key Terms",
+        "quote": "would have impacts and benefits, but necessarily when data would be collected"
+      },
+      "links": [
+        {
+          "rel": "about",
+          "to": "N-DGF-14",
+          "stated": true
+        },
+        {
+          "rel": "about",
+          "to": "N-DGF-15",
+          "stated": true
+        }
+      ]
+    },
+    {
+      "id": "FD-V00-08",
+      "name": "Data gap ID format differs from its field definition",
+      "kind": "Discrepancy",
+      "doc": "The ID field is defined as 'A unique, three-digit identifier', but the gap list uses IDs such as 'DN-001 L' and 'DN-038 LM' with a DN- prefix and an L, M or LM suffix the volume does not explain.",
+      "attributes": {
+        "category": "unexplained ID"
+      },
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Introduction > Gap Definition > Data Gaps > Key Terms",
+        "quote": "ID | A unique, three-digit identifier"
+      },
+      "links": [
+        {
+          "rel": "about",
+          "to": "N-DGF-1",
+          "stated": true
+        }
+      ]
+    },
+    {
+      "id": "FD-V00-09",
+      "name": "Quantity class Exploration Assets differs from Large Exploration Assets",
+      "kind": "Discrepancy",
+      "doc": "Under 'Repositioning of cargo' the >6 t class is named 'Exploration Assets', while the same class (same description) is named 'Large Exploration Assets' under the transport and unloading contexts.",
+      "attributes": {
+        "category": "inconsistent term"
+      },
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Quantity Descriptors",
+        "quote": "Exploration Assets | Assets greater than 6 tons in mass"
+      },
+      "links": [
+        {
+          "rel": "about",
+          "to": "QD-4-3",
+          "stated": true
+        }
+      ]
+    },
+    {
+      "id": "FD-V00-10",
+      "name": "Acronyms and Abbreviations section is a placeholder",
+      "kind": "Discrepancy",
+      "doc": "The Acronyms and Abbreviations section holds no list, only 'To be developed after review cycle'.",
+      "attributes": {
+        "category": "placeholder"
+      },
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Acronyms and Abbreviations",
+        "quote": "To be developed after review cycle with a goal of minimizing acronym use"
+      }
+    },
+    {
+      "id": "FD-V00-11",
+      "name": "Element class and segment icons are placeholders",
+      "kind": "Discrepancy",
+      "doc": "The Element Classes table gives 'TBD' as the icon of all 11 element classes; the Segments table's icon column is empty.",
+      "attributes": {
+        "category": "placeholder"
+      },
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Components > Element Classes",
+        "quote": "| TBD | Cargo Transport |"
+      }
+    },
+    {
+      "id": "FD-V00-13",
+      "name": "DN-013 L title repeats composition",
+      "kind": "Discrepancy",
+      "doc": "The source title of DN-013 L reads 'horizontal and vertical composition, distribution, and abundance, and composition of non-water volatiles', naming composition twice.",
+      "attributes": {
+        "category": "typo"
+      },
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Introduction > Gap Definition > Data Gaps > Gap List",
+        "quote": "horizontal and vertical composition, distribution, and abundance, and composition of non-water volatiles"
+      },
+      "links": [
+        {
+          "rel": "about",
+          "to": "DN-013 L",
+          "stated": true
+        }
+      ]
+    },
+    {
+      "id": "FD-V00-14",
+      "name": "Model shortens 20 source gap titles",
+      "kind": "Discrepancy",
+      "doc": "These model gap names differ from the Volume 00 gap list titles (mostly to drop commas): TG-0806 'Payload Offloading, Handling, and Manipulation for Surface Assets'; TG-1001 'High-performance Actuators, Sensors, and Interfaces'; TG-0103 'High-bandwidth, High-reliability Surface-to-Surface Communications'; TG-1103 'Mars Entry, Descent, and Landing for Human Exploration'; TG-0303 'Dormancy Recovery for Habitat Water Storage, Distribution, and Reclamation'; TG-1003 'Integrated System Fault/Anomaly Diagnosis, Decision Support, and Response'; TG-0605 'Lunar Regolith Excavation, Manipulation, and Transportation'; TG-0101 'Positioning, Navigation, and Timing for Lunar Surface Extreme Environments'; TG-0701 'Packing, Transport, and Use of Conditioned Supplies and Commodities'; TG-0501 'Robotic Inspection, Maintenance, and Repair'; TG-0104 'Earth-Independent Surface Positioning, Navigation, and Timing for Deep Space Missions'; TG-0102 'High-bandwidth, High-reliability Deep Space Communications'; TG-0502 'In-situ Manufacturing of Spares, Repairs, and New Parts'; DN-001 L 'Sustained, site-specific sub-meter scale imaging of lunar South Pole exploration zones and sites'; DN-002 L 'Comprehensive, high-fidelity digital elevation map (DEM) coverage of lunar South Pole exploration zones and sites'; DN-003 L 'High-resolution, time-resolved thermal mapping of lunar South Pole exploration regions and sites'; DN-007 L 'In-situ measurements of the horizontal and vertical distribution, abundance, and physical structure of shallow bulk water ice'; DN-013 L (see FD-V00-13); DN-020 M 'Geotechnical properties of Mars regolith, rocks, and bedrock at diverse geographic locations'; DN-055 M 'Impact of the Martian environment on plant, animal, and microbial growth, physiology, and reproduction.'. Some shortenings drop content (e.g. TG-0501 drops Inspection; TG-1001 drops Interfaces).",
+      "attributes": {
+        "category": "inconsistent title"
+      },
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Introduction > Gap Definition > Technology Gaps > Gap List",
+        "quote": "TG-0806 | Payload Offloading, Handling, and Manipulation for Surface Assets"
+      },
+      "links": [
+        {
+          "rel": "about",
+          "to": "TG-0806",
+          "stated": true
+        },
+        {
+          "rel": "about",
+          "to": "TG-1001",
+          "stated": true
+        },
+        {
+          "rel": "about",
+          "to": "TG-0103",
+          "stated": true
+        },
+        {
+          "rel": "about",
+          "to": "TG-1103",
+          "stated": true
+        },
+        {
+          "rel": "about",
+          "to": "TG-0303",
+          "stated": true
+        },
+        {
+          "rel": "about",
+          "to": "TG-1003",
+          "stated": true
+        },
+        {
+          "rel": "about",
+          "to": "TG-0605",
+          "stated": true
+        },
+        {
+          "rel": "about",
+          "to": "TG-0101",
+          "stated": true
+        },
+        {
+          "rel": "about",
+          "to": "TG-0701",
+          "stated": true
+        },
+        {
+          "rel": "about",
+          "to": "TG-0501",
+          "stated": true
+        },
+        {
+          "rel": "about",
+          "to": "TG-0104",
+          "stated": true
+        },
+        {
+          "rel": "about",
+          "to": "TG-0102",
+          "stated": true
+        },
+        {
+          "rel": "about",
+          "to": "TG-0502",
+          "stated": true
+        },
+        {
+          "rel": "about",
+          "to": "DN-001 L",
+          "stated": true
+        },
+        {
+          "rel": "about",
+          "to": "DN-002 L",
+          "stated": true
+        },
+        {
+          "rel": "about",
+          "to": "DN-003 L",
+          "stated": true
+        },
+        {
+          "rel": "about",
+          "to": "DN-007 L",
+          "stated": true
+        },
+        {
+          "rel": "about",
+          "to": "DN-013 L",
+          "stated": true
+        },
+        {
+          "rel": "about",
+          "to": "DN-020 M",
+          "stated": true
+        },
+        {
+          "rel": "about",
+          "to": "DN-055 M",
+          "stated": true
+        }
+      ]
+    },
+    {
+      "id": "FD-V00-15",
+      "name": "Scope sentence is ungrammatical",
+      "kind": "Discrepancy",
+      "doc": "Scope says 'It does not comprehensive and may not include critical enabling, robotic, or non-NASA systems'; a word such as 'claim to be' is missing.",
+      "attributes": {
+        "category": "typo"
+      },
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Introduction > Scope",
+        "quote": "It does not comprehensive and may not include critical enabling, robotic, or non-NASA systems"
+      }
+    },
+    {
+      "id": "FD-V00-16",
+      "name": "Small Asset definition is garbled",
+      "kind": "Discrepancy",
+      "doc": "The glossary defines Small Asset as 'For lunar other, non-utilization assets less than 6t in mass', which reads as a fragment.",
+      "attributes": {
+        "category": "typo"
+      },
+      "source": {
+        "document": "ADD Volume 00 - Foundations",
+        "section": "Reference > Glossary of Terms",
+        "quote": "For lunar other, non-utilization assets less than 6t in mass."
+      },
+      "links": [
+        {
+          "rel": "about",
+          "to": "GT-82",
+          "stated": true
+        }
+      ]
+    }
+  ]
+}

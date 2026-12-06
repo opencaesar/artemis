@@ -3,9 +3,20 @@
 Technology assessment compares the capabilities the architecture needs with the state of the art, and identifies the information the architecture lacks. The ADD records these as architecture-driven technology gaps and data gaps.
 
 ```query
+title: How technology gaps are prioritized
+description: The four metrics the ADD ranks technology gaps by, in their order of weight, and the method.
+SELECT ?metric ?definition WHERE {
+  ?k kerml:declaredName "TechnologyGap" . ?tl kerml:declaredName "ADDTailoring" ; kerml:ownedMember ?k .
+  ?k kerml:ownedFeature ?a . ?a kerml:declaredName ?n ; kerml:ownedMember ?d . ?d a kerml:Doc ; kerml:body ?text .
+  VALUES (?n ?rank) { ("criticality" 1) ("urgency" 2) ("breadth" 3) ("depth" 4) }
+  BIND(STRBEFORE(?text, " — ") AS ?metric) BIND(STRAFTER(?text, " — ") AS ?definition)
+} ORDER BY ?rank
+```
+
+```query
 show: scatter
 title: Technology gaps by priority
-description: Each gap at its overall priority rank (1 = highest) and the sub-architecture view addressing it (by ID), colored by which volume’s priority list includes it. The table adds each gap’s priority bin.
+description: Each gap at its overall priority rank (1 = highest) and the sub-architecture view addressing it (by ID), colored by the priority lists (Moon Base, Mars) that include it.
 x: priority
 y: subarch
 label: gap
@@ -19,7 +30,7 @@ SELECT ?gap ?priority ?bin ?subarch ?priorityList WHERE {
   OPTIONAL { ?g kerml:ownedFeature ?_b . FILTER(eval:name(?_b) = "bin") BIND(xsd:integer(eval:value(?_b)) AS ?bin) }
   OPTIONAL { ?g kerml:ownedFeature ?_l . FILTER(eval:name(?_l) = "priorityLists") BIND(STR(eval:value(?_l)) AS ?lists) }
   BIND(COALESCE(?lists, "") AS ?l)
-  BIND(IF(CONTAINS(?l, "MoonBase") && CONTAINS(?l, "Mars"), "Both lists", IF(CONTAINS(?l, "MoonBase"), "Moon Base list", IF(CONTAINS(?l, "Mars"), "Mars list", "Neither"))) AS ?priorityList)
+  BIND(IF(CONTAINS(?l, "Moon Base") && CONTAINS(?l, "Mars"), "Both lists", IF(CONTAINS(?l, "Moon Base"), "Moon Base list", IF(CONTAINS(?l, "Mars"), "Mars list", "Neither"))) AS ?priorityList)
 }
 ORDER BY ?priority
 ```
@@ -27,7 +38,7 @@ ORDER BY ?priority
 ```query
 show: tiles
 title: Technology readiness
-description: The Handbook assesses each technology’s maturity (TRL) and the difficulty of advancing it (AD²). The technology-gap spreadsheet with these scores is not in the sources, so no gap has a TRL yet; the model’s trl, stateOfTheArt and performanceTarget attributes are ready for it.
+description: The Handbook assesses each technology’s maturity (TRL) and the difficulty of advancing it (AD²). No gap has been scored yet.
 SELECT (COUNT(DISTINCT ?g) AS ?technologyGaps) (COUNT(DISTINCT ?rated) AS ?ratedForReadiness) WHERE {
   ?g kerml:typedBy ?k_g . ?k_g kerml:declaredName "TechnologyGap" . ?tl_g kerml:ownedMember ?k_g ; kerml:declaredName "ADDTailoring" .
   OPTIONAL { ?g kerml:ownedFeature ?_r . FILTER(eval:name(?_r) = "trl") BIND(?g AS ?rated) }

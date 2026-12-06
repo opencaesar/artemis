@@ -8,371 +8,373 @@ package Gaps {
     private import Elements::*;
     private import Decisions::*;
     private import Discrepancies::*;
+    private import Judgments::*;
     private import Traces::*;
+    private import Campaigns::*;
+    private import OperationalVision::*;
+    private import Strategy::*;
 
-    // TechnologyGap (57)
     concern <'TG-0805'> 'Autonomous Surface Mobility and Navigation' : TechnologyGap {
-        attribute :>> source = "Vol 00 Technology Gaps";
+        @Source { document = "ADD Volume 00 - Foundations"; section = "Technology Gaps"; }
         attribute :>> priority = 1;
         attribute :>> bin = 1;
-        attribute :>> priorityLists = ("Mars", "MoonBase");
+        attribute :>> priorityLists = ("Mars", "Moon Base");
     }
     concern <'TG-0806'> 'Surface payload offloading and handling' : TechnologyGap {
         doc /* Payload Offloading, Handling, and Manipulation for Surface Assets. */
-        attribute :>> source = "Vol 00 Technology Gaps";
+        @Source { document = "ADD Volume 00 - Foundations"; section = "Technology Gaps"; }
         attribute :>> priority = 2;
         attribute :>> bin = 1;
-        attribute :>> priorityLists = ("Mars", "MoonBase");
+        attribute :>> priorityLists = ("Mars", "Moon Base");
     }
     concern <'TG-0301'> 'Systems to Survive and Operate through Extended Periods of Lunar Shadow' : TechnologyGap {
-        attribute :>> source = "Vol 00 Technology Gaps";
+        @Source { document = "ADD Volume 00 - Foundations"; section = "Technology Gaps"; }
         attribute :>> priority = 3;
         attribute :>> bin = 1;
-        attribute :>> priorityLists = ("MoonBase");
+        attribute :>> priorityLists = ("Moon Base");
     }
     concern <'TG-0801'> 'Lunar Dust-Tolerant Systems and Dust Mitigation' : TechnologyGap {
-        attribute :>> source = "Vol 00 Technology Gaps";
+        @Source { document = "ADD Volume 00 - Foundations"; section = "Technology Gaps"; }
         attribute :>> priority = 4;
         attribute :>> bin = 1;
-        attribute :>> priorityLists = ("MoonBase");
+        attribute :>> priorityLists = ("Moon Base");
     }
     concern <'TG-0201'> 'Extreme Environment Avionics' : TechnologyGap {
-        attribute :>> source = "Vol 00 Technology Gaps";
+        @Source { document = "ADD Volume 00 - Foundations"; section = "Technology Gaps"; }
         attribute :>> priority = 5;
         attribute :>> bin = 1;
-        attribute :>> priorityLists = ("Mars", "MoonBase");
+        attribute :>> priorityLists = ("Mars", "Moon Base");
     }
     concern <'TG-0202'> 'High-Performance Onboard Computing' : TechnologyGap {
-        attribute :>> source = "Vol 00 Technology Gaps";
+        @Source { document = "ADD Volume 00 - Foundations"; section = "Technology Gaps"; }
         attribute :>> priority = 6;
         attribute :>> bin = 1;
-        attribute :>> priorityLists = ("Mars", "MoonBase");
+        attribute :>> priorityLists = ("Mars", "Moon Base");
     }
     concern <'TG-0903'> 'Power Management and Distribution between Surface Elements' : TechnologyGap {
-        attribute :>> source = "Vol 00 Technology Gaps";
+        @Source { document = "ADD Volume 00 - Foundations"; section = "Technology Gaps"; }
         attribute :>> priority = 7;
         attribute :>> bin = 1;
-        attribute :>> priorityLists = ("Mars", "MoonBase");
+        attribute :>> priorityLists = ("Mars", "Moon Base");
     }
     concern <'TG-0807'> 'Docking and Berthing between Surface Elements on the Moon and Mars' : TechnologyGap {
-        attribute :>> source = "Vol 00 Technology Gaps";
+        @Source { document = "ADD Volume 00 - Foundations"; section = "Technology Gaps"; }
         attribute :>> priority = 8;
         attribute :>> bin = 1;
-        attribute :>> priorityLists = ("Mars", "MoonBase");
+        attribute :>> priorityLists = ("Mars", "Moon Base");
     }
     concern <'TG-1001'> 'High-performance actuators and sensors' : TechnologyGap {
         doc /* High-performance Actuators, Sensors, and Interfaces. */
-        attribute :>> source = "Vol 00 Technology Gaps";
+        @Source { document = "ADD Volume 00 - Foundations"; section = "Technology Gaps"; }
         attribute :>> priority = 9;
         attribute :>> bin = 2;
-        attribute :>> priorityLists = ("Mars", "MoonBase");
+        attribute :>> priorityLists = ("Mars", "Moon Base");
     }
     concern <'TG-0103'> 'High-bandwidth high-reliability surface communications' : TechnologyGap {
         doc /* High-bandwidth, High-reliability Surface-to-Surface Communications. */
-        attribute :>> source = "Vol 00 Technology Gaps";
+        @Source { document = "ADD Volume 00 - Foundations"; section = "Technology Gaps"; }
         attribute :>> priority = 10;
         attribute :>> bin = 2;
-        attribute :>> priorityLists = ("Mars", "MoonBase");
+        attribute :>> priorityLists = ("Mars", "Moon Base");
     }
     concern <'TG-1103'> 'Mars entry descent and landing for human exploration' : TechnologyGap {
         doc /* Mars Entry, Descent, and Landing for Human Exploration. */
-        attribute :>> source = "Vol 00 Technology Gaps";
+        @Source { document = "ADD Volume 00 - Foundations"; section = "Technology Gaps"; }
         attribute :>> priority = 11;
         attribute :>> bin = 2;
         attribute :>> priorityLists = ("Mars");
     }
     concern <'TG-0901'> 'Scalable Lunar Surface Power Generation' : TechnologyGap {
-        attribute :>> source = "Vol 00 Technology Gaps";
+        @Source { document = "ADD Volume 00 - Foundations"; section = "Technology Gaps"; }
         attribute :>> priority = 12;
         attribute :>> bin = 2;
-        attribute :>> priorityLists = ("MoonBase");
+        attribute :>> priorityLists = ("Moon Base");
     }
     concern <'TG-1104'> 'Mars Transportation Propulsion' : TechnologyGap {
-        attribute :>> source = "Vol 00 Technology Gaps";
+        @Source { document = "ADD Volume 00 - Foundations"; section = "Technology Gaps"; }
         attribute :>> priority = 13;
         attribute :>> bin = 2;
         attribute :>> priorityLists = ("Mars");
     }
     concern <'TG-1101'> 'Lunar Precision Landing and Hazard Avoidance for Human Exploration' : TechnologyGap {
-        attribute :>> source = "Vol 00 Technology Gaps";
+        @Source { document = "ADD Volume 00 - Foundations"; section = "Technology Gaps"; }
         attribute :>> priority = 14;
         attribute :>> bin = 2;
-        attribute :>> priorityLists = ("MoonBase");
+        attribute :>> priorityLists = ("Moon Base");
     }
     concern <'TG-1105'> 'Mars Ascent Propulsion for Human Exploration' : TechnologyGap {
-        attribute :>> source = "Vol 00 Technology Gaps";
+        @Source { document = "ADD Volume 00 - Foundations"; section = "Technology Gaps"; }
         attribute :>> priority = 15;
         attribute :>> bin = 2;
         attribute :>> priorityLists = ("Mars");
     }
     concern <'TG-0303'> 'Dormancy recovery for habitat water systems' : TechnologyGap {
         doc /* Dormancy Recovery for Habitat Water Storage, Distribution, and Reclamation. */
-        attribute :>> source = "Vol 00 Technology Gaps";
+        @Source { document = "ADD Volume 00 - Foundations"; section = "Technology Gaps"; }
         attribute :>> priority = 16;
         attribute :>> bin = 3;
-        attribute :>> priorityLists = ("Mars", "MoonBase");
+        attribute :>> priorityLists = ("Mars", "Moon Base");
     }
     concern <'TG-1003'> 'Integrated fault diagnosis and response' : TechnologyGap {
         doc /* Integrated System Fault/Anomaly Diagnosis, Decision Support, and Response. */
-        attribute :>> source = "Vol 00 Technology Gaps";
+        @Source { document = "ADD Volume 00 - Foundations"; section = "Technology Gaps"; }
         attribute :>> priority = 17;
         attribute :>> bin = 3;
-        attribute :>> priorityLists = ("Mars", "MoonBase");
+        attribute :>> priorityLists = ("Mars", "Moon Base");
     }
     concern <'TG-1004'> 'Trustworthy Autonomy for Planning and Decision-making' : TechnologyGap {
-        attribute :>> source = "Vol 00 Technology Gaps";
+        @Source { document = "ADD Volume 00 - Foundations"; section = "Technology Gaps"; }
         attribute :>> priority = 18;
         attribute :>> bin = 3;
-        attribute :>> priorityLists = ("Mars", "MoonBase");
+        attribute :>> priorityLists = ("Mars", "Moon Base");
     }
     concern <'TG-0304'> 'Habitat Environmental Monitors and Capabilities to Support Deep Space Missions' : TechnologyGap {
-        attribute :>> source = "Vol 00 Technology Gaps";
+        @Source { document = "ADD Volume 00 - Foundations"; section = "Technology Gaps"; }
         attribute :>> priority = 19;
         attribute :>> bin = 3;
-        attribute :>> priorityLists = ("Mars", "MoonBase");
+        attribute :>> priorityLists = ("Mars", "Moon Base");
     }
     concern <'TG-0305'> 'Food and Nutrition Capabilities for Long-Duration Missions' : TechnologyGap {
-        attribute :>> source = "Vol 00 Technology Gaps";
+        @Source { document = "ADD Volume 00 - Foundations"; section = "Technology Gaps"; }
         attribute :>> priority = 20;
         attribute :>> bin = 3;
-        attribute :>> priorityLists = ("Mars", "MoonBase");
+        attribute :>> priorityLists = ("Mars", "Moon Base");
     }
     concern <'TG-0808'> 'Relocation of Large Assets on the Lunar Surface' : TechnologyGap {
-        attribute :>> source = "Vol 00 Technology Gaps";
+        @Source { document = "ADD Volume 00 - Foundations"; section = "Technology Gaps"; }
         attribute :>> priority = 21;
         attribute :>> bin = 3;
-        attribute :>> priorityLists = ("MoonBase");
+        attribute :>> priorityLists = ("Moon Base");
     }
     concern <'TG-0605'> 'Lunar regolith excavation and transport' : TechnologyGap {
         doc /* Lunar Regolith Excavation, Manipulation, and Transportation. */
-        attribute :>> source = "Vol 00 Technology Gaps";
+        @Source { document = "ADD Volume 00 - Foundations"; section = "Technology Gaps"; }
         attribute :>> priority = 22;
         attribute :>> bin = 3;
-        attribute :>> priorityLists = ("MoonBase");
+        attribute :>> priorityLists = ("Moon Base");
     }
     concern <'TG-0302'> 'Fire Safety Upgrades for Surviving Exploration Mission Environments' : TechnologyGap {
-        attribute :>> source = "Vol 00 Technology Gaps";
+        @Source { document = "ADD Volume 00 - Foundations"; section = "Technology Gaps"; }
         attribute :>> priority = 23;
         attribute :>> bin = 3;
-        attribute :>> priorityLists = ("Mars", "MoonBase");
+        attribute :>> priorityLists = ("Mars", "Moon Base");
     }
     concern <'TG-0101'> 'Lunar surface PNT in extreme environments' : TechnologyGap {
         doc /* Positioning, Navigation, and Timing for Lunar Surface Extreme Environments. */
-        attribute :>> source = "Vol 00 Technology Gaps";
+        @Source { document = "ADD Volume 00 - Foundations"; section = "Technology Gaps"; }
         attribute :>> priority = 24;
         attribute :>> bin = 3;
-        attribute :>> priorityLists = ("MoonBase");
+        attribute :>> priorityLists = ("Moon Base");
     }
     concern <'TG-0307'> 'Radiation Monitoring and Forecasting' : TechnologyGap {
-        attribute :>> source = "Vol 00 Technology Gaps";
+        @Source { document = "ADD Volume 00 - Foundations"; section = "Technology Gaps"; }
         attribute :>> priority = 25;
         attribute :>> bin = 3;
-        attribute :>> priorityLists = ("Mars", "MoonBase");
+        attribute :>> priorityLists = ("Mars", "Moon Base");
     }
     concern <'TG-1002'> 'Autonomous Monitoring for Exploration Missions' : TechnologyGap {
-        attribute :>> source = "Vol 00 Technology Gaps";
+        @Source { document = "ADD Volume 00 - Foundations"; section = "Technology Gaps"; }
         attribute :>> priority = 26;
         attribute :>> bin = 3;
-        attribute :>> priorityLists = ("Mars", "MoonBase");
+        attribute :>> priorityLists = ("Mars", "Moon Base");
     }
     concern <'TG-0701'> 'Transport and use of conditioned supplies' : TechnologyGap {
         doc /* Packing, Transport, and Use of Conditioned Supplies and Commodities. */
-        attribute :>> source = "Vol 00 Technology Gaps";
+        @Source { document = "ADD Volume 00 - Foundations"; section = "Technology Gaps"; }
         attribute :>> priority = 27;
         attribute :>> bin = 4;
-        attribute :>> priorityLists = ("Mars", "MoonBase");
+        attribute :>> priorityLists = ("Mars", "Moon Base");
     }
     concern <'TG-0804'> 'Robotic and Mobility Systems in Extreme Cold Environments on the Lunar Surface' : TechnologyGap {
-        attribute :>> source = "Vol 00 Technology Gaps";
+        @Source { document = "ADD Volume 00 - Foundations"; section = "Technology Gaps"; }
         attribute :>> priority = 28;
         attribute :>> bin = 4;
-        attribute :>> priorityLists = ("MoonBase");
+        attribute :>> priorityLists = ("Moon Base");
     }
     concern <'TG-0406'> 'Spacesuit Physiology for Deep Space Missions' : TechnologyGap {
-        attribute :>> source = "Vol 00 Technology Gaps";
+        @Source { document = "ADD Volume 00 - Foundations"; section = "Technology Gaps"; }
         attribute :>> priority = 29;
         attribute :>> bin = 4;
-        attribute :>> priorityLists = ("Mars", "MoonBase");
+        attribute :>> priorityLists = ("Mars", "Moon Base");
     }
     concern <'TG-1005'> 'Safe Human-Robot Interaction and Teaming' : TechnologyGap {
-        attribute :>> source = "Vol 00 Technology Gaps";
+        @Source { document = "ADD Volume 00 - Foundations"; section = "Technology Gaps"; }
         attribute :>> priority = 30;
         attribute :>> bin = 4;
-        attribute :>> priorityLists = ("Mars", "MoonBase");
+        attribute :>> priorityLists = ("Mars", "Moon Base");
     }
     concern <'TG-0802'> 'Mars Dust-Tolerant Systems and Dust Mitigation' : TechnologyGap {
-        attribute :>> source = "Vol 00 Technology Gaps";
+        @Source { document = "ADD Volume 00 - Foundations"; section = "Technology Gaps"; }
         attribute :>> priority = 31;
         attribute :>> bin = 4;
         attribute :>> priorityLists = ("Mars");
     }
     concern <'TG-1107'> 'Cryogenic Fluid Transfer' : TechnologyGap {
-        attribute :>> source = "Vol 00 Technology Gaps";
+        @Source { document = "ADD Volume 00 - Foundations"; section = "Technology Gaps"; }
         attribute :>> priority = 32;
         attribute :>> bin = 4;
-        attribute :>> priorityLists = ("Mars", "MoonBase");
+        attribute :>> priorityLists = ("Mars", "Moon Base");
     }
     concern <'TG-1106'> 'Cryogenic Fluid Storage' : TechnologyGap {
-        attribute :>> source = "Vol 00 Technology Gaps";
+        @Source { document = "ADD Volume 00 - Foundations"; section = "Technology Gaps"; }
         attribute :>> priority = 33;
         attribute :>> bin = 4;
-        attribute :>> priorityLists = ("Mars", "MoonBase");
+        attribute :>> priorityLists = ("Mars", "Moon Base");
     }
     concern <'TG-0501'> 'Robotic maintenance and repair' : TechnologyGap {
         doc /* Robotic Inspection, Maintenance, and Repair. */
-        attribute :>> source = "Vol 00 Technology Gaps";
+        @Source { document = "ADD Volume 00 - Foundations"; section = "Technology Gaps"; }
         attribute :>> priority = 34;
         attribute :>> bin = 4;
-        attribute :>> priorityLists = ("Mars", "MoonBase");
+        attribute :>> priorityLists = ("Mars", "Moon Base");
     }
     concern <'TG-1201'> 'In-Situ Sample Storage and Processing' : TechnologyGap {
-        attribute :>> source = "Vol 00 Technology Gaps";
+        @Source { document = "ADD Volume 00 - Foundations"; section = "Technology Gaps"; }
         attribute :>> priority = 35;
         attribute :>> bin = 4;
-        attribute :>> priorityLists = ("Mars", "MoonBase");
+        attribute :>> priorityLists = ("Mars", "Moon Base");
     }
     concern <'TG-0803'> 'Extravehicular Activity (EVA) and Intravehicular Activity (IVA) Suit System and Capabilities for Mars Missions' : TechnologyGap {
-        attribute :>> source = "Vol 00 Technology Gaps";
+        @Source { document = "ADD Volume 00 - Foundations"; section = "Technology Gaps"; }
         attribute :>> priority = 36;
         attribute :>> bin = 4;
         attribute :>> priorityLists = ("Mars");
     }
     concern <'TG-0505'> 'In-Situ Additive/Subtractive Construction on the Lunar Surface' : TechnologyGap {
-        attribute :>> source = "Vol 00 Technology Gaps";
+        @Source { document = "ADD Volume 00 - Foundations"; section = "Technology Gaps"; }
         attribute :>> priority = 37;
         attribute :>> bin = 4;
-        attribute :>> priorityLists = ("MoonBase");
+        attribute :>> priorityLists = ("Moon Base");
     }
     concern <'TG-0603'> 'Water Recovery from Lunar Regolith/Ice' : TechnologyGap {
-        attribute :>> source = "Vol 00 Technology Gaps";
+        @Source { document = "ADD Volume 00 - Foundations"; section = "Technology Gaps"; }
         attribute :>> priority = 38;
         attribute :>> bin = 4;
-        attribute :>> priorityLists = ("MoonBase");
+        attribute :>> priorityLists = ("Moon Base");
     }
     concern <'TG-0601'> 'Oxygen Extraction from Lunar Regolith' : TechnologyGap {
-        attribute :>> source = "Vol 00 Technology Gaps";
+        @Source { document = "ADD Volume 00 - Foundations"; section = "Technology Gaps"; }
         attribute :>> priority = 39;
         attribute :>> bin = 4;
-        attribute :>> priorityLists = ("MoonBase");
+        attribute :>> priorityLists = ("Moon Base");
     }
     concern <'TG-0306'> 'Advanced Structures and Materials to Enable Mass-Efficient Habitats' : TechnologyGap {
-        attribute :>> source = "Vol 00 Technology Gaps";
+        @Source { document = "ADD Volume 00 - Foundations"; section = "Technology Gaps"; }
         attribute :>> priority = 40;
         attribute :>> bin = 4;
-        attribute :>> priorityLists = ("Mars", "MoonBase");
+        attribute :>> priorityLists = ("Mars", "Moon Base");
     }
     concern <'TG-0702'> 'Waste Management' : TechnologyGap {
-        attribute :>> source = "Vol 00 Technology Gaps";
+        @Source { document = "ADD Volume 00 - Foundations"; section = "Technology Gaps"; }
         attribute :>> priority = 41;
         attribute :>> bin = 4;
-        attribute :>> priorityLists = ("Mars", "MoonBase");
+        attribute :>> priorityLists = ("Mars", "Moon Base");
     }
     concern <'TG-0405'> 'Exploration Medical Capabilities for Deep Space Missions' : TechnologyGap {
-        attribute :>> source = "Vol 00 Technology Gaps";
+        @Source { document = "ADD Volume 00 - Foundations"; section = "Technology Gaps"; }
         attribute :>> priority = 42;
         attribute :>> bin = 5;
-        attribute :>> priorityLists = ("Mars", "MoonBase");
+        attribute :>> priorityLists = ("Mars", "Moon Base");
     }
     concern <'TG-0403'> 'Physiological Countermeasures for Extended Habitation in Space' : TechnologyGap {
-        attribute :>> source = "Vol 00 Technology Gaps";
+        @Source { document = "ADD Volume 00 - Foundations"; section = "Technology Gaps"; }
         attribute :>> priority = 43;
         attribute :>> bin = 5;
-        attribute :>> priorityLists = ("Mars", "MoonBase");
+        attribute :>> priorityLists = ("Mars", "Moon Base");
     }
     concern <'TG-0404'> 'Behavioral Countermeasures for Extended Habitation in Space' : TechnologyGap {
-        attribute :>> source = "Vol 00 Technology Gaps";
+        @Source { document = "ADD Volume 00 - Foundations"; section = "Technology Gaps"; }
         attribute :>> priority = 44;
         attribute :>> bin = 5;
-        attribute :>> priorityLists = ("Mars", "MoonBase");
+        attribute :>> priorityLists = ("Mars", "Moon Base");
     }
     concern <'TG-0504'> 'Autonomous Lunar Surface Structure Assembly and Construction' : TechnologyGap {
-        attribute :>> source = "Vol 00 Technology Gaps";
+        @Source { document = "ADD Volume 00 - Foundations"; section = "Technology Gaps"; }
         attribute :>> priority = 45;
         attribute :>> bin = 5;
-        attribute :>> priorityLists = ("MoonBase");
+        attribute :>> priorityLists = ("Moon Base");
     }
     concern <'TG-1202'> 'Planetary Protection Technologies for Human Exploration' : TechnologyGap {
-        attribute :>> source = "Vol 00 Technology Gaps";
+        @Source { document = "ADD Volume 00 - Foundations"; section = "Technology Gaps"; }
         attribute :>> priority = 46;
         attribute :>> bin = 5;
-        attribute :>> priorityLists = ("Mars", "MoonBase");
+        attribute :>> priorityLists = ("Mars", "Moon Base");
     }
     concern <'TG-1102'> 'Mars Precision Landing and Hazard Avoidance for Human Exploration' : TechnologyGap {
-        attribute :>> source = "Vol 00 Technology Gaps";
+        @Source { document = "ADD Volume 00 - Foundations"; section = "Technology Gaps"; }
         attribute :>> priority = 47;
         attribute :>> bin = 5;
         attribute :>> priorityLists = ("Mars");
     }
     concern <'TG-0308'> 'Radiation Countermeasures' : TechnologyGap {
-        attribute :>> source = "Vol 00 Technology Gaps";
+        @Source { document = "ADD Volume 00 - Foundations"; section = "Technology Gaps"; }
         attribute :>> priority = 48;
         attribute :>> bin = 5;
-        attribute :>> priorityLists = ("Mars", "MoonBase");
+        attribute :>> priorityLists = ("Mars", "Moon Base");
     }
     concern <'TG-0401'> 'Crew Exercise Countermeasures to Support Extended Habitation in Space' : TechnologyGap {
-        attribute :>> source = "Vol 00 Technology Gaps";
+        @Source { document = "ADD Volume 00 - Foundations"; section = "Technology Gaps"; }
         attribute :>> priority = 49;
         attribute :>> bin = 5;
-        attribute :>> priorityLists = ("Mars", "MoonBase");
+        attribute :>> priorityLists = ("Mars", "Moon Base");
     }
     concern <'TG-0902'> 'Scalable Mars Surface Power Generation' : TechnologyGap {
-        attribute :>> source = "Vol 00 Technology Gaps";
+        @Source { document = "ADD Volume 00 - Foundations"; section = "Technology Gaps"; }
         attribute :>> priority = 50;
         attribute :>> bin = 5;
         attribute :>> priorityLists = ("Mars");
     }
     concern <'TG-0104'> 'Earth-independent surface PNT for deep space' : TechnologyGap {
         doc /* Earth-Independent Surface Positioning, Navigation, and Timing for Deep Space Missions. */
-        attribute :>> source = "Vol 00 Technology Gaps";
+        @Source { document = "ADD Volume 00 - Foundations"; section = "Technology Gaps"; }
         attribute :>> priority = 51;
         attribute :>> bin = 6;
-        attribute :>> priorityLists = ("Mars", "MoonBase");
+        attribute :>> priorityLists = ("Mars", "Moon Base");
     }
     concern <'TG-0402'> 'Sensorimotor Countermeasures to Support Extended Habitation in Space' : TechnologyGap {
-        attribute :>> source = "Vol 00 Technology Gaps";
+        @Source { document = "ADD Volume 00 - Foundations"; section = "Technology Gaps"; }
         attribute :>> priority = 52;
         attribute :>> bin = 6;
-        attribute :>> priorityLists = ("Mars", "MoonBase");
+        attribute :>> priorityLists = ("Mars", "Moon Base");
     }
     concern <'TG-0503'> 'In-Space & Surface Transfer of Earth-Storable Propellants' : TechnologyGap {
-        attribute :>> source = "Vol 00 Technology Gaps";
+        @Source { document = "ADD Volume 00 - Foundations"; section = "Technology Gaps"; }
         attribute :>> priority = 53;
         attribute :>> bin = 6;
-        attribute :>> priorityLists = ("Mars", "MoonBase");
+        attribute :>> priorityLists = ("Mars", "Moon Base");
     }
     concern <'TG-0604'> 'Metal Extraction from Lunar Regolith' : TechnologyGap {
-        attribute :>> source = "Vol 00 Technology Gaps";
+        @Source { document = "ADD Volume 00 - Foundations"; section = "Technology Gaps"; }
         attribute :>> priority = 54;
         attribute :>> bin = 6;
-        attribute :>> priorityLists = ("MoonBase");
+        attribute :>> priorityLists = ("Moon Base");
     }
     concern <'TG-0102'> 'High-bandwidth high-reliability deep space communications' : TechnologyGap {
         doc /* High-bandwidth, High-reliability Deep Space Communications. */
-        attribute :>> source = "Vol 00 Technology Gaps";
+        @Source { document = "ADD Volume 00 - Foundations"; section = "Technology Gaps"; }
         attribute :>> priority = 55;
         attribute :>> bin = 6;
-        attribute :>> priorityLists = ("Mars", "MoonBase");
+        attribute :>> priorityLists = ("Mars", "Moon Base");
     }
     concern <'TG-0502'> 'In-situ manufacturing of spares and parts' : TechnologyGap {
         doc /* In-situ Manufacturing of Spares, Repairs, and New Parts. */
-        attribute :>> source = "Vol 00 Technology Gaps";
+        @Source { document = "ADD Volume 00 - Foundations"; section = "Technology Gaps"; }
         attribute :>> priority = 56;
         attribute :>> bin = 6;
-        attribute :>> priorityLists = ("Mars", "MoonBase");
+        attribute :>> priorityLists = ("Mars", "Moon Base");
     }
     concern <'TG-0606'> 'Mars ISRU to Support Human Exploration' : TechnologyGap {
-        attribute :>> source = "Vol 00 Technology Gaps";
+        @Source { document = "ADD Volume 00 - Foundations"; section = "Technology Gaps"; }
         attribute :>> priority = 57;
         attribute :>> bin = 6;
         attribute :>> priorityLists = ("Mars");
     }
 
-    // DataGap (60)
     concern <'DN-001 L'> 'South Pole sub-meter site imaging' : DataGap {
         doc /* Sustained, site-specific sub-meter scale imaging of lunar South Pole exploration zones and sites.
 
 Produce optical maps or a set of optical images of the lunar South Pole region that can be used to identify surface features, obstacles, and hazards across all Artemis landing regions. These maps and images should be capable of supporting landing site/ellipse design, element placement, and surface traverse planning. Multiple images of the same site should be captured at varying lighting conditions and be higher resolution than currently available. */
-        attribute :>> source = "Data gaps workbook";
+        @Source { document = "Architecture-Driven Data Gaps (2026)"; }
         attribute :>> tier = 2;
         attribute :>> destinations = ("Moon");
         attribute :>> location = ("Lunar South Pole");
@@ -383,12 +385,13 @@ Produce optical maps or a set of optical images of the lunar South Pole region t
         attribute :>> benefitStatement = "Enables longer planning safer landings, optimized surface operations, and more accurate traverse planning. Improves situational awareness and hazard avoidance, increasing confidence in mission success.";
         attribute :>> impactDrivers = ("Operational Performance: Moderate", "Architecture Analysis: Moderate");
         attribute :>> benefitDrivers = ("Risk Characterization: Major", "Scientific Advancement: Moderate");
+        attribute :>> priorityLists = ("Moon Base");
     }
     concern <'DN-002 L'> 'South Pole high-resolution elevation maps' : DataGap {
         doc /* Comprehensive, high-fidelity digital elevation map (DEM) coverage of lunar South Pole exploration zones and sites.
 
 Provide complete, higher resolution ( <1 m/pixel, <0.1 vertical error) DEM coverage of lunar South Pole regions (84°S-90°S), with sufficient spatial and temporal resolution to support hazard avoidance, illumination modeling, landing ellipse definition, traverse planning, and location selection for line-of-sight (LOS) systems such as antennas. */
-        attribute :>> source = "Data gaps workbook";
+        @Source { document = "Architecture-Driven Data Gaps (2026)"; }
         attribute :>> tier = 2;
         attribute :>> destinations = ("Moon");
         attribute :>> location = ("Lunar South Pole");
@@ -399,12 +402,13 @@ Provide complete, higher resolution ( <1 m/pixel, <0.1 vertical error) DEM cover
         attribute :>> benefitStatement = "With the desired DEM resolutions, Artemis missions will gain significant situational awareness, reduce risk by enabling navigation and hazard avoidance with respect to known DEMs, can plan more optimal landing and EVA scenarios, and increase confidence in ability to meet mission objectives. A prior acquisition of high resolution, low height error surface elevation data enables the ability to predict the illumination over challenging winter periods of the year which will put the element energy storage to its limit. Underestimating the energy storage required duration could result in element loss. ";
         attribute :>> impactDrivers = ("Operational Performance: Moderate", "Architecture Analysis: Moderate");
         attribute :>> benefitDrivers = ("Risk Characterization: Major", "Scientific Advancement: Moderate");
+        attribute :>> priorityLists = ("Moon Base");
     }
     concern <'DN-003 L'> 'South Pole time-resolved thermal mapping' : DataGap {
         doc /* High-resolution, time-resolved thermal mapping of lunar South Pole exploration regions and sites.
 
 Capture multispectral thermal imagery to determine surface temperature profiles of lunar South Pole areas of interest. Areas should be imaged multiple times to track how surface temperature changes with time and illumination conditions. Resolution should be improved compared to currently available data. High resolution thermal maps are needed over all Artemis regions for design of element thermal control systems and power systems (including power cables). */
-        attribute :>> source = "Data gaps workbook";
+        @Source { document = "Architecture-Driven Data Gaps (2026)"; }
         attribute :>> tier = 2;
         attribute :>> destinations = ("Moon");
         attribute :>> location = ("Lunar South Pole");
@@ -415,10 +419,11 @@ Capture multispectral thermal imagery to determine surface temperature profiles 
         attribute :>> benefitStatement = "A prior acquisition of higher-resolution thermal maps (surface heat fluxes and temperatures) and the ability to predict the required thermal design requirements over the entire year’s summer and winter cycles.  Such information will permit proper thermal and power system design to assure continuity of services. Such data can be used in selection of hibernation sites, lander sites/ellipses and mobility traverses.";
         attribute :>> impactDrivers = ("Operational Performance: Minor", "Architecture Analysis: Moderate");
         attribute :>> benefitDrivers = ("Risk Characterization: Moderate", "Scientific Advancement: Moderate");
+        attribute :>> priorityLists = ("Moon Base");
     }
     concern <'DN-004 L'> 'Collection of imagery over lunar surface exploration sites to monitor impacts of human exploration' : DataGap {
         doc /* Capture optical imagery of Artemis missions in progress on the surface of the lunar South Pole. This imagery should be capable of monitoring surface elements and mission activities. Image resolution should be sufficient to determine the status of landed elements and observe how human activities alter the natural lunar surface environment. */
-        attribute :>> source = "Data gaps workbook";
+        @Source { document = "Architecture-Driven Data Gaps (2026)"; }
         attribute :>> tier = 1;
         attribute :>> destinations = ("Moon");
         attribute :>> location = ("Moon");
@@ -429,10 +434,11 @@ Capture multispectral thermal imagery to determine surface temperature profiles 
         attribute :>> benefitStatement = "Increased understanding and situational awareness of in-mission risk and status of elements for subsequent operations. Increased understanding of anthropogenic impacts/disruptions on lunar environments, allowing for informed considerations on site preservation. Orbital imagery during the mission provides additional situational awareness and enables contingency capability in off-nominal scenarios. Timely and repeated orbital imagery enables contingency analysis, locating lost or non-communicating assets and determination of position and orientation, evidence of soft landing, and the capability to evaluate how exploration activities alter the lunar surface.";
         attribute :>> impactDrivers = ("Operational Performance: Moderate", "Architecture Analysis: Minor");
         attribute :>> benefitDrivers = ("Risk Characterization: Major", "Scientific Advancement: Moderate");
+        attribute :>> priorityLists = ("Moon Base");
     }
     concern <'DN-005 L'> 'Optical images from the lunar surface at the lunar South Pole' : DataGap {
         doc /* Take a series of panoramic images from the surface of the lunar South Pole at potential Artemis landing regions to determine real lighting conditions. Images should be coupled with accurate positional data in order to compare with expected illumination conditions based on orbital data and enable in-situ surface feature information for traverse planning, hazard identification and illumination impact predictions. */
-        attribute :>> source = "Data gaps workbook";
+        @Source { document = "Architecture-Driven Data Gaps (2026)"; }
         attribute :>> tier = 3;
         attribute :>> destinations = ("Moon");
         attribute :>> location = ("Lunar South Pole");
@@ -443,10 +449,11 @@ Capture multispectral thermal imagery to determine surface temperature profiles 
         attribute :>> benefitStatement = "Increased confidence in selection of site to allow for sufficient power generation. Increased confidence in expected illumination profile during surface EVAs. Help in real time traverse planning and hazard avoidance. Allow science experts to identify targets for traverse planning. Additional advantage to incapacitated crew rescue traverse planning and landmark identification.";
         attribute :>> impactDrivers = ("Architecture Analysis: Moderate");
         attribute :>> benefitDrivers = ("Risk Characterization: Moderate", "Operational Performance: Moderate");
+        attribute :>> priorityLists = ("Moon Base");
     }
     concern <'DN-006 L'> 'Orbital observations of water ice deposits in the south polar region' : DataGap {
         doc /* Measure the horizontal distribution and abundance of water ice at a regional scale at the lunar South Pole. Spatial resolution should be sufficient to resolve permanently shadowed craters. */
-        attribute :>> source = "Data gaps workbook";
+        @Source { document = "Architecture-Driven Data Gaps (2026)"; }
         attribute :>> tier = 2;
         attribute :>> destinations = ("Moon");
         attribute :>> location = ("Lunar South Pole");
@@ -457,12 +464,13 @@ Capture multispectral thermal imagery to determine surface temperature profiles 
         attribute :>> benefitStatement = "Orbital measurements typically have larger coverage area than expected mobility ranges of landed missions and can be used with ground measurements to create a predictive model to locate potential water reserve sites. This will inform site selection pertaining to resource availability and site safety. ";
         attribute :>> impactDrivers = ("Resource Exploration: Major", "Technology Development: Moderate");
         attribute :>> benefitDrivers = ("Architecture Analysis: Moderate");
+        attribute :>> priorityLists = ("Moon Base");
     }
     concern <'DN-007 L'> 'In-situ shallow water ice distribution and structure' : DataGap {
         doc /* In-situ measurements of the horizontal and vertical distribution, abundance, and physical structure of shallow bulk water ice.
 
 Measure the lateral vertical and horizontal distribution and abundance of shallow bulk water as a function of depth in shadowed regions of the lunar South Pole. Identify the physical structure makeup of the shallow water ice (i.e., pore-filling, granular, consolidated sheets). A series of direct, ground-based measurements should be taken at several different locations to support resource exploration and inform surface stability models on the lunar surface. This data gained over a limited area should be matched with orbital data to identify water-favorable sites at regional scales. */
-        attribute :>> source = "Data gaps workbook";
+        @Source { document = "Architecture-Driven Data Gaps (2026)"; }
         attribute :>> tier = 2;
         attribute :>> destinations = ("Moon");
         attribute :>> location = ("Lunar South Pole");
@@ -473,10 +481,11 @@ Measure the lateral vertical and horizontal distribution and abundance of shallo
         attribute :>> benefitStatement = "With direct, ground-based data covering a sufficient area and matched to orbital measurements, a predictive 'water favorability' model can be developed, generating a map of potential water concentrations and distributions at other locations. This is critical to the selection of favorable ISRU surface sites which can inform both ISRU systems and surface exploration activities. This will also inform site selection pertaining to site safety. ";
         attribute :>> impactDrivers = ("Resource Exploration: Major", "Technology Development: Moderate");
         attribute :>> benefitDrivers = ("Architecture Analysis: Moderate");
+        attribute :>> priorityLists = ("Moon Base");
     }
     concern <'DN-008 L'> 'Geotechnical properties of highland regolith at the lunar South Pole' : DataGap {
         doc /* Characterize the physical and mechanical properties of lunar regolith as a function of depth (min depth extent: 1 meter) to understand its properties at the South Pole. Considerations should be taken to assess variability over large- and small-scale areas, and across terrain features such as sloping crater rims and flat floors. These measurements should be taken over multiple locations at the lunar South Pole at locations representative of landing and exploration sites. */
-        attribute :>> source = "Data gaps workbook";
+        @Source { document = "Architecture-Driven Data Gaps (2026)"; }
         attribute :>> tier = 3;
         attribute :>> destinations = ("Moon");
         attribute :>> location = ("Lunar South Pole");
@@ -487,10 +496,11 @@ Measure the lateral vertical and horizontal distribution and abundance of shallo
         attribute :>> benefitStatement = "Increased confidence/decreased uncertainty in landing, plume-surface interaction, and trafficability analyses, which may increase flexibility/allow more areas and terrain to be considered for mission operations. For example, better constraints on slope stability could arise from regolith strength measurements. Data can be used to predict structural behavior of lunar vehicles and structures as the architecture evolves, such as weathering effects on materials from long duration operations. The geotechnical stability of landing vehicles can be better estimated/calculated, which will inform assessments regarding the structural integrity and capacity of lunar regolith when vehicles have landed on the lunar surface.";
         attribute :>> impactDrivers = ("Risk Characterization: Moderate");
         attribute :>> benefitDrivers = ("Operational Performance: Moderate", "Architecture Analysis: Moderate");
+        attribute :>> priorityLists = ("Moon Base");
     }
     concern <'DN-009 L'> 'Electrostatic properties of highland regolith at the lunar South Pole' : DataGap {
         doc /* Measure the state of the electrostatic charging level of granular materials. Electrostatic properties refer to the charge state of regolith at a given instance in time which is heavily dependent on the induced environment as well as the natural environment. Note that some electrostatic properties are intrinsic to the materials while others are not. Any disturbance of the regolith greatly affects the charge state. There are several types of electrostatics properties of interest including chargeability, volume and surface resistivity, and charge decay. */
-        attribute :>> source = "Data gaps workbook";
+        @Source { document = "Architecture-Driven Data Gaps (2026)"; }
         attribute :>> tier = 3;
         attribute :>> destinations = ("Moon");
         attribute :>> location = ("Lunar South Pole");
@@ -501,10 +511,11 @@ Measure the lateral vertical and horizontal distribution and abundance of shallo
         attribute :>> benefitStatement = "Increased confidence in development and performance of dust mitigation capabilities and better understanding of expected impacts on surface operations. Improves mission planning solutions for dust mitigation. Provides a better understanding of potential near-surface natural dust transport/lofting.";
         attribute :>> impactDrivers = ("Risk Characterization: Moderate");
         attribute :>> benefitDrivers = ("Operational Performance: Moderate", "Architecture Analysis: Moderate");
+        attribute :>> priorityLists = ("Moon Base");
     }
     concern <'DN-010 L'> 'Lunar South Pole regolith elemental and mineral composition' : DataGap {
         doc /* Characterize site-specific and depth-resolved mineralogical and elemental composition of lunar South Pole regolith and rocks to support ISRU, geotechnical assessment and contamination mitigation. A series of in-situ measurements across the exploration area should be taken to support lunar environment characterization and resource exploration. */
-        attribute :>> source = "Data gaps workbook";
+        @Source { document = "Architecture-Driven Data Gaps (2026)"; }
         attribute :>> tier = 3;
         attribute :>> destinations = ("Moon");
         attribute :>> location = ("Lunar South Pole");
@@ -515,10 +526,11 @@ Measure the lateral vertical and horizontal distribution and abundance of shallo
         attribute :>> benefitStatement = "A better understanding of the typical lunar surface composition at the South Pole would enable tighter constraints on regolith properties and critical mineral abundances. Having a standardized dataset of regolith composition could also help minimize the effect of contamination on science sites. Will inform material selection to prevent or mitigate chemical reactivity effects between regolith and surface assets.";
         attribute :>> impactDrivers = ("Risk Characterization: Minor");
         attribute :>> benefitDrivers = ("Scientific Advancement: Major", "Resource Exploration: Moderate");
+        attribute :>> priorityLists = ("Moon Base");
     }
     concern <'DN-011 L'> 'In-situ lunar surface plasma environment characterization' : DataGap {
         doc /* Measure the plasma environment in key regions of interest at the lunar South Pole, including observations in the terminator region, permanently shadowed regions (PSRs), and in sunlit and shaded areas, influenced by, topography and spacecraft-induced wakes. Long-term duration measurements are needed to capture variations when the Moon is exposed to the solar wind, within Earth’s magnetotail, and during dynamic space weather conditions. These observations should also include measurements of electric potential on both the spacecraft and the lunar surface to enable correlation with environmental data. */
-        attribute :>> source = "Data gaps workbook";
+        @Source { document = "Architecture-Driven Data Gaps (2026)"; }
         attribute :>> tier = 3;
         attribute :>> destinations = ("Moon");
         attribute :>> location = ("Lunar Surface");
@@ -529,10 +541,11 @@ Measure the lateral vertical and horizontal distribution and abundance of shallo
         attribute :>> benefitStatement = "Validated and statistically characterized lunar South Pole surface plasma environments ensure accurate inputs to spacecraft plasma and triboelectric charging assessments, which are critical for identifying and mitigating electrostatic discharge risk. Electrostatic discharges can interfere with communications, damage avionics, and introduce shock hazards to astronauts, making reliable environment definitions critical for mission safety and success.";
         attribute :>> impactDrivers = ("Risk Characterization: Moderate");
         attribute :>> benefitDrivers = ("Scientific Advancement: Moderate");
+        attribute :>> priorityLists = ("Moon Base");
     }
     concern <'DN-012 L'> 'In-situ lunar surface radiation environment measurements and space weather monitoring' : DataGap {
         doc /* Long-term, in‑situ characterization of the lunar orbit and surface radiation environments, including protons, electrons, heavy ions, and neutrons, under a range of conditions: direct solar wind exposure, passage through Earth’s magnetotail, and dynamic space weather disturbances. Measurements must capture both nominal and extreme environments. */
-        attribute :>> source = "Data gaps workbook";
+        @Source { document = "Architecture-Driven Data Gaps (2026)"; }
         attribute :>> tier = 3;
         attribute :>> destinations = ("Moon");
         attribute :>> location = ("Lunar Surface");
@@ -543,12 +556,13 @@ Measure the lateral vertical and horizontal distribution and abundance of shallo
         attribute :>> benefitStatement = "Long-term, in-situ radiation environment monitoring will improve the fidelity of radiation exposure assessments and ensure accurate inputs to design trades, operations planning, risk assessments, and anomaly attribution, which are critical for identifying and mitigating radiation risk. Neutron measurement data will be used to quantify the uncertainty in models that predict neutron environments, an important part of the crew exposure assessment and risk prediction process. Additionally, extending the neutron spectral measurements over longer periods of time may also contribute to several Moon to Mars science objectives.";
         attribute :>> impactDrivers = ("Risk Characterization: Moderate");
         attribute :>> benefitDrivers = ("Scientific Advancement: Moderate");
+        attribute :>> priorityLists = ("Moon Base");
     }
     concern <'DN-013 L'> 'In-situ South Pole non-water volatiles' : DataGap {
         doc /* In-situ measurements of the horizontal and vertical composition, distribution, and abundance, and composition of non-water volatiles in the near-surface lunar South Pole.
 
 Measure the distribution, abundance, and composition of other ices/volatiles that may exist at the lunar South Pole both within and outside of permanently shadowed regions to better understand the population of gases that may become volatilized/released during Artemis activities. As concentrations are likely too low to be detected from orbit, a series of direct, ground-based measurements should be taken at several different locations. Data should be taken within and nearby PSRs as different species have variable stability temperatures. */
-        attribute :>> source = "Data gaps workbook";
+        @Source { document = "Architecture-Driven Data Gaps (2026)"; }
         attribute :>> tier = 2;
         attribute :>> destinations = ("Moon");
         attribute :>> location = ("Lunar South Pole");
@@ -559,10 +573,11 @@ Measure the distribution, abundance, and composition of other ices/volatiles tha
         attribute :>> benefitStatement = "The type, abundance, and distribution of volatiles within the near-surface environments of the lunar South Pole would greatly improve our understanding of their impacts on terrain stability and contamination potential. ";
         attribute :>> impactDrivers = ("Risk Characterization: Moderate");
         attribute :>> benefitDrivers = ("Scientific Advancement: Major", "Resource Exploration: Moderate");
+        attribute :>> priorityLists = ("Moon Base");
     }
     concern <'DN-014 L'> 'High resolution lunar rock size distribution and morphology at the lunar South Pole' : DataGap {
         doc /* Constrain the size-frequency distribution and shape of lunar rocks/regolith that exist below the resolution of existing imagery (sub-meter scale) at the South Pole to better understand the lunar surface environment as it pertains to lunar surface activities. Activities could include survey instruments/cameras of surrounding terrain to capture areal rock distributions as well as sampling instruments of the regolith. */
-        attribute :>> source = "Data gaps workbook";
+        @Source { document = "Architecture-Driven Data Gaps (2026)"; }
         attribute :>> tier = 2;
         attribute :>> destinations = ("Moon");
         attribute :>> location = ("Lunar South Pole");
@@ -573,10 +588,11 @@ Measure the distribution, abundance, and composition of other ices/volatiles tha
         attribute :>> benefitStatement = "In-situ surveys of surface regolith/rocks would provide valuable data on the distribution and abundance of sub-meter scale rocks that would allow for refined size-frequency models. Improved models could impact landing site selection and traverse paths.";
         attribute :>> impactDrivers = ("Risk Characterization: Moderate");
         attribute :>> benefitDrivers = ("Operational Performance: Major", "Architecture Analysis: Moderate");
+        attribute :>> priorityLists = ("Moon Base");
     }
     concern <'DN-015 L'> 'Flux and size measurements of lunar meteoroid ejecta' : DataGap {
         doc /* Measure the mass and velocity range of particles ejected via impact processes from primary meteoroids on the lunar surface. Continuous measurements should be taken at the lunar South Pole to evaluate the risk these particles pose to human exploration activities. */
-        attribute :>> source = "Data gaps workbook";
+        @Source { document = "Architecture-Driven Data Gaps (2026)"; }
         attribute :>> tier = 3;
         attribute :>> destinations = ("Moon");
         attribute :>> location = ("Moon");
@@ -587,10 +603,11 @@ Measure the distribution, abundance, and composition of other ices/volatiles tha
         attribute :>> benefitStatement = "While this data has been modelled, in-situ measurements will help constraint the actual ejecta environment to better assess the risk these projectiles pose to surface assets. The mass/speed distribution may also differ at the South Pole compared to the equator due to different impactor populations, so having datasets for the lunar South Pole would be invaluable. ";
         attribute :>> impactDrivers = ("Risk Characterization: Minor");
         attribute :>> benefitDrivers = ("Architecture Analysis: Moderate");
+        attribute :>> priorityLists = ("Moon Base");
     }
     concern <'DN-016 L'> 'Lunar surface seismic activity characterization and monitoring' : DataGap {
         doc /* Establish a baseline of seismic events globally and in the polar region to inform design of structural elements, EVA operations, and lander systems.  While this includes continuous monitoring of moonquakes,  it also includes other energetic events such as meteoroids impacts and spent stages of rockets.  A global suite of seismometers would provide real-time feedback to Artemis elements to enable emergency and survival operations of elements and crew. */
-        attribute :>> source = "Data gaps workbook";
+        @Source { document = "Architecture-Driven Data Gaps (2026)"; }
         attribute :>> tier = 2;
         attribute :>> destinations = ("Moon");
         attribute :>> location = ("Lunar Surface");
@@ -601,10 +618,11 @@ Measure the distribution, abundance, and composition of other ices/volatiles tha
         attribute :>> benefitStatement = "Acquisition of this data prior to Element design will help to create more resilient and robust designs to last long lifetimes. Better constraints on fault activity and effects of large-scale terrain features will inform surface stability models. Real-time data can be used to enhance Element survivability and crew safety.";
         attribute :>> impactDrivers = ("Risk Characterization: Moderate");
         attribute :>> benefitDrivers = ("Scientific Advancement: Major", "Architecture Analysis: Moderate");
+        attribute :>> priorityLists = ("Moon Base");
     }
     concern <'DN-017 L'> 'In-situ measurement of particle velocity during lunar plume-surface interaction (PSI) phenomena' : DataGap {
         doc /* Characterize the lunar regolith ejected by rocket exhaust plumes interacting with the lunar surface at different sites and under different plume conditions (i.e. lander types). During final descent and landing, material may be lofted toward the landing vehicle and/or ejected away. As material leaves the influence of the exhaust plume, and given the lack of a substantial lunar atmosphere, it will travel on a trajectory dictated by those initial conditions. */
-        attribute :>> source = "Data gaps workbook";
+        @Source { document = "Architecture-Driven Data Gaps (2026)"; }
         attribute :>> tier = 1;
         attribute :>> destinations = ("Moon");
         attribute :>> location = ("Lunar Surface");
@@ -615,10 +633,11 @@ Measure the distribution, abundance, and composition of other ices/volatiles tha
         attribute :>> benefitStatement = "Understanding and characterization of this will translate to vehicle hardware which is better designed to withstand the effects of PSI during ascent and landing events and mitigate the risk of damage to this hardware. Increased confidence in ejecta hazard analyses that affect the landing vehicle and nearby assets. Tighter design constraints for protection from hazards/operating conditions. Better understanding of induce landing environment to inform lunar surface science goals.";
         attribute :>> impactDrivers = ("Risk Characterization: Major");
         attribute :>> benefitDrivers = ("Technology Development: Major", "Architecture Analysis: Major");
+        attribute :>> priorityLists = ("Moon Base");
     }
     concern <'DN-018 L'> 'In-situ measurement of landing site alteration imaging at small scale on the lunar surface' : DataGap {
         doc /* Characterize the landing site alteration caused by rocket exhaust plumes interacting with the lunar surface at different sites and under different plume conditions (i.e. lander types). During final descent and landing, rocket exhaust may erode material which changes surface topography or alters surface properties. This has the potential to create a hazardous landing environment or affect scientific outcomes. */
-        attribute :>> source = "Data gaps workbook";
+        @Source { document = "Architecture-Driven Data Gaps (2026)"; }
         attribute :>> tier = 1;
         attribute :>> destinations = ("Moon");
         attribute :>> location = ("Lunar Surface");
@@ -629,10 +648,11 @@ Measure the distribution, abundance, and composition of other ices/volatiles tha
         attribute :>> benefitStatement = "Increased confidence in analyses of surface alteration during final descent and landing. Informs vehicle design and operational mitigations. Informs scientific community regarding experiment placement and operations. Enhancement of vehicle preparedness for ascent and landing, increased ability of lunar rovers to traverse varied lunar terrain, determination of abort scenarios during ascent and landing. Understanding of the terrain also contributes to better response to terrain conditions through modifications to leveling hardware for lunar landers.";
         attribute :>> impactDrivers = ("Risk Characterization: Major");
         attribute :>> benefitDrivers = ("Technology Development: Major", "Architecture Analysis: Major");
+        attribute :>> priorityLists = ("Moon Base");
     }
     concern <'DN-019 L'> 'In-situ measurement of lunar regolith (dust) particle flux and charge' : DataGap {
         doc /* Measure the electric charge and flux of regolith (dust) particles impacting spacecraft surfaces in the lunar South Pole region. Measurements over long durations and during dynamic events, such as PSI, are needed to characterize the variability of lunar dust accumulation and electrostatic charging on vehicles and assets, including EVA suits. */
-        attribute :>> source = "Data gaps workbook";
+        @Source { document = "Architecture-Driven Data Gaps (2026)"; }
         attribute :>> tier = 2;
         attribute :>> destinations = ("Moon");
         attribute :>> location = ("Lunar Surface");
@@ -643,12 +663,13 @@ Measure the distribution, abundance, and composition of other ices/volatiles tha
         attribute :>> benefitStatement = "Measurements enable the development and validation of models for dust charging, transport, and surface accumulation. These models will inform the design of spacecraft materials and systems that are more resilient to dust-related effects. Additionally, the data will support the refinement of operational procedures and risk assessments for surface missions, enhancing mission safety and longevity. ";
         attribute :>> impactDrivers = ("Risk Characterization: Moderate");
         attribute :>> benefitDrivers = ("Technology Development: Major", "Architecture Analysis: Moderate");
+        attribute :>> priorityLists = ("Moon Base");
     }
     concern <'DN-020 M'> 'Mars regolith and rock geotechnical properties' : DataGap {
         doc /* Geotechnical properties of Mars regolith, rocks, and bedrock at diverse geographic locations.
 
 Characterize physical and mechanical properties of Martian regolith as a function of depth to understand regolith properties and their variability across distinct regions. Considerations should be taken to assess variability over large- and small-scale areas, and across terrain features such as sloping crater rims and flat floors. Characterize the rock and bedrock physical and mechanical properties, stratification, fracturing, and suitability for landing across distinct regions. */
-        attribute :>> source = "Data gaps workbook";
+        @Source { document = "Architecture-Driven Data Gaps (2026)"; }
         attribute :>> tier = 5;
         attribute :>> destinations = ("Mars");
         attribute :>> location = ("Mars Surface");
@@ -659,10 +680,11 @@ Characterize physical and mechanical properties of Martian regolith as a functio
         attribute :>> benefitStatement = "Increased confidence in landing, plume-surface interaction, and trafficability analyses, which may increase flexibility and allow more areas and terrain to be considered for mission operations. Constraining the geotechnical characteristics of Martian surface materials, will decrease uncertainty in the landed environment, influencing both the robustness of the landers and areas available for exploration. For example, better constraints on slope stability could arise from regolith strength measurements.";
         attribute :>> impactDrivers = ("Risk Characterization: Moderate");
         attribute :>> benefitDrivers = ("Operational Performance: Moderate", "Architecture Analysis: Moderate");
+        attribute :>> priorityLists = ("Mars");
     }
     concern <'DN-021 M'> 'Surface and near-surface water content at surface exploration sites' : DataGap {
         doc /* Characterize the spatial and depth variability of near-surface water content at geographically diverse sites – including seasonal variations to enable reliable predictions of site-specific conditions. Water sources could include ice deposits and hydrated minerals. */
-        attribute :>> source = "Data gaps workbook";
+        @Source { document = "Architecture-Driven Data Gaps (2026)"; }
         attribute :>> tier = 4;
         attribute :>> destinations = ("Mars");
         attribute :>> location = ("Mars Surface");
@@ -673,10 +695,11 @@ Characterize physical and mechanical properties of Martian regolith as a functio
         attribute :>> benefitStatement = "Increased confidence in landing, plume-surface interaction, and trafficability analyses, which may increase flexibility and allow more areas and terrain to be considered for mission operations. Concentrations of hydrated material on the surface or near-subsurface may indicate the presence of usable in-situ resources. Further resource exploration activities would be needed to determine if available water concentrations are sufficient to constitute a usable reserve. ";
         attribute :>> impactDrivers = ("Risk Characterization: Moderate", "Resource Exploration: Major");
         attribute :>> benefitDrivers = ("Operational Performance: Moderate", "Architecture Analysis: Moderate");
+        attribute :>> priorityLists = ("Mars");
     }
     concern <'DN-022 M'> 'Localized and predictive Mars surface weather characterization' : DataGap {
         doc /* Refine site-specific understanding and models of atmospheric pressure, density, winds, and dust/aerosol loading at the Martian surface, including diurnal and seasonal variability, to reduce uncertainty, plume-surface interaction, and operations planning. Understand how dust storms change as a function of distance traveled and transport lofted particles across the surface. */
-        attribute :>> source = "Data gaps workbook";
+        @Source { document = "Architecture-Driven Data Gaps (2026)"; }
         attribute :>> tier = 5;
         attribute :>> destinations = ("Mars");
         attribute :>> location = ("Mars Surface");
@@ -687,10 +710,11 @@ Characterize physical and mechanical properties of Martian regolith as a functio
         attribute :>> benefitStatement = "Increasing understanding of surface atmospheric density, winds, and dust effects on Mars would result improved landing safety in potential low visibility conditions induced by PSI. Additionally, exploration operations on the Martian surface will be heavily impacted by weather conditions which can be mitigated or planned for using forecasting models.";
         attribute :>> impactDrivers = ("Risk Characterization: Moderate");
         attribute :>> benefitDrivers = ("Operational Performance: Major");
+        attribute :>> priorityLists = ("Mars");
     }
     concern <'DN-023 M'> 'Human-scale EDL atmospheric entry environment characterization' : DataGap {
         doc /* Refine models of vertical variability in atmospheric pressure, density, winds, temperature, and aerosol loading in the Martian atmosphere across altitudes relevant to human-class EDL. Improve temporal and spatial coverage to reduce uncertainty in descent and ascent trajectory predictions. */
-        attribute :>> source = "Data gaps workbook";
+        @Source { document = "Architecture-Driven Data Gaps (2026)"; }
         attribute :>> tier = 5;
         attribute :>> destinations = ("Mars");
         attribute :>> location = ("Mars Atmosphere");
@@ -701,10 +725,11 @@ Characterize physical and mechanical properties of Martian regolith as a functio
         attribute :>> benefitStatement = "Mars robotic landers have consistently landed downwind of their intended targets. Increased understanding of the Martian atmosphere may lead to increased landing accuracy.";
         attribute :>> impactDrivers = ("Risk Characterization: Major");
         attribute :>> benefitDrivers = ("Operational Performance: Major");
+        attribute :>> priorityLists = ("Mars");
     }
     concern <'DN-024 M'> 'In situ measurement of particle velocity during Martian plume surface interaction (PSI) phenomena' : DataGap {
         doc /* Characterize Martian regolith ejected by rocket exhaust plumes interacting with the surface. During final descent and landing, material may be lofted toward the landing vehicle and/or ejected away. As material leaves the influence of the exhaust plume, it will travel on a trajectory dictated by those initial conditions and interactions with the Martian atmosphere. */
-        attribute :>> source = "Data gaps workbook";
+        @Source { document = "Architecture-Driven Data Gaps (2026)"; }
         attribute :>> tier = 5;
         attribute :>> destinations = ("Mars");
         attribute :>> location = ("Mars Surface");
@@ -715,10 +740,11 @@ Characterize physical and mechanical properties of Martian regolith as a functio
         attribute :>> benefitStatement = "Increased confidence in ejecta hazard analyses that affect the landing vehicle and nearby assets. Tighter design constraints for protection from hazards/operating conditions. Better understanding of induced landing environment to inform Mars surface science goals.";
         attribute :>> impactDrivers = ("Risk Characterization: Major");
         attribute :>> benefitDrivers = ("Technology Development: Major");
+        attribute :>> priorityLists = ("Mars");
     }
     concern <'DN-025 M'> 'In situ measurement of landing site alteration imaging at small scale on Mars' : DataGap {
         doc /* Measure landing site alteration caused by rocket exhaust plumes interacting with the Martian surface. During final descent and landing, rocket exhaust may erode material which changes surface topography or alters surface properties. This has the potential to create a hazardous landing environment or affect scientific outcomes. */
-        attribute :>> source = "Data gaps workbook";
+        @Source { document = "Architecture-Driven Data Gaps (2026)"; }
         attribute :>> tier = 5;
         attribute :>> destinations = ("Mars");
         attribute :>> location = ("Mars Surface");
@@ -729,10 +755,11 @@ Characterize physical and mechanical properties of Martian regolith as a functio
         attribute :>> benefitStatement = "Increased confidence in analyses of surface alteration during final descent and landing. Informs vehicle design and operational mitigations. Informs scientific community regarding experiment placement and operations.";
         attribute :>> impactDrivers = ("Risk Characterization: Major");
         attribute :>> benefitDrivers = ("Technology Development: Major");
+        attribute :>> priorityLists = ("Mars");
     }
     concern <'DN-026 L'> 'In-situ measurements of lunar South Pole subsurface temperature and interior heat flux' : DataGap {
         doc /* Measure the subsurface temperature within the upper few meters at the South Pole to inform models on interior heat flux and provide typical thermal ranges that may be encountered during surface operations. Subsurface temperature may greatly influence lander plume effects and infrastructure design. Measurements should be made across diverse terrains to fully characterize the subsurface thermal environment. */
-        attribute :>> source = "Data gaps workbook";
+        @Source { document = "Architecture-Driven Data Gaps (2026)"; }
         attribute :>> tier = 3;
         attribute :>> destinations = ("Moon");
         attribute :>> location = ("Lunar South Pole");
@@ -743,10 +770,11 @@ Characterize physical and mechanical properties of Martian regolith as a functio
         attribute :>> benefitStatement = "This data will inform thermal models of near-surface temperature behavior and large-scale heat flux models, which could be applied to predict the thermal environment at future landing sites. This will improve asset design and operations. Better PSI modeling will also improve landing and safety.";
         attribute :>> impactDrivers = ("Risk Characterization: Minor");
         attribute :>> benefitDrivers = ("Architecture Analysis: Moderate");
+        attribute :>> priorityLists = ("Moon Base");
     }
     concern <'DN-027 L'> 'System performance in natural lunar surface environment' : DataGap {
         doc /* Assess the performance and susceptibility of surface systems operating at the lunar South Pole by correlating hardware behavior, such as avionics device upsets, electrostatic discharged induced anomalies, and power system fluctuations with local plasma, charging, dust, meteoroids, and radiation conditions. Measurements must capture both sustained operational conditions and transient disturbances to determine how the lunar environment affects hardware functionality, reliability, and degradation over time. */
-        attribute :>> source = "Data gaps workbook";
+        @Source { document = "Architecture-Driven Data Gaps (2026)"; }
         attribute :>> tier = 3;
         attribute :>> destinations = ("Moon");
         attribute :>> location = ("Lunar Surface");
@@ -757,10 +785,11 @@ Characterize physical and mechanical properties of Martian regolith as a functio
         attribute :>> benefitStatement = "A validated link between environmental drivers and system-level effects reduces risk of avionics anomalies, power system instability, and electrostatic discharge hazards. This increases system reliability, enhances crew safety, and supports sustained lunar surface operations by improving prediction and mitigation of environment‑driven hardware performance issues.";
         attribute :>> impactDrivers = ("Operational Performance: Moderate");
         attribute :>> benefitDrivers = ("Risk Characterization: Major");
+        attribute :>> priorityLists = ("Moon Base");
     }
     concern <'DN-028 L'> 'Thermal system performance in natural lunar surface environment' : DataGap {
         doc /* Measure thermal system performance correlated with local terrain, radiation dose, and dust deposition on surfaces. Local terrain includes both nearfield boulders and small craters as well as farfield crater walls and mountains. */
-        attribute :>> source = "Data gaps workbook";
+        @Source { document = "Architecture-Driven Data Gaps (2026)"; }
         attribute :>> tier = 3;
         attribute :>> destinations = ("Moon");
         attribute :>> location = ("Lunar Surface");
@@ -771,10 +800,11 @@ Characterize physical and mechanical properties of Martian regolith as a functio
         attribute :>> benefitStatement = "A validated link between environmental drivers and system‑level effects reduces risk of inadequate thermal performance. This increases system reliability, enhances crew safety, and supports sustained lunar surface operations by improving prediction and mitigation of environment‑driven hardware performance issues.";
         attribute :>> impactDrivers = ("Operational Performance: Moderate");
         attribute :>> benefitDrivers = ("Risk Characterization: Major");
+        attribute :>> priorityLists = ("Moon Base");
     }
     concern <'DN-029 L'> 'Lunar subsurface electrical properties' : DataGap {
         doc /* Characterize the electrical behavior of the subsurface (down to ~1 m) to inform the deployment and design of high-power, high-voltage power systems. Deployed power cables on the lunar surface will be affected by the induced and charging environment and interactions between regolith and cable insulation. */
-        attribute :>> source = "Data gaps workbook";
+        @Source { document = "Architecture-Driven Data Gaps (2026)"; }
         attribute :>> tier = 3;
         attribute :>> destinations = ("Moon");
         attribute :>> location = ("Lunar South Pole");
@@ -785,10 +815,11 @@ Characterize physical and mechanical properties of Martian regolith as a functio
         attribute :>> benefitStatement = "Enables informed insulation selection and design. Reduce mass penalties from uncertain insulation needs.";
         attribute :>> impactDrivers = ("Architecture Analysis: Moderate");
         attribute :>> benefitDrivers = ("Operational Performance: Moderate", "Technology Development: Major");
+        attribute :>> priorityLists = ("Moon Base");
     }
     concern <'DN-030 L'> 'Lunar South Pole trajectory path visualization and contextual data' : DataGap {
         doc /* Develop capabilities to visualize and analyze spacecraft trajectory paths over the lunar South Pole using integrated lunar mosaics, landmark reference locations, and standardize coordinate frameworks. Tools should be able to ingest common geospatial data formats. */
-        attribute :>> source = "Data gaps workbook";
+        @Source { document = "Architecture-Driven Data Gaps (2026)"; }
         attribute :>> tier = 2;
         attribute :>> destinations = ("Moon");
         attribute :>> location = ("Lunar South Pole");
@@ -799,10 +830,11 @@ Characterize physical and mechanical properties of Martian regolith as a functio
         attribute :>> benefitStatement = "Supports entry, descent, and landing (EDL) trajectory visualization, concept of operations communication, trajectory design interpretation, stakeholder alignment and decision support. Trajectory visualization enables effective communication of complex flight paths across technical and non-technical stakeholders, supporting shared understanding during mission planning and coordination activities. This enables improved situational awareness of flight trajectories, enhanced communication of trajectory concepts, increased stakeholder alignment during planning activities, and more efficient coordination across teams. Providing a visualization capability for spacecraft trajectories improves understanding of flight behavior, strengthens communication across stakeholders, and supports more effective mission planning and coordination.";
         attribute :>> impactDrivers = ("Risk Characterization: Moderate");
         attribute :>> benefitDrivers = ("Operational Performance: Moderate");
+        attribute :>> priorityLists = ("Moon Base");
     }
     concern <'DN-031 L'> 'Local-scale illumination modeling at candidate exploration zones' : DataGap {
         doc /* Produce illumination products  at local and regional scales of the lunar South Pole region that shows areas of full sunlight, full shadow, and passing shadow due to known terrain features across all Artemis landing regions. */
-        attribute :>> source = "Data gaps workbook";
+        @Source { document = "Architecture-Driven Data Gaps (2026)"; }
         attribute :>> tier = 2;
         attribute :>> destinations = ("Moon");
         attribute :>> location = ("Lunar South Pole");
@@ -813,10 +845,11 @@ Characterize physical and mechanical properties of Martian regolith as a functio
         attribute :>> benefitStatement = "Supports landing site evaluation and refinement, surface operations planning, power and thermal assessments, EVA planning. Illumination conditions directly influence surface accessibility, system performance, and crew operations. Characterizing lighting variability supports informed decision-making for site selection and operational planning in extreme polar environments. This enables improved characterization of lighting conditions at candidate sites, enhanced visibility and hazard awareness, better assessment of power and thermal environments, and increased confidence in operational planning. Providing local-scale illumination products enables more accurate assessment of lighting conditions, improving site selection decisions and supporting safe and effective surface operations in the lunar South Pole region.";
         attribute :>> impactDrivers = ("Architecture Analysis: Moderate");
         attribute :>> benefitDrivers = ("Risk Characterization: Major");
+        attribute :>> priorityLists = ("Moon Base");
     }
     concern <'DN-032 L'> 'Lunar subsurface structure and composition at candidate exploration zones' : DataGap {
         doc /* Characterize the subsurface structure and composition of local areas around prospective lunar surface exploration sites. Site specific subsurface characteristics will benefit element design, regolith interaction mechanics, and prediction of plume effects. */
-        attribute :>> source = "Data gaps workbook";
+        @Source { document = "Architecture-Driven Data Gaps (2026)"; }
         attribute :>> tier = 3;
         attribute :>> destinations = ("Moon");
         attribute :>> location = ("Lunar South Pole");
@@ -827,10 +860,11 @@ Characterize physical and mechanical properties of Martian regolith as a functio
         attribute :>> benefitStatement = "These measurements will inform site planning analysis to determine optimal design and positioning for surface elements. ";
         attribute :>> impactDrivers = ("Risk Characterization: Minor");
         attribute :>> benefitDrivers = ("Architecture Analysis: Moderate");
+        attribute :>> priorityLists = ("Moon Base");
     }
     concern <'DN-033 L'> 'Material degradation in the lunar surface environment' : DataGap {
         doc /* Characterize the long-term effects of the lunar surface environment on common and new spacecraft materials. This includes frequent exposure to dust, localized plasma environment, and thermal cycling effects. */
-        attribute :>> source = "Data gaps workbook";
+        @Source { document = "Architecture-Driven Data Gaps (2026)"; }
         attribute :>> tier = 3;
         attribute :>> destinations = ("Moon");
         attribute :>> location = ("Lunar Surface");
@@ -841,10 +875,11 @@ Characterize physical and mechanical properties of Martian regolith as a functio
         attribute :>> benefitStatement = "This data will enhance predictive models of surface element performance and increase confidence in reliability of long-term assets.";
         attribute :>> impactDrivers = ("Technology Development: Moderate");
         attribute :>> benefitDrivers = ("Architecture Analysis: Moderate");
+        attribute :>> priorityLists = ("Moon Base");
     }
     concern <'DN-034 L'> 'Lunar surface effects on communication signals' : DataGap {
         doc /* Characterize how radio-frequencies and other communication signals reflect off of and are absorbed by lunar surface features when aimed near the horizon. This includes measuring signal interference caused by the charged particle environment, shadowing, signals from other surface elements, etc. */
-        attribute :>> source = "Data gaps workbook";
+        @Source { document = "Architecture-Driven Data Gaps (2026)"; }
         attribute :>> tier = 2;
         attribute :>> destinations = ("Moon");
         attribute :>> location = ("Lunar South Pole");
@@ -855,10 +890,11 @@ Characterize physical and mechanical properties of Martian regolith as a functio
         attribute :>> benefitStatement = "Increased understanding of how the lunar surface environment affects communication signals will inform site planning and development of surface assets, including communications beacons/towers.";
         attribute :>> impactDrivers = ("Risk Characterization: Moderate");
         attribute :>> benefitDrivers = ("Architecture Analysis: Moderate", "Technology Development: Major");
+        attribute :>> priorityLists = ("Moon Base");
     }
     concern <'DN-035 L'> 'Regolith thermal properties at the lunar South Pole' : DataGap {
         doc /* Characterize the thermal properties of regolith at the lunar South Pole. Perform in-situ measurements under a variety of conditions, surface temperatures, and regolith characteristics. Validate existing models and correlate data with orbital instruments to predict regolith thermal behavior. */
-        attribute :>> source = "Data gaps workbook";
+        @Source { document = "Architecture-Driven Data Gaps (2026)"; }
         attribute :>> tier = 3;
         attribute :>> destinations = ("Moon");
         attribute :>> location = ("Lunar South Pole");
@@ -869,10 +905,11 @@ Characterize physical and mechanical properties of Martian regolith as a functio
         attribute :>> benefitStatement = "Additional understanding of regolith thermal properties will inform the development of lunar surface systems, such as infrastructure and ISRU systems, and enhance scientific understanding of the lunar surface.";
         attribute :>> impactDrivers = ("Architecture Analysis: Moderate");
         attribute :>> benefitDrivers = ("Scientific Advancement: Moderate", "Technology Development: Moderate");
+        attribute :>> priorityLists = ("Moon Base");
     }
     concern <'DN-036 L'> 'Lunar regolith radiation shielding properties' : DataGap {
         doc /* Characterize how bulk lunar regolith interacts with high energy particles for purpose of potentially utilizing bulk regolith to mitigate radiation exposure for elements and crew. Test how the radiation dose equivalent is affected by different types of regolith shielding during different conditions on the lunar surface. */
-        attribute :>> source = "Data gaps workbook";
+        @Source { document = "Architecture-Driven Data Gaps (2026)"; }
         attribute :>> tier = 5;
         attribute :>> destinations = ("Moon");
         attribute :>> location = ("Lunar Surface");
@@ -881,10 +918,11 @@ Characterize physical and mechanical properties of Martian regolith as a functio
         attribute :>> currentState = "Studies of lunar regolith (Blunier et al., 2025) used as shield from radiation indicate that regolith with a thickness of 45 g/cm2 can block heavy ions, regolith with thicknesses between 45 and 105 g/cm2 can, in cases, be counter-productive, as secondary particle generation (secondary neutron protection). However, after 105 g/cm2 thickness, regolith protection against radiation increases linearly with respect to thickness.  These results are confirmed in another study performed by He, 2026, that also indicated that the first few tens of grams per square centimeter of regolith often reduce dose equivalent by fragmenting high linear energy transfer ions and lower the average quality factor and that at greater thickness, additional shielding can yield diminishing returns as secondary neutron production increases (He, 2026). Research indicates that a hybrid method of radiation shielding, utilizing a hydrogen-rich material (He, 2026) or metal (Blunier, 2025) outperform using regolith alone.";
         attribute :>> benefitStatement = "This data will provide understanding of how regolith can be effectively utilized to mitigate crew and asset exposure to the lunar surface radiation environment. Limiting the total dosage experienced by crew and assets can enable longer duration surface missions and mitigation of health and performance impacts.";
         attribute :>> benefitDrivers = ("Architecture Analysis: Moderate");
+        attribute :>> priorityLists = ("Moon Base");
     }
     concern <'DN-037 L'> 'Lunar regolith micrometeoroid and ejecta shielding properties' : DataGap {
         doc /* Characterize how bulk lunar regolith can be used to shield elements and crew from micrometeoroids and other types of ejecta on the lunar surface. Understand the effectiveness of bulk regolith in various forms (loose, compacted, sintered, etc.) in mitigating impact of the lunar ejecta environment to surface assets. */
-        attribute :>> source = "Data gaps workbook";
+        @Source { document = "Architecture-Driven Data Gaps (2026)"; }
         attribute :>> tier = 5;
         attribute :>> destinations = ("Moon");
         attribute :>> location = ("Lunar Surface");
@@ -893,13 +931,14 @@ Characterize physical and mechanical properties of Martian regolith as a functio
         attribute :>> currentState = "A variety of studies have been performed to evaluate protective measures against MMOD strikes and different materials' protective properties. However, there are limited studies that evaluate the regolith's shielding abilities. Limited laboratory experiments have been performed using lunar regolith simulant as a shield to protect against MMOD strikes. One study (Rakib, Smith and Tafsirojjaman, 2026) placed lunar regolith into protective panels (Whipple shields, multi-shock shields, FRP plates, etc.) to study the protective performance of regolith against MMOD strikes. Test panels were designed to withstand impact energy of a 2 mm diameter micrometeoroid with a density of 0.2 g/cm3 travelling at 72 km/s. This study evaluated both regolith-resin composite material (regolith used to produce a hardened polymer surface) and unconsolidated regolith. Results indicate both the regolith-hardened resin and regolith-packed panels resisted impacts from a 12 mm diameter steel projectile at velocities up to 630 m/s without perforating the rear wall. Additionally, results suggest that the inclusion of regolith infill materials within and between panels offered better penetration resistance and energy absorption capabilities. Regolith-filled panels also performed better than polyurethane foam-filled panels. However, further studies on the role of regolith compaction are needed.";
         attribute :>> benefitStatement = "This data will help determine the most effective methods to protect against debris, ejecta, and micrometeoroids on the lunar surface enabling longer duration surface missions and landing in close proximity of other surface assets.";
         attribute :>> benefitDrivers = ("Architecture Analysis: Moderate");
+        attribute :>> priorityLists = ("Moon Base");
     }
     concern <'DN-038 LM'> 'Individual variability in responses to spaceflight/Precision medicine' : DataGap {
         doc /* Quantify and predict individual variability in crewmember adaptation to spaceflight to minimize the mass, power, volume, and crew time required to maintain crew health & performance during Moon Base and Mars missions, taking into consideration low 'n' for human research subjects. */
-        attribute :>> source = "Data gaps workbook";
+        @Source { document = "Architecture-Driven Data Gaps (2026)"; }
         attribute :>> tier = 3;
         attribute :>> destinations = ("Moon", "Mars");
-        attribute :>> location = ("Moon And Mars");
+        attribute :>> location = ("Moon and Mars");
         attribute :>> dataType = ("Human Assessment");
         attribute :>> targetMeasurement = "Personalized predictions of crew health & performance adaptations to spaceflight and associated countermeasure prescriptions/tailoring and risk estimates. ";
         attribute :>> currentState = "Limited in-flight capabilities including real-time precision diagnostics and individualized treatment/countermeasures.  Challenges include small sample size (limited number of astronaut subjects make statistical validation difficult), data integration across genetic, physiological, and environmental data, longitudinal tracking, and privacy concerns.";
@@ -907,10 +946,11 @@ Characterize physical and mechanical properties of Martian regolith as a functio
         attribute :>> benefitStatement = "Understanding each individual crew member's risks and needs will optimize limited in-mission resources and maximize the return on medical monitoring and countermeasures.";
         attribute :>> impactDrivers = ("Risk Characterization: Moderate");
         attribute :>> benefitDrivers = ("Operational Performance: Major");
+        attribute :>> priorityLists = ("Mars", "Moon Base");
     }
     concern <'DN-039 L'> 'Regolith tribology on common space materials' : DataGap {
         doc /* Characterize tribological properties of lunar regolith and measure abrasive wear on engineering materials from repeated operational interactions. Includes wear from wheeled/tracked mobility systems, excavation tools, and ISRU processing equipment. Quantify how regolith properties (particle size, angularity, mineral composition, compaction) correlate with wear rates under realistic operational conditions. Distinguish between pristine and disturbed regolith effects. */
-        attribute :>> source = "Data gaps workbook";
+        @Source { document = "Architecture-Driven Data Gaps (2026)"; }
         attribute :>> tier = 3;
         attribute :>> destinations = ("Moon");
         attribute :>> location = ("Lunar South Pole");
@@ -921,10 +961,11 @@ Characterize physical and mechanical properties of Martian regolith as a functio
         attribute :>> benefitStatement = "Enables accurate lifetime predictions and design optimization, reducing mass penalties from excessive safety factors. Supports site selection based on favorable regolith properties. Predictive models can extrapolate to other locations via remote sensing correlation. Informs operational strategies (path planning, site preparation). Critical for ISRU material handling system design. Enables realistic traverse planning and maintenance scheduling. Supports autonomous system development and construction operations modeling.";
         attribute :>> impactDrivers = ("Risk Characterization: Moderate");
         attribute :>> benefitDrivers = ("Operational Performance: Major", "Architecture Analysis: Moderate", "Technology Development: Major");
+        attribute :>> priorityLists = ("Moon Base");
     }
     concern <'DN-040 L'> 'Optical properties of lunar regolith and dust' : DataGap {
         doc /* Characterize the optical properties of lunar dust and regolith, and measure how dust contamination affects the optical performance of materials and surfaces critical to lunar operations. Includes emittance, reflectance, opacity, and absorptance of dust particles and regolith surfaces. Characterize how sensors relying on reflected sunlight, active IR signals, LIDAR, and radar interact with dust and regolith surfaces under varying conditions. Measure degradation of optical properties on solar cells, radiators, thermal surfaces, optical sensors, and windows due to dust accumulation */
-        attribute :>> source = "Data gaps workbook";
+        @Source { document = "Architecture-Driven Data Gaps (2026)"; }
         attribute :>> tier = 2;
         attribute :>> destinations = ("Moon");
         attribute :>> location = ("Lunar Surface");
@@ -935,10 +976,11 @@ Characterize physical and mechanical properties of Martian regolith as a functio
         attribute :>> benefitStatement = "Enables LIDAR and radar system design with validated return signal strength predictions. Supports autonomous mobility and robotic perception system development. Improves sensor performance predictions for cameras, LIDAR, radar, and star trackers operating in actual lunar optical environment. Enables optimization of sensor settings (exposure, gain, power) for varying regolith/dust conditions. Informs operational planning including power management, sensor operation strategies, and cleaning schedules. Enables accurate prediction of solar array degradation, informing power system sizing and dust mitigation requirements. Supports thermal control design with validated emittance models. Supports development of dust-resistant coatings and materials. Informs terrain-relative navigation algorithm development with accurate surface reflectance models.";
         attribute :>> impactDrivers = ("Risk Characterization: Moderate");
         attribute :>> benefitDrivers = ("Operational Performance: Major", "Architecture Analysis: Moderate", "Technology Development: Major");
+        attribute :>> priorityLists = ("Moon Base");
     }
     concern <'DN-041 L'> 'Spacecraft vulnerability to micrometeoroid and debris impacts at lunar velocities' : DataGap {
         doc /* Characterize spacecraft structure vulnerability to micrometeoroid and debris impacts at lunar-relevant velocities (1-2 km/s, sub-hypervelocity). Develop ballistic limit equations for typical spacecraft materials and shielding configurations at these impact speeds to enable accurate risk assessment and shielding design for orbital and surface assets. */
-        attribute :>> source = "Data gaps workbook";
+        @Source { document = "Architecture-Driven Data Gaps (2026)"; }
         attribute :>> tier = 2;
         attribute :>> destinations = ("Moon");
         attribute :>> location = ("Lunar Surface");
@@ -949,10 +991,11 @@ Characterize physical and mechanical properties of Martian regolith as a functio
         attribute :>> benefitStatement = "Validated ballistic limit equations enable optimized shielding design, balancing mass and protection. Reduces over-design penalties while ensuring adequate protection. Supports accurate risk assessments for orbital and surface assets. Informs material selection and shielding configuration development. Enables confident design of long-duration orbital infrastructure (Gateway) and surface habitats.";
         attribute :>> impactDrivers = ("Risk Characterization: Moderate");
         attribute :>> benefitDrivers = ("Architecture Analysis: Moderate", "Technology Development: Major");
+        attribute :>> priorityLists = ("Moon Base");
     }
     concern <'DN-042 L'> 'High-fidelity lunar gravity field measurements' : DataGap {
         doc /* Measure lunar gravitational potential with sufficient fidelity to enable long-term accurate orbit propagation and extremely low altitude (<25 km) orbital operations. */
-        attribute :>> source = "Data gaps workbook";
+        @Source { document = "Architecture-Driven Data Gaps (2026)"; }
         attribute :>> tier = 2;
         attribute :>> destinations = ("Moon");
         attribute :>> location = ("Moon");
@@ -963,10 +1006,11 @@ Characterize physical and mechanical properties of Martian regolith as a functio
         attribute :>> benefitStatement = "Enables safe low-altitude orbital operations and accurate long-term orbit predictions. Supports orbital traffic management and debris mitigation. Efficient on-board models enable autonomous navigation.";
         attribute :>> impactDrivers = ("Risk Characterization: Moderate");
         attribute :>> benefitDrivers = ("Operational Performance: Major", "Architecture Analysis: Moderate");
+        attribute :>> priorityLists = ("Moon Base");
     }
     concern <'DN-043 M'> 'Terrain maps for positioning and navigation on Mars' : DataGap {
         doc /* Produce high resolution terrain maps at local scale for sites of interest for human exploration that can be integrated into positioning and navigation tools to be used during flight. Show how terrain features change the illumination conditions on the surface (shadows) at different times of day and how terrain features may change over time due to natural processes, such as weathering. */
-        attribute :>> source = "Data gaps workbook";
+        @Source { document = "Architecture-Driven Data Gaps (2026)"; }
         attribute :>> tier = 4;
         attribute :>> destinations = ("Mars");
         attribute :>> location = ("Mars");
@@ -977,10 +1021,11 @@ Characterize physical and mechanical properties of Martian regolith as a functio
         attribute :>> benefitStatement = "Enables standardized, mission-ready tools for handling imagery, topography, illumination, shadows, error characterization, and trajectory integration streamline analysis across teams, reducing duplicated effort and improving consistency and reliability. Provides insight into dust movement, erosion, and environmental hazards relevant to crew safety and infrastructure durability.";
         attribute :>> impactDrivers = ("Operational Performance: Moderate");
         attribute :>> benefitDrivers = ("Scientific Advancement: Moderate", "Architecture Analysis: Major");
+        attribute :>> priorityLists = ("Mars");
     }
     concern <'DN-044 M'> 'In situ measurements of the electrical properties of Martian rocks and regolith' : DataGap {
         doc /* Conduct in situ analyses of rock and regolith electrical properties, including bulk conductivity, dielectric constant, loss tangent, and magnetic permeability. Assess across different terrains/rock types (e.g., volcanic, sedimentary) and latitudes to account for differences in mineralogy, structure, and ice abundance, and dust cover that could impact these properties. */
-        attribute :>> source = "Data gaps workbook";
+        @Source { document = "Architecture-Driven Data Gaps (2026)"; }
         attribute :>> tier = 5;
         attribute :>> destinations = ("Mars");
         attribute :>> location = ("Mars Surface");
@@ -991,10 +1036,11 @@ Characterize physical and mechanical properties of Martian regolith as a functio
         attribute :>> benefitStatement = "Evaluations of regolith and rock electrical properties will inform charging models for hardware on the Martian surface, provide guidance for communications architecture, and inform many other system designs, including human systems.  While it may be possible to design around limitations in our current understanding due to lack of data, the cost will likely be in human risk/safety as well as potential costs given the variability across different Martian terrains and associated uncertainty.";
         attribute :>> impactDrivers = ("Risk Characterization: Moderate");
         attribute :>> benefitDrivers = ("Architecture Analysis: Moderate");
+        attribute :>> priorityLists = ("Mars");
     }
     concern <'DN-045 M'> 'In situ measurements of electrostatic charging effects by Martian atmospheric dust (natural tribocharging)' : DataGap {
         doc /* Measure the electrostatic charge produced from interactions between small airborne dust particles in the Martian atmosphere, particularly in dust devils, to inform charging effects during EDL and surface operations. */
-        attribute :>> source = "Data gaps workbook";
+        @Source { document = "Architecture-Driven Data Gaps (2026)"; }
         attribute :>> tier = 5;
         attribute :>> destinations = ("Mars");
         attribute :>> location = ("Mars Surface");
@@ -1005,10 +1051,11 @@ Characterize physical and mechanical properties of Martian regolith as a functio
         attribute :>> benefitStatement = "Measurements of dust charging would inform asset design and provide information on dust mitigation needed to ensure successful continuous system operation and safe human interactions.";
         attribute :>> impactDrivers = ("Risk Characterization: Moderate");
         attribute :>> benefitDrivers = ("Technology Development: Moderate");
+        attribute :>> priorityLists = ("Mars");
     }
     concern <'DN-046 M'> 'Characterization of airborne dust particle shape and size distribution in the Martian atmosphere' : DataGap {
         doc /* Evaluate the typical shape and size of dust particles that become suspended in the Martian atmosphere. Characterizing typical Martian dust properties enhances our understanding of how Martian dust will interact with surface assets, especially seals, connectors, and mating/docking systems. */
-        attribute :>> source = "Data gaps workbook";
+        @Source { document = "Architecture-Driven Data Gaps (2026)"; }
         attribute :>> tier = 5;
         attribute :>> destinations = ("Mars");
         attribute :>> location = ("Mars Atmosphere");
@@ -1019,10 +1066,11 @@ Characterize physical and mechanical properties of Martian regolith as a functio
         attribute :>> benefitStatement = "Data on airborne dust shape and size distribution will provide valuable inputs into soil analogs for design testing, models for dust dynamics during landing, and increase the resiliency of surface assets through dust mitigation strategies. Data would enhance habitat system design and improve regolith simulant accuracy.";
         attribute :>> impactDrivers = ("Risk Characterization: Moderate");
         attribute :>> benefitDrivers = ("Technology Development: Moderate");
+        attribute :>> priorityLists = ("Mars");
     }
     concern <'DN-047 M'> 'In situ measurements of Mars subsurface temperature and interior heat flux' : DataGap {
         doc /* Measure the subsurface temperature within the upper few meters of the surface to inform models on interior heat flux and provide typical thermal ranges that may be encountered during surface operations. Measurements should be made across diverse terrains to fully characterize the subsurface thermal environment. */
-        attribute :>> source = "Data gaps workbook";
+        @Source { document = "Architecture-Driven Data Gaps (2026)"; }
         attribute :>> tier = 5;
         attribute :>> destinations = ("Mars");
         attribute :>> location = ("Mars Surface");
@@ -1033,10 +1081,11 @@ Characterize physical and mechanical properties of Martian regolith as a functio
         attribute :>> benefitStatement = "This data will inform thermal models of near-surface temperature behavior and large-scale heat flux models, which could be applied to predict the thermal environment at future landing sites. This will improve asset design and operations. Better PSI modelling will also improve landing and safety";
         attribute :>> impactDrivers = ("Risk Characterization: Moderate");
         attribute :>> benefitDrivers = ("Scientific Advancement: Moderate");
+        attribute :>> priorityLists = ("Mars");
     }
     concern <'DN-048 M'> 'Global assessment of Martian seismic activity' : DataGap {
         doc /* Conduct sustained monitoring of seismic activity on Mars from multiple globally-distributed stations to better constrain the frequency, magnitude, and duration of marsquakes. Identify activity centers or features from which quakes originate. */
-        attribute :>> source = "Data gaps workbook";
+        @Source { document = "Architecture-Driven Data Gaps (2026)"; }
         attribute :>> tier = 5;
         attribute :>> destinations = ("Mars");
         attribute :>> location = ("Mars Surface");
@@ -1047,10 +1096,11 @@ Characterize physical and mechanical properties of Martian regolith as a functio
         attribute :>> benefitStatement = "Understanding the magnitude and frequency of larger quakes provides insight for designing robust surface assets. Better characterizing the most seismically active regions, such as near large rifts and volcanoes, will aid in site selection and safety assessments.  ";
         attribute :>> impactDrivers = ("Risk Characterization: Moderate");
         attribute :>> benefitDrivers = ("Scientific Advancement: Major");
+        attribute :>> priorityLists = ("Mars");
     }
     concern <'DN-049 M'> 'Mars exploration site regolith elemental and mineral composition' : DataGap {
         doc /* Characterize site-specific and depth-resolved mineralogical and elemental composition of the region to be explored, including regolith and rocks to support ISRU, site/mission planning, and science operations planning. A series of in situ measurements should be taken at multiple locations within the exploration area to investigate the horizontal and vertical variability of elemental and chemical composition. */
-        attribute :>> source = "Data gaps workbook";
+        @Source { document = "Architecture-Driven Data Gaps (2026)"; }
         attribute :>> tier = 4;
         attribute :>> destinations = ("Mars");
         attribute :>> location = ("Mars Surface");
@@ -1061,10 +1111,11 @@ Characterize physical and mechanical properties of Martian regolith as a functio
         attribute :>> benefitStatement = "A better understanding of the chemical composition at Mars exploration sites would enable tighter constraints on regolith properties and critical mineral abundances. Will inform material selection to prevent or mitigate chemical reactivity effects between regolith and surface assets. A wider variety of regolith compositional data across the surface of Mars would support science outcomes.";
         attribute :>> impactDrivers = ("Risk Characterization: Moderate", "Resource Exploration: Moderate");
         attribute :>> benefitDrivers = ("Scientific Advancement: Major", "Architecture Analysis: Moderate");
+        attribute :>> priorityLists = ("Mars");
     }
     concern <'DN-050 M'> 'Martian dust adhesion and cohesion properties on spacecraft materials' : DataGap {
         doc /* Characterize the tendency of Martian dust to adhere to spacecraft materials, including EVA suit materials, and cohere to itself under varied environmental conditions to inform dust accumulation predictions and mitigation strategies. */
-        attribute :>> source = "Data gaps workbook";
+        @Source { document = "Architecture-Driven Data Gaps (2026)"; }
         attribute :>> tier = 5;
         attribute :>> destinations = ("Mars");
         attribute :>> location = ("Mars Surface");
@@ -1075,10 +1126,11 @@ Characterize physical and mechanical properties of Martian regolith as a functio
         attribute :>> benefitStatement = "Quantifying dust adhesion and cohesion enables accurate prediction of dust loading on critical surfaces, informing targeted dust mitigation strategies, seal designs, and operational procedures. Reduces design uncertainty and mass penalties while improving reliability of solar power systems, thermal control, and crew interfaces.";
         attribute :>> impactDrivers = ("Risk Characterization: Moderate");
         attribute :>> benefitDrivers = ("Technology Development: Major");
+        attribute :>> priorityLists = ("Mars");
     }
     concern <'DN-051 M'> 'Martian dust abrasive properties and mechanical wear on spacecraft materials' : DataGap {
         doc /* Characterize the abrasive and mechanical wear properties of Martian dust on spacecraft materials and mechanisms to inform design of seals, bearings, joints, and EVA suits for long-duration operations. */
-        attribute :>> source = "Data gaps workbook";
+        @Source { document = "Architecture-Driven Data Gaps (2026)"; }
         attribute :>> tier = 5;
         attribute :>> destinations = ("Mars");
         attribute :>> location = ("Mars Surface");
@@ -1089,10 +1141,11 @@ Characterize physical and mechanical properties of Martian regolith as a functio
         attribute :>> benefitStatement = "Understanding dust abrasive properties enables design of wear-resistant materials, effective seals, and appropriate maintenance intervals for mechanisms. Informs EVA suit design and operational limits. Reduces risk of premature failures and enables extended surface operations with confidence in system longevity.";
         attribute :>> impactDrivers = ("Risk Characterization: Moderate");
         attribute :>> benefitDrivers = ("Technology Development: Major");
+        attribute :>> priorityLists = ("Mars");
     }
     concern <'DN-052 M'> 'Martian dust optical and thermal properties' : DataGap {
         doc /* Characterize the optical properties of Martian dust and its effects on thermal control surfaces, solar arrays, windows, and optical instruments to inform thermal management and power system designs. */
-        attribute :>> source = "Data gaps workbook";
+        @Source { document = "Architecture-Driven Data Gaps (2026)"; }
         attribute :>> tier = 5;
         attribute :>> destinations = ("Mars");
         attribute :>> location = ("Mars Surface");
@@ -1103,10 +1156,11 @@ Characterize physical and mechanical properties of Martian regolith as a functio
         attribute :>> benefitStatement = "Quantifying dust optical properties enables accurate prediction of solar array performance degradation, thermal control system effectiveness, and optical instrument contamination over mission duration. Informs dust mitigation strategies, cleaning schedules, and design margins. Critical for sizing power and thermal systems appropriately for Mars's dust environment, including global storm scenarios.";
         attribute :>> impactDrivers = ("Risk Characterization: Moderate");
         attribute :>> benefitDrivers = ("Technology Development: Major");
+        attribute :>> priorityLists = ("Mars");
     }
     concern <'DN-053 M'> 'Martian airborne dust settling and deposition rates' : DataGap {
         doc /* Characterize the settling rates of airborne Martian dust under typical atmospheric conditions and the rate of dust deposition onto surfaces to inform operational planning following dust storms and landing events. */
-        attribute :>> source = "Data gaps workbook";
+        @Source { document = "Architecture-Driven Data Gaps (2026)"; }
         attribute :>> tier = 5;
         attribute :>> destinations = ("Mars");
         attribute :>> location = ("Mars Surface");
@@ -1117,10 +1171,11 @@ Characterize physical and mechanical properties of Martian regolith as a functio
         attribute :>> benefitStatement = "Understanding dust settling rates enables accurate prediction of visibility restoration, contamination timelines, and safe operational windows following dust events. Informs scheduling of EVAs, robotic operations, and instrument deployments. Supports development of operational procedures that minimize dust exposure while maximizing mission productivity.";
         attribute :>> impactDrivers = ("Risk Characterization: Moderate");
         attribute :>> benefitDrivers = ("Technology Development: Major");
+        attribute :>> priorityLists = ("Mars");
     }
     concern <'DN-054 M'> 'Surface radiation environment characterization across diverse Martian locations including Mars Orbit' : DataGap {
         doc /* Characterize the radiation environment at the Martian surface including galactic cosmic rays (GCR), solar energetic particle (SEP) events, and terrain shielding effects across diverse locations and throughout the solar cycle. */
-        attribute :>> source = "Data gaps workbook";
+        @Source { document = "Architecture-Driven Data Gaps (2026)"; }
         attribute :>> tier = 4;
         attribute :>> destinations = ("Mars");
         attribute :>> location = ("Mars");
@@ -1131,12 +1186,13 @@ Characterize physical and mechanical properties of Martian regolith as a functio
         attribute :>> benefitStatement = "Accurate characterization of surface radiation enables optimized habitat shielding design, identification of naturally shielded locations (reducing shielding mass requirements), informed crew exposure management, and confident EVA planning. Supports landing site selection that balances scientific objectives with crew safety. Validates radiation transport models for Mars, improving predictions for future mission sites.";
         attribute :>> impactDrivers = ("Risk Characterization: Moderate");
         attribute :>> benefitDrivers = ("Scientific Advancement: Major", "Technology Development: Moderate");
+        attribute :>> priorityLists = ("Mars");
     }
     concern <'DN-055 M'> 'Martian environment effects on biological growth' : DataGap {
         doc /* Impact of the Martian environment on plant, animal, and microbial growth, physiology, and reproduction..
 
 Characterize how the integrated Martian environment affects biology at the molecular, cellular, organismal, population, and ecosystem level. Considerations should be taken for multigenerational observation and sampling of model and small footprint organisms, and crop plants across various  locations on the Martian surface. */
-        attribute :>> source = "Data gaps workbook";
+        @Source { document = "Architecture-Driven Data Gaps (2026)"; }
         attribute :>> tier = 4;
         attribute :>> destinations = ("Mars");
         attribute :>> location = ("Mars");
@@ -1147,10 +1203,11 @@ Characterize how the integrated Martian environment affects biology at the molec
         attribute :>> benefitStatement = "Increased confidence in the production of fresh food, which will enable long-duration missions on the Martian surface. Space crops and other autotropic/heterotropic organisms  will reduce the need for food resupply from Earth. Increased understanding of how the Mars environment affects biological processes in ways not possible on human subjects, while mitigating/reducing risks to human health and performance.";
         attribute :>> impactDrivers = ("Technology Development: Moderate", "Scientific Advancement: Moderate");
         attribute :>> benefitDrivers = ("Risk Characterization: Moderate", "Operational Performance: Moderate");
+        attribute :>> priorityLists = ("Mars");
     }
     concern <'DN-056 M'> 'Integration of crops into the physical-chemical architecture of life support systems.' : DataGap {
         doc /* Plants and crops will be a critical component of bioregenerative life support systems to support the enduring presence of humans on Mars. However, space crop production systems must be validated in the integrated Martian environment before becoming a part of a life support system. Considerations on how crops affect physical-chemical life support components and crew mental well-being, health, and performance. */
-        attribute :>> source = "Data gaps workbook";
+        @Source { document = "Architecture-Driven Data Gaps (2026)"; }
         attribute :>> tier = 4;
         attribute :>> destinations = ("Mars");
         attribute :>> location = ("Mars");
@@ -1161,10 +1218,11 @@ Characterize how the integrated Martian environment affects biology at the molec
         attribute :>> benefitStatement = "Integrating crops and other photosynthetic organisms into life support systems will provide fresh food components to crew diet, enhance crew mental health and well-being, and help in habitat air revitalization and water purification.";
         attribute :>> impactDrivers = ("Technology Development: Moderate", "Scientific Advancement: Moderate");
         attribute :>> benefitDrivers = ("Risk Characterization: Moderate", "Operational Performance: Moderate");
+        attribute :>> priorityLists = ("Mars");
     }
     concern <'DN-057 M'> 'Impact of the Martian environment on biological processes.' : DataGap {
         doc /* Increase understanding of how the Mars environment affects biological processes in ways not possible to ascertain on human subjects, while mitigating/reducing risks to human health and performance. */
-        attribute :>> source = "Data gaps workbook";
+        @Source { document = "Architecture-Driven Data Gaps (2026)"; }
         attribute :>> tier = 4;
         attribute :>> destinations = ("Mars");
         attribute :>> location = ("Mars");
@@ -1175,10 +1233,11 @@ Characterize how the integrated Martian environment affects biology at the molec
         attribute :>> benefitStatement = "Increased understanding of how the Mars environment affects biological processes in ways not possible using analog environments on Earth or the ISS. This work should use tools that enable science that is not possible to do on human subjects in an effort to mitigating/reducing risks to human health and performance.";
         attribute :>> impactDrivers = ("Technology Development: Moderate", "Scientific Advancement: Moderate");
         attribute :>> benefitDrivers = ("Risk Characterization: Moderate", "Operational Performance: Moderate");
+        attribute :>> priorityLists = ("Mars");
     }
     concern <'DN-058 M'> 'Characterization of airborne dust particle composition' : DataGap {
         doc /* Characterize mineralogical and elemental composition of dust, both bulk and resolved in particles. Characterizing typical Martian dust properties enhances our understanding of how Martian dust will interact with surface assets, especially seals, connectors, and mating/docking systems. */
-        attribute :>> source = "Data gaps workbook";
+        @Source { document = "Architecture-Driven Data Gaps (2026)"; }
         attribute :>> tier = 5;
         attribute :>> destinations = ("Mars");
         attribute :>> location = ("Mars Surface");
@@ -1189,10 +1248,11 @@ Characterize how the integrated Martian environment affects biology at the molec
         attribute :>> benefitStatement = "Additional understanding of the weathering process on the surface of Mars and mineralogical evolution over time.";
         attribute :>> impactDrivers = ("Risk Characterization: Moderate");
         attribute :>> benefitDrivers = ("Scientific Advancement: Moderate", "Architecture Analysis: Moderate");
+        attribute :>> priorityLists = ("Mars");
     }
     concern <'DN-059 M'> 'Transport pathways for contaminants' : DataGap {
         doc /* Characterize Mars localized and global transport events to relevant levels that would impact microbe associated particles (micron size particles). Specific needs are identified for surface–atmosphere processes that move sand and raise dust and global dust storm phenomenon. */
-        attribute :>> source = "Data gaps workbook";
+        @Source { document = "Architecture-Driven Data Gaps (2026)"; }
         attribute :>> tier = 5;
         attribute :>> destinations = ("Mars");
         attribute :>> location = ("Mars Atmosphere");
@@ -1203,10 +1263,11 @@ Characterize how the integrated Martian environment affects biology at the molec
         attribute :>> benefitStatement = "Understanding the potential transport of contaminants in the Martian environment is key to determining the risk of harmful contamination that could affect scientific investigations of Mars and enable exploration of sensitive areas while preserving scientific return";
         attribute :>> impactDrivers = ("Risk Characterization: Moderate");
         attribute :>> benefitDrivers = ("Scientific Advancement: Moderate", "Architecture Analysis: Moderate");
+        attribute :>> priorityLists = ("Mars");
     }
     concern <'DN-060 M'> 'Characterization of surface biocidal effects for terrestrial life' : DataGap {
         doc /* Characterize the surface biocidal effects to understand the viability and persistence of terrestrial microorganisms including UV/radiation exposure, temperature, desiccation, water activity, and other parameters identified by NASEM limits of terrestrial life workshop. */
-        attribute :>> source = "Data gaps workbook";
+        @Source { document = "Architecture-Driven Data Gaps (2026)"; }
         attribute :>> tier = 4;
         attribute :>> destinations = ("Mars");
         attribute :>> location = ("Mars Surface");
@@ -1217,6 +1278,7 @@ Characterize how the integrated Martian environment affects biology at the molec
         attribute :>> benefitStatement = "Understanding the biocidal effects of the Martian environment on terrestrial microorganisms is key to determining the risk of harmful contamination that could affect scientific investigations of Mars and enable exploration of sensitive areas while preserving scientific return";
         attribute :>> impactDrivers = ("Risk Characterization: Moderate");
         attribute :>> benefitDrivers = ("Scientific Advancement: Major", "Architecture Analysis: Moderate");
+        attribute :>> priorityLists = ("Mars");
     }
 
 }

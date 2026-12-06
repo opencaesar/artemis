@@ -1,6 +1,6 @@
 # Traceability & Quality
 
-Requirements management requires bidirectional traceability from needs to allocated elements; configuration and data management require the published artifacts to agree. Sysmantic checks the SysML v2 model itself for syntax, name resolution and the specification’s rules (`sysmantic check` in the repo); the checks below verify its traceability, and each topic page shows its own. Source discrepancies are recorded in the model itself.
+Requirements management requires bidirectional traceability from needs to allocated elements; configuration and data management require the published artifacts to agree. The checks below verify the architecture's traceability, and each topic page shows its own. The inconsistencies found in the sources themselves are in [Source Consistency](../4_Feedback/1-source-consistency.md).
 
 ```query
 title: Bidirectional traceability checks
@@ -152,15 +152,3 @@ SELECT ?check ?description ?total ?passing WHERE {
 ORDER BY ?order
 ```
 
-```query
-title: Source discrepancies
-switch: category
-description: Problems found in the source documents while building the model, recorded as model elements for follow-up and closure: what the documents disagree on or leave out, by category.
-SELECT ?discrepancy ?category WHERE {
-  ?x kerml:typedBy ?k_x . ?k_x kerml:declaredName "SourceDiscrepancy" . ?tl_x kerml:ownedMember ?k_x ; kerml:declaredName "ADDTailoring" .
-  ?x kerml:declaredShortName ?discrepancy .
-  OPTIONAL { ?x kerml:ownedFeature ?_c . FILTER(eval:name(?_c) = "category") BIND(REPLACE(STR(eval:value(?_c)), "^\"|\"$", "") AS ?cat) }
-  BIND(COALESCE(?cat, "Uncategorized") AS ?category)
-}
-ORDER BY ?category ?discrepancy
-```

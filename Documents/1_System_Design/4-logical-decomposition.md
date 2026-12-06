@@ -23,15 +23,11 @@ ORDER BY ?subarch ?area ?function
 
 ```query
 title: Functional flow: nominal Artemis mission
-description: The concept of operations, the design reference mission from Vol 01’s operational vision, as a functional flow: each step in sequence, with the use cases it realizes and the elements that carry it out. Step-to-element links are modeler-asserted from the prose.
-SELECT ?order ?step ?useCases ?elements WHERE {
-  { SELECT ?s ?step ?order (GROUP_CONCAT(DISTINCT ?el; SEPARATOR=", ") AS ?elements) (GROUP_CONCAT(DISTINCT ?uc; SEPARATOR=", ") AS ?useCases) WHERE {
-    ?s kerml:typedBy ?k_s . ?k_s kerml:declaredName "ScenarioStep" . ?tl_s kerml:ownedMember ?k_s ; kerml:declaredName "ADDTailoring" .
-    ?s kerml:declaredShortName ?step .
-    OPTIONAL { ?d1 a sysml:Allocation ; kerml:ownedEnd ?d1_0, ?d1_1 . ?d1_0 kerml:index 0 ; kerml:references ?s . ?d1_1 kerml:index 1 ; kerml:references ?e . ?e kerml:declaredShortName ?el . }
-    OPTIONAL { ?s kerml:ownedMember ?_i . ?_i a sysml:Include ; kerml:typedBy ?u . ?u kerml:declaredShortName ?uc . }
-    OPTIONAL { ?s kerml:ownedFeature ?_order . FILTER(eval:name(?_order) = "order") BIND(xsd:integer(eval:value(?_order)) AS ?order) }
-  } GROUP BY ?s ?step ?order }
+description: The design reference mission from the Artemis operational vision, as a functional flow: each step in sequence.
+SELECT ?order ?step WHERE {
+  ?sc kerml:declaredShortName "CONOPS-ARTEMIS" ; kerml:ownedFeature ?s .
+  ?s kerml:typedBy/kerml:declaredName "ScenarioStep" ; kerml:declaredShortName ?step .
+  OPTIONAL { ?s kerml:ownedFeature ?_order . FILTER(eval:name(?_order) = "order") BIND(xsd:integer(eval:value(?_order)) AS ?order) }
 }
 ORDER BY ?order
 ```
@@ -76,7 +72,24 @@ GROUP BY ?useCases ?functions
 ORDER BY ?useCases ?functions
 ```
 
-```query function-phase-need
+```query
+title: Functions needed per phase
+description: How many functions of each sub-architecture are needed in each Moon Base phase.
+show: grid
+rows: subarch
+columns: phase
+value: functions
+order: PH-1, PH-2, PH-3, PH-B
+SELECT ?subarch ?phase (COUNT(DISTINCT ?f) AS ?functions) WHERE {
+  ?p kerml:typedBy ?k_p . ?k_p kerml:declaredName "MoonBasePhase" . ?tl_p kerml:ownedMember ?k_p ; kerml:declaredName "ADDTailoring" .
+  ?p kerml:declaredShortName ?phase .
+  ?p kerml:ownedFeature ?d1 . ?d1 a sysml:Perform ; kerml:typedBy ?f .
+  ?f kerml:specializes ?k_f . ?k_f kerml:declaredName "ArchFunction" . ?tl_f kerml:ownedMember ?k_f ; kerml:declaredName "ADDTailoring" .
+  ?sa kerml:typedBy ?k_sa . ?k_sa kerml:declaredName "SubArchitecture" . ?tl_sa kerml:ownedMember ?k_sa ; kerml:declaredName "ADDTailoring" . ?sa kerml:ownedFeature?/kerml:ownedImport ?d2 . ?d2 a sysml:MembershipExpose ; kerml:imports ?f .
+  ?sa kerml:declaredShortName ?subarch .
+}
+GROUP BY ?subarch ?phase
+ORDER BY ?subarch ?phase
 ```
 
 ```query

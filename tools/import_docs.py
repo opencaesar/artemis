@@ -59,9 +59,11 @@ METHOD = {
     'TechnologyNeed':       ('App. G',    'Technical Assessment',                'Capability needing technology beyond the state of the art (TRL/AD2).'),
     'Risk':                 ('6.4',       'Technical Risk Management',           'Potential shortfall in achieving objectives.'),
     'Decision':             ('6.8',       'Decision Analysis',                   'Recorded decision with alternatives, criteria, and rationale.'),
-    'TradeStudy':           ('6.8',       'Decision Analysis',                   'Evaluation of alternatives against weighted criteria.'),
     'Baseline':             ('6.5',       'Configuration Management',            'Agreed-to set placed under change control.'),
     'Discrepancy':          ('5.3 / 6.7', 'Technical Assessment',                'Recorded discrepancy, reported for follow-up action and closure.'),
+    'Mission':              ('Glossary',  'Stakeholder Expectations Definition', 'A major activity required to accomplish an Agency goal or to pursue an opportunity directly related to one.'),
+    'TechnicalReview':      ('6.7',       'Technical Assessment',                'Life-cycle or technical review assessing the technical effort against its success criteria.'),
+    'TechnicalData':        ('6.6',       'Technical Data Management',           'Technical data and documents the architecture draws on.'),
 }
 
 # Tailoring layer: ADD kind -> (method kind, ADD source, description)
@@ -92,12 +94,16 @@ TAILORING = {
     'DataGap':               ('Risk', 'Data gaps workbook', 'Lack of information affecting achievement of objectives.'),
     'DefinitionTask':        ('Decision', 'Vol 03 Definition Task Outcomes', 'Architecture definition task outcome.'),
     'SourceDiscrepancy':     ('Discrepancy', 'Model build', 'Discrepancy found in the source documents while building the model.'),
+    'ModelingJudgment':      ('Decision', 'Model build', 'A link suggested by judgment, not stated in the sources: recorded for review, not part of the architecture.'),
 }
 
+# ADD kinds of what was read from the sources' lists and prose (tools/extracted)
+from extracted_writer import NEW_KINDS, load as load_extracted  # noqa: E402
+for k, (concept, description) in NEW_KINDS.items():
+    TAILORING[k] = (concept, 'Read from the volumes', description)
+
 # Domain layer vocabulary
-DOMAIN = {
-    'Destination': ['Moon', 'Mars'],
-}
+DOMAIN = {}  # destinations are the volumes' words (Moon, Mars), kept as text
 
 elements = {}
 relations = []
@@ -141,7 +147,8 @@ def multi(v):
     """Split a multi-valued workbook cell (one value per line, or comma/semicolon separated)."""
     out = []
     for part in re.split(r'[\n,;/]+', str(v or '')):
-        part = ' '.join(w.capitalize() if w.islower() else w for w in part.split())
+        part = ' '.join(w.capitalize() if w.islower() and (i == 0 or w not in ('and', 'or', 'of', 'the', 'to', 'in')) else w
+                        for i, w in enumerate(part.split()))
         if part and part not in out:
             out.append(part)
     return out
@@ -215,7 +222,7 @@ for path, b in v00:
                 rel('refines', oid, gid)
     elif path[1] == 'Recurring Tenets':
         for row in b[1]:
-            m = re.match(r'(RT-\d+):\s*(.+)', row[1] if len(row) > 1 else '')
+            m = re.match(r'(RT-\d+):\s*(.+)', ' '.join((row[1] if len(row) > 1 else '').split()))  # titles wrap ('Maintainability / And Reuse')
             if m:
                 add(m.group(1), 'RecurringTenet', m.group(2).strip(), row[2].strip(), 'Vol 00 Recurring Tenets')
                 for sid in TENET_STAKEHOLDER.get(m.group(1), []):
@@ -296,7 +303,7 @@ for path, b in v00:
             add(row[0].strip(), 'TechnologyGap', row[1].strip(), '', 'Vol 00 Technology Gaps',
                 priority=int(row[2]), bin=current_bin)
             sa = TG_SUBARCH[row[0][3:5]]
-            rel('primarySubArchitecture', row[0].strip(), 'SA-' + sa, asserted_by='inferred from gap ID')
+            rel('primarySubArchitecture', row[0].strip(), 'SA-' + sa)  # Vol 00: an ID's first two digits are its sub-architecture
 
 # ---------------------------------------------------------------------------
 # Decomposition workbook
@@ -317,7 +324,7 @@ for r in ws.iter_rows(min_row=3, values_only=True):
         if area in elements:
             rel('categorizedBy', fid, area)
         else:
-            issues.append(('Taxonomy', f'{fid} uses functional area {area} which is not defined in the Key sheet'))
+            issues.append(('Classification', f'{fid} uses functional area {area} which is not defined in the Key sheet'))
         rel('categorizedBy', fid, 'SA-' + letter)
 
 ws = wb['Use Cases CLEAN']
@@ -343,6 +350,9 @@ for r in ws.iter_rows(min_row=3, values_only=True):
         cur_uc, uid = None, None
     if uid:
         cur_uc = uid.strip()
+        if cur_uc not in elements and f'{cur_uc} L' in elements:  # cited without its destination suffix: that use case
+            issues.append(('Traceability', f'Use case {cur_uc} appears in Full Decomp without its suffix (Use Cases CLEAN has {cur_uc} L)'))
+            cur_uc = f'{cur_uc} L'
         if cur_uc not in elements:
             add(cur_uc, 'UseCase', cur_uc, (uc_text or '').strip(), 'Decomposition workbook: Full Decomp',
                 subarch=fid_area(cur_uc)[1])
@@ -382,7 +392,7 @@ ELEMENTS = [
     ('HDL', 'Human-Class Delivery Lander', 'EC-CT', ['02'], ['HDL']),
     ('SR1', 'Space Reactor-1 Freedom', 'EC-CT', ['03'], []),
     ('SCAN', 'Space Communications and Navigation Networks', 'EC-CPNT', ['01', '02', '03'], ['NSN/DSN']),
-    ('LCRNS', 'Lunar Communications Relay and Navigation Systems', 'EC-CPNT', [], ['LCRNS']),
+    ('LCRNS', 'Lunar Communications Relay and Navigation Systems', 'EC-CPNT', ['01'], ['LCRNS']),
     ('MTN', 'Mars Telecommunications Network', 'EC-CPNT', ['03'], []),
     ('LTV-HAM', 'Lunar Terrain Vehicle (High Achievability Mission)', 'EC-CM', ['02'], []),
     ('LTV', 'Lunar Terrain Vehicle', 'EC-CM', ['02'], ['LTV']),
@@ -495,7 +505,7 @@ for path, b in v02:
     if rows and rows[0][0].startswith('Objective'):
         m = re.match(r'Objective (\d)-([A-Z])', rows[0][0])
         cur_po = f'MBO-{m.group(1)}{m.group(2)}'
-        fields = {r[0].strip(): r[1].strip() for r in rows[1:] if len(r) > 1}
+        fields = {' '.join(r[0].split()): r[1].strip() for r in rows[1:] if len(r) > 1}  # labels wrap ('Strategic / Considerations')
         add(cur_po, 'PhaseObjective', rows[0][1].strip(), fields.get('Strategic Considerations', ''), 'Vol 02 Phase Objectives',
             label=f'Objective {m.group(1)}-{m.group(2)}')
         rel('objectiveOf', cur_po, f'PH-{m.group(1)}')
@@ -531,7 +541,7 @@ for path, b in v02:
         if m:
             rel('neededIn', kid, f'PH-{m.group(1)}')
 
-for vol, rel_kind in (('02', 'MoonBase'), ('03', 'Mars')):
+for vol, rel_kind in (('02', 'Moon Base'), ('03', 'Mars')):
     for path, b in sections(read_blocks(VOL[vol])):
         if b[0] == 'table' and path[0] == 'Capability Gaps' and path[1] in ('Technology Gaps', 'Data Gaps'):
             for row in b[1][1:]:
@@ -545,6 +555,7 @@ dg = openpyxl.load_workbook(DATAGAPS, data_only=True)['Data Gaps']
 rows = list(dg.iter_rows(values_only=True))
 hdr = [h.strip() if h else h for h in rows[0]]
 SEG_BY_NAME = {s.lower(): f'SEG-{i}' for i, s in enumerate(SEGMENTS, 1)}
+segment_as_phase = []
 SEG_BY_NAME.update({'hlr': 'SEG-1', 'fe': 'SEG-2', 'sle': 'SEG-3', 'h2m': 'SEG-4'})
 for r in rows[1:]:
     d = dict(zip(hdr, r))
@@ -575,9 +586,24 @@ for r in rows[1:]:
         if sid:
             rel('neededIn', gid, sid)
         elif tok.strip():
-            issues.append(('Taxonomy', f'{gid} segment "{tok.strip()}" is not one of the four segments'))
-    for m in re.finditer(r'(\d)', str(d.get('Phase') or '')):
-        rel('neededIn', gid, f'PH-{m.group(1)}')
+            issues.append(('Classification', f'{gid} segment "{tok.strip()}" is not one of the four segments'))
+    if str(d.get('Phase') or '').strip().upper() in ('HLR', 'FE', 'SLE', 'H2M'):
+        segment_as_phase.append(gid)  # a segment, not a phase (the 2 in H2M is not Phase 2)
+    else:
+        for m in re.finditer(r'(\d)', str(d.get('Phase') or '')):
+            rel('neededIn', gid, f'PH-{m.group(1)}')
+
+# Found after the first import: recorded after the earlier issues, so their numbers stay.
+late_issues = []
+if segment_as_phase:
+    late_issues.append(('Classification', f'{len(segment_as_phase)} data gaps name a segment (not a Moon Base phase) in their Phase column: {segment_as_phase[0]} to {segment_as_phase[-1]}'))
+# a function the allocation sheets place in a phase that Phase Function Mapping A does not need it in
+needed_in = {(r['source'], r['target']) for r in relations if r['kind'] == 'neededIn'}
+placed = sorted({(r['source'], r['attrs'].get('phase') or r['target']) for r in relations
+                 if r['kind'] in ('allocatedToClass', 'allocatedTo', 'declaredUnallocated') and str(r['attrs'].get('phase') or r['target']).startswith('PH-')})
+for fid, ph in placed:
+    if fid.startswith('FN-') and (fid, ph) not in needed_in:
+        late_issues.append(('Traceability', f'{fid} is in the {ph} allocation sheets but Phase Function Mapping A does not mark it needed in {ph}'))
 
 for gid, lists in PRIORITY_LISTS.items():
     if gid in elements:
@@ -598,7 +624,7 @@ for head, paras in dt_text.items():
     text = re.sub(r'\s+', ' ', ' '.join(paras))
     yr = re.search(r'(20\d\d) Architecture Concept Review', text) or re.search(r'In (20\d\d)', text)
     add(m.group(1), 'DefinitionTask', m.group(2).strip(), text, 'Vol 03 Definition Task Outcomes',
-        decided=yr.group(1) if yr else None,
+        decided=int(yr.group(1)) if yr else None,
         review='Architecture Concept Review' if 'Architecture Concept Review' in text else None)
     rel('informs', m.group(1), 'SEG-4')
 
@@ -633,10 +659,11 @@ for i, (name, els, ucs) in enumerate(STEPS, 1):
 # Derived checks recorded as issues
 # ---------------------------------------------------------------------------
 # Checks derivable from the model itself (allocation vs. volume phases, missing interfaces, ...) are SPARQL
-# queries in Documents/queries; only discrepancies about the sources are recorded here.
+# queries in the documents; only discrepancies about the sources are recorded here.
 issues.append(('Completeness', 'Characteristics & Needs (Vol 00 methodology) are not captured in the decomposition workbook'))
 issues.append(('Completeness', 'No off-nominal ConOps scenarios are described (SEHB 4.1.1.2.4 expects them)'))
 issues.append(('Completeness', 'The technology gap detail spreadsheet (state of the art, targets, scores, traces) is not in docs/'))
+issues += late_issues
 
 # de-duplicate issues while keeping order
 seen_issues = set()
@@ -644,7 +671,33 @@ issues = [i for i in issues if not (i in seen_issues or seen_issues.add(i))]
 for n, (cat, text) in enumerate(issues, 1):
     add(f'FD-{n:03d}', 'SourceDiscrepancy', text, text, 'Model build', category=cat)
 
+EXTRACTED = load_extracted(ROOT / 'tools' / 'extracted')
+
+# ---------------------------------------------------------------------------
+# Modeling judgments: links the sources do not state (the modeler's, a reader's) are not part of the
+# architecture; each is recorded for review instead, with what it would link and why
+# ---------------------------------------------------------------------------
+from sysml_writer import KPP_SUBJECT  # noqa: E402
+from extracted_writer import load_judged  # noqa: E402
+VERB = {'concernOf': 'is a concern of', 'allocatedTo': 'is allocated to', 'realizes': 'realizes', 'subject': 'has as its subject',
+        'frame': 'frames', 'satisfy': 'satisfies', 'refine': 'refines', 'enable': 'enables', 'inform': 'informs',
+        'perform': 'performs', 'uses': 'uses', 'in': 'occurs during', 'measures': 'measures', 'about': 'is about'}
+judged = [r for r in relations if r['attrs'].get('asserted_by')]
+relations[:] = [r for r in relations if not r['attrs'].get('asserted_by')]
+WHY = {'concernOf': 'The ADD names the stakeholders and the tenets but does not say whose concern each tenet is; the modeler matched them from the tenets\' text.',
+       'allocatedTo': 'The ADD\'s nominal mission names the elements in its prose; which element carries out each step is the modeler\'s reading.',
+       'realizes': 'The ADD does not tie the nominal mission\'s steps to use cases; the modeler matched them by their text.'}
+judgments = [(r['source'], r['kind'], r['target'], 'Modeler', WHY.get(r['kind'], 'The modeler\'s reading of the ADD; it does not state this link.')) for r in judged]
+judgments += [(kpp, 'subject', cls, 'Inferred', 'The ADD ties each KPP to an operational domain, not to an element; the element class is inferred from the domain.')
+              for kpp, cls in KPP_SUBJECT.items()]
+judgments += [(src, rel_, to, 'Reading', (note[:1].upper() + note[1:]).rstrip('.') + '.' if note else
+               'Suggested while reading the ADD; the text implies it but does not state it.')
+              for src, rel_, to, note in load_judged(ROOT / 'tools' / 'extracted')]
+for n, (src, kind, tgt, basis, why) in enumerate(judgments, 1):
+    add(f'MJ-{n:03d}', 'ModelingJudgment', f'{src} {VERB.get(kind, kind)} {tgt}', why, 'Model build',
+        relation=VERB.get(kind, kind), linked_from=src, linked_to=tgt, basis=basis)
 model = {
+    'extracted': EXTRACTED,
     'metamodel': {
         'method': {k: {'section': v[0], 'process': v[1], 'description': v[2]} for k, v in METHOD.items()},
         'tailoring': {k: {'specializes': v[0], 'source': v[1], 'description': v[2]} for k, v in TAILORING.items()},

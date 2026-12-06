@@ -10,8 +10,11 @@ package Traces {
     private import Gaps::*;
     private import Decisions::*;
     private import Discrepancies::*;
+    private import Judgments::*;
+    private import Campaigns::*;
+    private import OperationalVision::*;
+    private import Strategy::*;
 
-    // refines (81)
     #refinement dependency from 'LPS' to 'NEED';
     #refinement dependency from 'LPS-01 LM' to 'LPS';
     #refinement dependency from 'LPS-02 LM' to 'LPS';
@@ -94,12 +97,10 @@ package Traces {
     #refinement dependency from 'MBO-2C' to 'NEED';
     #refinement dependency from 'MBO-2D' to 'NEED';
 
-    // succeeds (3)
     first 'SEG-1' then 'SEG-2';
     first 'SEG-2' then 'SEG-3';
     first 'SEG-3' then 'SEG-4';
 
-    // measures (14)
     #refinement #Measures dependency from 'KPP-01' to 'OD-1';
     #refinement #Measures dependency from 'KPP-02' to 'OD-1';
     #refinement #Measures dependency from 'KPP-03' to 'OD-2';
@@ -115,7 +116,6 @@ package Traces {
     #refinement #Measures dependency from 'KPP-13' to 'OD-6';
     #refinement #Measures dependency from 'KPP-14' to 'OD-6';
 
-    // neededIn (120)
     #NeededIn dependency from 'DN-001 L' to 'SEG-1';
     #NeededIn dependency from 'DN-001 L' to moonBase::'PH-2';
     #NeededIn dependency from 'DN-002 L' to 'SEG-1';
@@ -155,17 +155,11 @@ package Traces {
     #NeededIn dependency from 'DN-019 L' to 'SEG-1';
     #NeededIn dependency from 'DN-019 L' to moonBase::'PH-2';
     #NeededIn dependency from 'DN-020 M' to 'SEG-4';
-    #NeededIn dependency from 'DN-020 M' to moonBase::'PH-2';
     #NeededIn dependency from 'DN-021 M' to 'SEG-4';
-    #NeededIn dependency from 'DN-021 M' to moonBase::'PH-2';
     #NeededIn dependency from 'DN-022 M' to 'SEG-4';
-    #NeededIn dependency from 'DN-022 M' to moonBase::'PH-2';
     #NeededIn dependency from 'DN-023 M' to 'SEG-4';
-    #NeededIn dependency from 'DN-023 M' to moonBase::'PH-2';
     #NeededIn dependency from 'DN-024 M' to 'SEG-4';
-    #NeededIn dependency from 'DN-024 M' to moonBase::'PH-2';
     #NeededIn dependency from 'DN-025 M' to 'SEG-4';
-    #NeededIn dependency from 'DN-025 M' to moonBase::'PH-2';
     #NeededIn dependency from 'DN-026 L' to 'SEG-1';
     #NeededIn dependency from 'DN-026 L' to moonBase::'PH-2';
     #NeededIn dependency from 'DN-027 L' to 'SEG-1';
@@ -201,48 +195,98 @@ package Traces {
     #NeededIn dependency from 'DN-042 L' to 'SEG-1';
     #NeededIn dependency from 'DN-042 L' to moonBase::'PH-2';
     #NeededIn dependency from 'DN-043 M' to 'SEG-4';
-    #NeededIn dependency from 'DN-043 M' to moonBase::'PH-2';
     #NeededIn dependency from 'DN-044 M' to 'SEG-4';
-    #NeededIn dependency from 'DN-044 M' to moonBase::'PH-2';
     #NeededIn dependency from 'DN-045 M' to 'SEG-4';
-    #NeededIn dependency from 'DN-045 M' to moonBase::'PH-2';
     #NeededIn dependency from 'DN-046 M' to 'SEG-4';
-    #NeededIn dependency from 'DN-046 M' to moonBase::'PH-2';
     #NeededIn dependency from 'DN-047 M' to 'SEG-4';
-    #NeededIn dependency from 'DN-047 M' to moonBase::'PH-2';
     #NeededIn dependency from 'DN-048 M' to 'SEG-4';
-    #NeededIn dependency from 'DN-048 M' to moonBase::'PH-2';
     #NeededIn dependency from 'DN-049 M' to 'SEG-4';
-    #NeededIn dependency from 'DN-049 M' to moonBase::'PH-2';
     #NeededIn dependency from 'DN-050 M' to 'SEG-4';
-    #NeededIn dependency from 'DN-050 M' to moonBase::'PH-2';
     #NeededIn dependency from 'DN-051 M' to 'SEG-4';
-    #NeededIn dependency from 'DN-051 M' to moonBase::'PH-2';
     #NeededIn dependency from 'DN-052 M' to 'SEG-4';
-    #NeededIn dependency from 'DN-052 M' to moonBase::'PH-2';
     #NeededIn dependency from 'DN-053 M' to 'SEG-4';
-    #NeededIn dependency from 'DN-053 M' to moonBase::'PH-2';
     #NeededIn dependency from 'DN-054 M' to 'SEG-4';
-    #NeededIn dependency from 'DN-054 M' to moonBase::'PH-2';
     #NeededIn dependency from 'DN-055 M' to 'SEG-4';
-    #NeededIn dependency from 'DN-055 M' to moonBase::'PH-2';
     #NeededIn dependency from 'DN-056 M' to 'SEG-4';
-    #NeededIn dependency from 'DN-056 M' to moonBase::'PH-2';
     #NeededIn dependency from 'DN-057 M' to 'SEG-4';
-    #NeededIn dependency from 'DN-057 M' to moonBase::'PH-2';
     #NeededIn dependency from 'DN-058 M' to 'SEG-4';
-    #NeededIn dependency from 'DN-058 M' to moonBase::'PH-2';
     #NeededIn dependency from 'DN-059 M' to 'SEG-4';
-    #NeededIn dependency from 'DN-059 M' to moonBase::'PH-2';
     #NeededIn dependency from 'DN-060 M' to 'SEG-4';
-    #NeededIn dependency from 'DN-060 M' to moonBase::'PH-2';
 
-    // informs (6)
     #Informs dependency from 'MD-02' to 'SEG-4';
     #Informs dependency from 'MD-04' to 'SEG-4';
     #Informs dependency from 'MD-05' to 'SEG-4';
     #Informs dependency from 'MD-07' to 'SEG-4';
     #Informs dependency from 'MD-08' to 'SEG-4';
     #Informs dependency from 'MD-12' to 'SEG-4';
-
+    #Informs dependency from 'MD-12' to Notes::'Other notes'::'N-MD12-AUTONOMY';
+    #OccursIn dependency from 'OD-1'::vp::'DC-SA-P1' to moonBase::'PH-1';
+    #OccursIn dependency from 'OD-1'::vp::'DC-SA-P2' to moonBase::'PH-2';
+    #OccursIn dependency from 'OD-1'::vp::'DC-SA-P2-OFF' to moonBase::'PH-2';
+    #OccursIn dependency from 'OD-1'::vp::'DC-SA-P3' to moonBase::'PH-3';
+    #OccursIn dependency from 'OD-2'::vp::'DC-CP-1' to moonBase::'PH-1';
+    #OccursIn dependency from 'OD-2'::vp::'DC-CP-2' to moonBase::'PH-2';
+    #OccursIn dependency from 'OD-2'::vp::'DC-CP-2' to moonBase::'PH-3';
+    #OccursIn dependency from 'OD-2'::vp::'DC-CP-5' to moonBase::'PH-1';
+    #OccursIn dependency from 'OD-2'::vp::'DC-CP-P1' to moonBase::'PH-1';
+    #OccursIn dependency from 'OD-2'::vp::'DC-CP-P2' to moonBase::'PH-2';
+    #OccursIn dependency from 'OD-2'::vp::'DC-CP-P3' to moonBase::'PH-3';
+    #OccursIn dependency from 'OD-3'::vp::'DC-PW-P1' to moonBase::'PH-1';
+    #OccursIn dependency from 'OD-3'::vp::'DC-PW-P2-SOLAR' to moonBase::'PH-2';
+    #OccursIn dependency from 'OD-3'::vp::'DC-PW-P2-NUC' to moonBase::'PH-2';
+    #OccursIn dependency from 'OD-3'::vp::'DC-PW-P2-LAYOUT' to moonBase::'PH-2';
+    #OccursIn dependency from 'OD-3'::vp::'DC-PW-P3-BIDIR' to moonBase::'PH-3';
+    #OccursIn dependency from 'OD-3'::vp::'DC-PW-P3-ISRU' to moonBase::'PH-3';
+    #About dependency from 'OD-4'::vp::'DC-MO-0' to 'OD-1';
+    #About dependency from 'OD-4'::vp::'DC-MO-0' to 'OD-3';
+    #About dependency from 'OD-4'::vp::'DC-MO-0' to 'OD-5';
+    #About dependency from 'OD-4'::vp::'DC-MO-PAL' to 'OD-5';
+    #OccursIn dependency from 'OD-4'::vp::'DC-MO-P1' to moonBase::'PH-1';
+    #OccursIn dependency from 'OD-4'::vp::'DC-MO-P2-CREW' to moonBase::'PH-2';
+    #OccursIn dependency from 'OD-4'::vp::'DC-MO-P2-PR' to moonBase::'PH-2';
+    #OccursIn dependency from 'OD-4'::vp::'DC-MO-P2-LUR' to moonBase::'PH-2';
+    #OccursIn dependency from 'OD-4'::vp::'DC-MO-P3' to moonBase::'PH-3';
+    #About dependency from 'OD-5'::vp::'DC-LG-2' to 'CR-CPC';
+    #About dependency from 'OD-5'::vp::'DC-LG-2' to 'CR-PALLET';
+    #About dependency from 'OD-5'::vp::'DC-LG-2' to 'CR-MC';
+    #Uses dependency from 'OD-5'::vp::'DC-LG-PR-DUR' to 'CR-PALLET';
+    #About dependency from 'OD-5'::vp::'DC-LG-PR-AIRLOCK' to 'PR';
+    #About dependency from 'OD-5'::vp::'DC-LG-ISH' to 'ISH';
+    #Uses dependency from 'OD-5'::vp::'DC-LG-ISH-MC' to 'CR-MC';
+    #OccursIn dependency from 'OD-5'::vp::'DC-LG-P3-TBD' to moonBase::'PH-3';
+    #Enables dependency from 'OD-5'::vp::'DC-LG-DEP1' to 'OD-5';
+    #About dependency from 'OD-5'::vp::'DC-LG-DEP1' to 'OD-4';
+    #Enables dependency from 'OD-5'::vp::'DC-LG-DEP2' to 'OD-5';
+    #About dependency from 'OD-5'::vp::'DC-LG-DEP2' to 'OD-1';
+    #Enables dependency from 'OD-5'::vp::'DC-LG-DEP3' to 'OD-5';
+    #About dependency from 'OD-5'::vp::'DC-LG-DEP3' to 'OD-3';
+    #Enables dependency from 'OD-5'::vp::'DC-LG-DEP4' to 'OD-5';
+    #About dependency from 'OD-5'::vp::'DC-LG-DEP4' to 'OD-4';
+    #OccursIn dependency from 'OD-5'::vp::'DC-LG-P1' to moonBase::'PH-1';
+    #OccursIn dependency from 'OD-5'::vp::'DC-LG-P2' to moonBase::'PH-2';
+    #Uses dependency from 'OD-5'::vp::'DC-LG-P2' to 'CR-PALLET';
+    #Uses dependency from 'OD-5'::vp::'DC-LG-P2' to 'CR-CPC';
+    #OccursIn dependency from 'OD-5'::vp::'DC-LG-P3' to moonBase::'PH-3';
+    #Uses dependency from 'OD-5'::vp::'DC-LG-P3' to 'CR-MC';
+    #About dependency from 'OD-6'::vp::'DC-HB-1' to 'CR-MC';
+    #Enables dependency from 'OD-6'::vp::'DC-HB-2' to 'OD-6';
+    #About dependency from 'OD-6'::vp::'DC-HB-2' to 'OD-3';
+    #About dependency from 'OD-6'::vp::'DC-HB-2' to 'OD-2';
+    #OccursIn dependency from 'OD-6'::vp::'DC-HB-P1' to moonBase::'PH-1';
+    #OccursIn dependency from 'OD-6'::vp::'DC-HB-P2' to moonBase::'PH-2';
+    #OccursIn dependency from 'OD-6'::vp::'DC-HB-P3' to moonBase::'PH-3';
+    #Uses dependency from 'OD-6'::vp::'DC-HB-P3' to 'CR-MC';
+    #Enables dependency from 'OD-1' to 'OD-3';
+    #Enables dependency from 'OD-1' to 'OD-4';
+    #Enables dependency from 'OD-1' to 'OD-5';
+    #Enables dependency from 'OD-1' to 'OD-6';
+    #Enables dependency from 'OD-2' to 'OD-3';
+    #Enables dependency from 'OD-2' to 'OD-4';
+    #Enables dependency from 'OD-2' to 'OD-5';
+    #Enables dependency from 'OD-2' to 'OD-6';
+    #Enables dependency from 'OD-3' to 'OD-5';
+    #Enables dependency from 'OD-3' to 'OD-6';
+    #Enables dependency from 'OD-4' to 'OD-3';
+    #Enables dependency from 'OD-4' to 'OD-5';
+    #Enables dependency from 'OD-4' to 'OD-6';
 }

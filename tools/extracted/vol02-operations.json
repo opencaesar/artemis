@@ -1,0 +1,3214 @@
+{
+ "records": [
+  {
+   "id": "DC-SA-1",
+   "name": "Dissimilar redundancy of cargo launch and landers",
+   "kind": "DomainConsideration",
+   "doc": "A robust ecosystem of cargo launch and lander capabilities is needed for architectural resilience; Moon Base operations must be sustainable through disruptions in vendor operations from economic or technical concerns, a lesson learned from ISS operations.",
+   "parent": "OD-1",
+   "order": 1,
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Surface Access and Cargo Delivery",
+    "quote": "a robust ecosystem of cargo launch, and lander capabilities is needed to achieve architectural resilience"
+   }
+  },
+  {
+   "id": "DC-SA-2",
+   "name": "Robust and resilient manifesting",
+   "kind": "DomainConsideration",
+   "doc": "The ability to defer specific payload manifesting as late as possible and/or change manifest assignments in response to delivery issues while maintaining lander cadence is essential; common interface standards are an enabling feature.",
+   "parent": "OD-1",
+   "order": 2,
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Surface Access and Cargo Delivery",
+    "quote": "the ability to defer specific payload manifesting as late in the flow as possible"
+   }
+  },
+  {
+   "id": "DC-SA-3",
+   "name": "Landing site designation",
+   "kind": "DomainConsideration",
+   "doc": "Cargo delivery will need to be directed to available landing locations as late in the process as feasible, given coordination of simultaneous human and robotic operations, deconfliction with existing infrastructure and seasonal lighting; necessary for robust manifesting.",
+   "parent": "OD-1",
+   "order": 3,
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Surface Access and Cargo Delivery",
+    "quote": "Moon Base cargo delivery will need to be directed to available landing locations as late in the process as feasible"
+   }
+  },
+  {
+   "id": "DC-SA-4",
+   "name": "Risk tolerance by cargo value",
+   "kind": "DomainConsideration",
+   "doc": "Cargo value and criticality vary; high value items such as a habitat may require higher NASA insight/integration than lower value items like a less costly power system not in the critical path.",
+   "parent": "OD-1",
+   "order": 4,
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Surface Access and Cargo Delivery",
+    "quote": "Cargo value and criticality will vary significantly across Moon Base needs."
+   }
+  },
+  {
+   "id": "DC-SA-5",
+   "name": "Offloading and robotic interfaces",
+   "kind": "DomainConsideration",
+   "doc": "Most delivered cargo must either be offloaded to the surface by the lander or provide safe clearance and access points for surface-based offloading; to be considered early as mid-scale and large landing capabilities are developed.",
+   "parent": "OD-1",
+   "order": 5,
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Surface Access and Cargo Delivery",
+    "quote": "Most cargo, once delivered, will need to either be offloaded to the surface by the lander or provide safe clearance"
+   }
+  },
+  {
+   "id": "DC-SA-P1",
+   "name": "Phase 1 cargo mass under 1 to 2 tons",
+   "kind": "DomainConsideration",
+   "doc": "Phase 1 payloads require lander-integrated deployment systems or small robotic mobility for offloading; with cargo mass generally under 1-2 tons, early landers (CLPS missions) support scouting, surface characterization, small rover deployment and early power and logistics demonstrations.",
+   "parent": "OD-1",
+   "order": 6,
+   "attributes": {
+    "cargoMass": {
+     "value": 1,
+     "unit": "t",
+     "op": "<",
+     "max": 2
+    }
+   },
+   "links": [
+    {
+     "rel": "in",
+     "to": "PH-1",
+     "stated": true
+    },
+    {
+     "rel": "uses",
+     "to": "CLPS",
+     "stated": true
+    },
+    {
+     "rel": "about",
+     "to": "KPP-01",
+     "stated": false,
+     "note": "phase KPP"
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Surface Access and Cargo Delivery > Phase 1: Early Access and Demonstration Deliveries",
+    "quote": "With cargo mass generally under 1–2 tons, early landers support initial scouting"
+   }
+  },
+  {
+   "id": "DC-SA-P2",
+   "name": "Phase 2 routine 2 to 5 ton deliveries",
+   "kind": "DomainConsideration",
+   "doc": "Phase 2 transitions to multi-ton cargo landers routinely delivering 2-5 tons of surface systems per mission (power nodes, communications, mobility, logistics pallets), with multiple dissimilar vendors, improving precision and reliability, and distributed emplacement across multiple South Pole locations.",
+   "parent": "OD-1",
+   "order": 7,
+   "attributes": {
+    "cargoMassPerMission": {
+     "value": 2,
+     "unit": "t",
+     "max": 5
+    }
+   },
+   "links": [
+    {
+     "rel": "in",
+     "to": "PH-2",
+     "stated": true
+    },
+    {
+     "rel": "uses",
+     "to": "EC-CT",
+     "stated": false
+    },
+    {
+     "rel": "about",
+     "to": "KPP-02",
+     "stated": false,
+     "note": "phase KPP"
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Surface Access and Cargo Delivery > Phase 2: Mid-Size Cargo Delivery",
+    "quote": "multi-ton cargo landers capable of routinely delivering 2–5 tons of surface systems per mission"
+   }
+  },
+  {
+   "id": "DC-SA-P2-OFF",
+   "name": "Phase 2 offloading by lander or surface mobility",
+   "kind": "DomainConsideration",
+   "doc": "Robotic cargo mobility assets retrieve pallets from landers and move them to designated sites; offloading may be performed by the lander or surface-based mobility systems, with robotic manipulation and autonomous cargo handling crucial.",
+   "parent": "OD-1",
+   "order": 8,
+   "links": [
+    {
+     "rel": "in",
+     "to": "PH-2",
+     "stated": true
+    },
+    {
+     "rel": "uses",
+     "to": "EC-UM",
+     "stated": false
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Surface Access and Cargo Delivery > Phase 2: Mid-Size Cargo Delivery",
+    "quote": "robotic manipulation and autonomous cargo handling are crucial capabilities"
+   }
+  },
+  {
+   "id": "DC-SA-P3",
+   "name": "Phase 3 high-capacity logistics backbone",
+   "kind": "DomainConsideration",
+   "doc": "By Phase 3 cargo landers are a high-capacity reliable logistics backbone delivering large elements; mature operations depend on robust landing cadence, routine multi-ton offloading and flexible site access to central habitation and remote exploration regions.",
+   "parent": "OD-1",
+   "order": 9,
+   "links": [
+    {
+     "rel": "in",
+     "to": "PH-3",
+     "stated": true
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Surface Access and Cargo Delivery > Phase 3: Large Cargo Delivery for Sustained Surface Operations",
+    "quote": "Mature surface operations depend on a robust landing cadence, routine multi"
+   }
+  },
+  {
+   "id": "VG-SACD",
+   "name": "Surface access and cargo delivery vignette",
+   "kind": "Vignette",
+   "doc": "In Phase 3, cargo landers of all sizes deliver Moon Base infrastructure, logistics, and other cargo, sustain payloads, offload and are decommissioned in place.",
+   "attributes": {
+    "phase": "Phase 3"
+   },
+   "links": [
+    {
+     "rel": "in",
+     "to": "OD-1",
+     "stated": true
+    },
+    {
+     "rel": "in",
+     "to": "PH-3",
+     "stated": true
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Operational Vignette: Surface Access and Cargo Delivery",
+    "quote": "In Phase 3, cargo landers of all sizes deliver Moon Base infrastructure, logistics, and other cargo."
+   }
+  },
+  {
+   "id": "VS-SACD-1",
+   "name": "Launch and transit to cislunar space",
+   "kind": "VignetteStep",
+   "doc": "The cargo lander launches and transits to cislunar space.",
+   "parent": "VG-SACD",
+   "order": 1,
+   "links": [
+    {
+     "rel": "uses",
+     "to": "EC-CT",
+     "stated": false
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Operational Vignette: Surface Access and Cargo Delivery",
+    "quote": "After a successful launch and transit to cislunar space"
+   }
+  },
+  {
+   "id": "VS-SACD-2",
+   "name": "Provide power and communications in transit",
+   "kind": "VignetteStep",
+   "doc": "During transit the cargo lander provides power and communications services to its payloads.",
+   "parent": "VG-SACD",
+   "order": 2,
+   "links": [
+    {
+     "rel": "uses",
+     "to": "EC-CT",
+     "stated": false
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Operational Vignette: Surface Access and Cargo Delivery",
+    "quote": "During transit, it provides power and communications services to its payloads."
+   }
+  },
+  {
+   "id": "VS-SACD-3",
+   "name": "Precision landing at a strategic site",
+   "kind": "VignetteStep",
+   "doc": "The cargo lander achieves precision landing at a selected strategic site.",
+   "parent": "VG-SACD",
+   "order": 3,
+   "links": [
+    {
+     "rel": "uses",
+     "to": "EC-CT",
+     "stated": false
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Operational Vignette: Surface Access and Cargo Delivery",
+    "quote": "the cargo lander achieves precision landing at a selected strategic site"
+   }
+  },
+  {
+   "id": "VS-SACD-4",
+   "name": "Sustain payloads after landing",
+   "kind": "VignetteStep",
+   "doc": "Upon landing the lander sustains payloads for a defined time: the payload's operational life or until offloading.",
+   "parent": "VG-SACD",
+   "order": 4,
+   "links": [
+    {
+     "rel": "uses",
+     "to": "EC-CT",
+     "stated": false
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Operational Vignette: Surface Access and Cargo Delivery",
+    "quote": "Upon landing, it continues to sustain these payloads for a defined amount of time."
+   }
+  },
+  {
+   "id": "VS-SACD-5",
+   "name": "Offload cargo",
+   "kind": "VignetteStep",
+   "doc": "Offloading uses on-board systems like cranes or interfaces with mobility assets.",
+   "parent": "VG-SACD",
+   "order": 5,
+   "links": [
+    {
+     "rel": "uses",
+     "to": "EC-UM",
+     "stated": false
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Operational Vignette: Surface Access and Cargo Delivery",
+    "quote": "Offloading capabilities can include on-board systems like cranes or interfaces with mobility assets."
+   }
+  },
+  {
+   "id": "VS-SACD-6",
+   "name": "Decommission cargo lander in place",
+   "kind": "VignetteStep",
+   "doc": "Initially cargo landers are decommissioned in place at the end of their operational lives.",
+   "parent": "VG-SACD",
+   "order": 6,
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Operational Vignette: Surface Access and Cargo Delivery",
+    "quote": "cargo landers are decommissioned in place at the end of their operational lives"
+   }
+  },
+  {
+   "id": "VS-SACD-7",
+   "name": "Human lander lifts off with crew",
+   "kind": "VignetteStep",
+   "doc": "Human landers loiter at their landing sites until mission end, then lift off to return crews to lunar orbit; future landers could add dedicated cargo return.",
+   "parent": "VG-SACD",
+   "order": 7,
+   "links": [
+    {
+     "rel": "uses",
+     "to": "HLS",
+     "stated": false
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Operational Vignette: Surface Access and Cargo Delivery",
+    "quote": "Human landers loiter at their landing sites until the conclusion of the mission"
+   }
+  },
+  {
+   "id": "DC-CP-1",
+   "name": "Direct-with-Earth links primary in Phase 1",
+   "kind": "DomainConsideration",
+   "doc": "During Phase 1 lunar missions rely on Direct-with-Earth (DWE) links as the primary pathway until lunar relay capabilities are operational; expanded terrestrial ground stations are required for surface users, relay downlink, large science orbiters and redundant paths for critical assets.",
+   "parent": "OD-2",
+   "order": 1,
+   "links": [
+    {
+     "rel": "in",
+     "to": "PH-1",
+     "stated": true
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Communications & Positioning, Navigation, and Timing > Communications Needs",
+    "quote": "lunar missions will initially rely on Direct-with-Earth (DWE) links as the primary communications pathway"
+   }
+  },
+  {
+   "id": "DC-CP-2",
+   "name": "Centralized surface communications stations",
+   "kind": "DomainConsideration",
+   "doc": "In Phases 2 and 3 centralized surface communications station(s) provide surface proximity communications (Wi-Fi, 5G) and alternative return link pathways, enabling more missions and higher throughput with fewer concurrent DWE or relay links.",
+   "parent": "OD-2",
+   "order": 2,
+   "links": [
+    {
+     "rel": "in",
+     "to": "PH-2",
+     "stated": true
+    },
+    {
+     "rel": "in",
+     "to": "PH-3",
+     "stated": true
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Communications & Positioning, Navigation, and Timing > Communications Needs",
+    "quote": "centralized surface communications station(s) will be erected to provide surface proximity communications (Wi-Fi, 5G) services"
+   }
+  },
+  {
+   "id": "DC-CP-3",
+   "name": "Proliferation of HD and UHD cameras",
+   "kind": "DomainConsideration",
+   "doc": "Throughout all three phases NASA intends to proliferate HD/UHD cameras to observe EVAs and infrastructure construction, growing concurrent users and return data throughput.",
+   "parent": "OD-2",
+   "order": 3,
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Communications & Positioning, Navigation, and Timing > Communications Needs",
+    "quote": "NASA intends to proliferate HD/UHD cameras across the lunar surface"
+   }
+  },
+  {
+   "id": "DC-CP-4",
+   "name": "RF links early and optical later",
+   "kind": "DomainConsideration",
+   "doc": "Early missions rely on RF links (S-, X-, Ka-Band); Phases 2 and 3 may add technologies such as optical communications terminals for higher throughput.",
+   "parent": "OD-2",
+   "order": 4,
+   "attributes": {
+    "bands": "S X Ka"
+   },
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Communications & Positioning, Navigation, and Timing > Communications Needs",
+    "quote": "early missions will rely on Radio Frequency (RF) communications links (S-, X-, Ka-Band)"
+   }
+  },
+  {
+   "id": "DC-CP-5",
+   "name": "Terrestrial PNT and onboard sensors in early Phase 1",
+   "kind": "DomainConsideration",
+   "doc": "During the initial portion of Phase 1 users rely largely on terrestrial PNT sources and onboard sensors.",
+   "parent": "OD-2",
+   "order": 5,
+   "links": [
+    {
+     "rel": "in",
+     "to": "PH-1",
+     "stated": true
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Communications & Positioning, Navigation, and Timing > Positioning, Navigation, and Timing Needs",
+    "quote": "users will be largely reliant on terrestrial PNT sources and onboard sensors"
+   }
+  },
+  {
+   "id": "DC-CP-6",
+   "name": "Lunar Augmented Navigation Service baseline",
+   "kind": "DomainConsideration",
+   "doc": "Once relays are operational the baseline navigation and timing approach is LANS: Augmented Forward Signals (AFS) transmitted continuously by multiple relay nodes; comparable to GNSS, four or more signals observed simultaneously form a full position, velocity and time solution.",
+   "parent": "OD-2",
+   "order": 6,
+   "attributes": {
+    "signalsForPVT": {
+     "value": 4,
+     "op": ">="
+    }
+   },
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Communications & Positioning, Navigation, and Timing > Positioning, Navigation, and Timing Needs",
+    "quote": "four or more signals observed simultaneously by a user can be processed to form a complete position, velocity, and time (PVT) solution"
+   }
+  },
+  {
+   "id": "DC-CP-7",
+   "name": "LANS tied to Coordinated Lunar Time",
+   "kind": "DomainConsideration",
+   "doc": "LANS must be tied to an established reference clock system representing the Coordinated Lunar Time (LTC) time scale.",
+   "parent": "OD-2",
+   "order": 7,
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Communications & Positioning, Navigation, and Timing > Positioning, Navigation, and Timing Needs",
+    "quote": "LANS must be tied to an established reference clock system representing the Coordinated Lunar Time (LTC) time scale"
+   }
+  },
+  {
+   "id": "DC-CP-8",
+   "name": "Surface positioning within 10 m",
+   "kind": "DomainConsideration",
+   "doc": "LANS signals combined with an onboard IMU should enable lunar surface positioning to within 10 m.",
+   "parent": "OD-2",
+   "order": 8,
+   "attributes": {
+    "positionAccuracy": {
+     "value": 10,
+     "unit": "m",
+     "op": "<="
+    }
+   },
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Communications & Positioning, Navigation, and Timing > Positioning, Navigation, and Timing Needs",
+    "quote": "should be sufficient to enable lunar surface positioning to within 10 m"
+   }
+  },
+  {
+   "id": "DC-CP-9",
+   "name": "Augmented sensing for sub-10 m needs",
+   "kind": "DomainConsideration",
+   "doc": "Hazard avoidance or proximity operations needing position knowledge better than 10 m require augmenting LANS radiometric observables with sensors such as LiDAR and cameras.",
+   "parent": "OD-2",
+   "order": 9,
+   "attributes": {
+    "positionKnowledge": {
+     "value": 10,
+     "unit": "m",
+     "op": "<"
+    }
+   },
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Communications & Positioning, Navigation, and Timing > Positioning, Navigation, and Timing Needs",
+    "quote": "position knowledge requirements of less than 10 m will require users to augment LANS radiometric observables"
+   }
+  },
+  {
+   "id": "DC-CP-10",
+   "name": "PNT evolves by more relays and clocks",
+   "kind": "DomainConsideration",
+   "doc": "PNT capabilities evolve primarily by expanding relay assets and reliable reference clock sources for increased availability and navigation accuracy.",
+   "parent": "OD-2",
+   "order": 10,
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Communications & Positioning, Navigation, and Timing > Positioning, Navigation, and Timing Needs",
+    "quote": "expanding the number of relay assets and reliable reference clock sources"
+   }
+  },
+  {
+   "id": "DC-CP-P1",
+   "name": "Phase 1 self-contained communication nodes",
+   "kind": "DomainConsideration",
+   "doc": "Phase 1 relies on DWE and initial local relay demonstrations; assets operate as self-contained nodes emphasizing connectivity over coverage, and generate knowledge on terrain, shadowing, thermal environments and local RF behavior for future placement.",
+   "parent": "OD-2",
+   "order": 11,
+   "links": [
+    {
+     "rel": "in",
+     "to": "PH-1",
+     "stated": true
+    },
+    {
+     "rel": "about",
+     "to": "KPP-03",
+     "stated": false,
+     "note": "phase KPP"
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Communications & Positioning, Navigation, and Timing > Phase 1: Initial Direct‑with‑Earth and Local Communications",
+    "quote": "Initial architectures emphasize connectivity over widespread coverage"
+   }
+  },
+  {
+   "id": "DC-CP-P2",
+   "name": "Phase 2 regional coverage and shared wireless",
+   "kind": "DomainConsideration",
+   "doc": "Surface-deployed assets introduce regional coverage and improved bandwidth; distributed nodes route traffic across early power microgrids; local 5G/Wi-Fi reduces landed mass by letting assets rely on shared infrastructure rather than independent high-power communications systems.",
+   "parent": "OD-2",
+   "order": 12,
+   "links": [
+    {
+     "rel": "in",
+     "to": "PH-2",
+     "stated": true
+    },
+    {
+     "rel": "about",
+     "to": "KPP-04",
+     "stated": false,
+     "note": "phase KPP"
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Communications & Positioning, Navigation, and Timing > Phase 2: Regional Surface Communications Infrastructure",
+    "quote": "Local wireless capabilities (5G/Wi‑Fi) begin reducing landed mass requirements"
+   }
+  },
+  {
+   "id": "DC-CP-P3",
+   "name": "Phase 3 integrated surface and orbital network",
+   "kind": "DomainConsideration",
+   "doc": "Communications mature into a fully integrated surface-and-orbital network: continuous high-bandwidth local connectivity, UHD video, high-accuracy PNT, persistent coverage and redundant pathways for critical data.",
+   "parent": "OD-2",
+   "order": 13,
+   "links": [
+    {
+     "rel": "in",
+     "to": "PH-3",
+     "stated": true
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Communications & Positioning, Navigation, and Timing > Phase 3: Integrated Communications Network for Sustained Human Presence",
+    "quote": "communications capabilities mature into a fully integrated surface"
+   }
+  },
+  {
+   "id": "VG-COMM",
+   "name": "Communications vignette",
+   "kind": "Vignette",
+   "doc": "In Phase 3 complementary surface, orbital and Earth-based systems meet all lunar needs; analogous to a phone using WiFi at home, 5G around town and satellite in remote areas, balancing power usage, throughput and quality of service.",
+   "attributes": {
+    "phase": "Phase 3"
+   },
+   "links": [
+    {
+     "rel": "in",
+     "to": "OD-2",
+     "stated": true
+    },
+    {
+     "rel": "in",
+     "to": "PH-3",
+     "stated": true
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Communications & Positioning, Navigation, and Timing > Operational Vignette: Communications",
+    "quote": "complementary surface, orbital and Earth based systems working together to meet all lunar needs"
+   }
+  },
+  {
+   "id": "VS-COMM-1",
+   "name": "Surface wireless in infrastructure areas",
+   "kind": "VignetteStep",
+   "doc": "Within centralized infrastructure areas low-power high-throughput surface wireless meets user needs with surplus for concurrent real-time video streams.",
+   "parent": "VG-COMM",
+   "order": 1,
+   "links": [
+    {
+     "rel": "uses",
+     "to": "EC-CPNT",
+     "stated": false
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Communications & Positioning, Navigation, and Timing > Operational Vignette: Communications",
+    "quote": "low-power, high throughput surface wireless communications will robustly meet the needs of users"
+   }
+  },
+  {
+   "id": "VS-COMM-2",
+   "name": "Off-surface RF between infrastructure areas",
+   "kind": "VignetteStep",
+   "doc": "As assets move between infrastructure areas off-surface RF technologies provide communication and navigation services.",
+   "parent": "VG-COMM",
+   "order": 2,
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Communications & Positioning, Navigation, and Timing > Operational Vignette: Communications",
+    "quote": "As assets move between infrastructure areas, off-surface RF technologies provide the services needed to communicate and navigate"
+   }
+  },
+  {
+   "id": "VS-COMM-3",
+   "name": "Switch back to surface wireless",
+   "kind": "VignetteStep",
+   "doc": "Assets switch back to surface wireless networks when within range of the infrastructure site.",
+   "parent": "VG-COMM",
+   "order": 3,
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Communications & Positioning, Navigation, and Timing > Operational Vignette: Communications",
+    "quote": "switching back to surface wireless networks when within range of the infrastructure site"
+   }
+  },
+  {
+   "id": "VS-COMM-4",
+   "name": "Relays connect sites and trunk to Earth",
+   "kind": "VignetteStep",
+   "doc": "Relay services connect multiple infrastructure sites and provide the trunk link back to Earth.",
+   "parent": "VG-COMM",
+   "order": 4,
+   "links": [
+    {
+     "rel": "uses",
+     "to": "LCRNS",
+     "stated": false
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Communications & Positioning, Navigation, and Timing > Operational Vignette: Communications",
+    "quote": "Relay services provide the connection of multiple infrastructure sites as well as the trunk link capability back to Earth."
+   }
+  },
+  {
+   "id": "EF-SP-DARK",
+   "name": "South Pole annual darkness",
+   "kind": "EnvironmentFact",
+   "doc": "Only <0.1% of the South Pole region experiences fewer than ~354 hours (14 days) of annual darkness.",
+   "attributes": {
+    "areaFraction": {
+     "value": 0.1,
+     "unit": "percent",
+     "op": "<"
+    },
+    "annualDarkness": {
+     "value": 354,
+     "unit": "h",
+     "op": "<"
+    }
+   },
+   "links": [
+    {
+     "rel": "about",
+     "to": "OD-3",
+     "stated": true,
+     "note": "drives power planning"
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Power",
+    "quote": "of the South Pole region experiences fewer than ~354 hours (14 days) of annual darkness"
+   }
+  },
+  {
+   "id": "DC-PW-0",
+   "name": "Crewed stays in illumination and uncrewed night survival",
+   "kind": "DomainConsideration",
+   "doc": "Crewed surface stays occur during extended illumination and night-time survival is performed by uncrewed assets, driving sizing of energy storage and autonomy across the grid.",
+   "parent": "OD-3",
+   "order": 0,
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Power",
+    "quote": "Crewed surface stays occur during extended illumination, and night"
+   }
+  },
+  {
+   "id": "DC-PW-A1",
+   "name": "Access to nonideal or previously unreachable sites",
+   "kind": "DomainConsideration",
+   "doc": "Power infrastructure planning must account for: Access to nonideal or previously unreachable sites",
+   "parent": "OD-3",
+   "order": 1,
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Power",
+    "quote": "Access to nonideal or previously unreachable sites"
+   }
+  },
+  {
+   "id": "DC-PW-A2",
+   "name": "Reduced onboard storage mass",
+   "kind": "DomainConsideration",
+   "doc": "Power infrastructure planning must account for: Reduced onboard storage mass",
+   "parent": "OD-3",
+   "order": 2,
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Power",
+    "quote": "Reduced onboard storage mass"
+   }
+  },
+  {
+   "id": "DC-PW-A3",
+   "name": "Operations in seasonal and terrain-driven darkness",
+   "kind": "DomainConsideration",
+   "doc": "Power infrastructure planning must account for: Operations in seasonal and terrain-driven darkness",
+   "parent": "OD-3",
+   "order": 3,
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Power",
+    "quote": "Operations in seasonal and terrain-driven darkness"
+   }
+  },
+  {
+   "id": "DC-PW-A4",
+   "name": "Robotic activities and infrastructure buildup",
+   "kind": "DomainConsideration",
+   "doc": "Power infrastructure planning must account for: Robotic activities and infrastructure buildup",
+   "parent": "OD-3",
+   "order": 4,
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Power",
+    "quote": "Robotic activities and infrastructure buildup"
+   }
+  },
+  {
+   "id": "DC-PW-A5",
+   "name": "Scalable architecture enabling base growth",
+   "kind": "DomainConsideration",
+   "doc": "Power infrastructure planning must account for: Scalable architecture enabling base growth",
+   "parent": "OD-3",
+   "order": 5,
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Power",
+    "quote": "Scalable architecture enabling base growth"
+   }
+  },
+  {
+   "id": "DC-PW-A6",
+   "name": "Distinct surface site types",
+   "kind": "DomainConsideration",
+   "doc": "Power infrastructure planning must account for: Distinct surface site types, including distributed remote exploration regions and the central habitation region, each with different power loads, interfaces and distribution needs.",
+   "parent": "OD-3",
+   "order": 6,
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Power",
+    "quote": "Distinct surface site types, including distributed remote exploration regions and the central habitation region"
+   }
+  },
+  {
+   "id": "DC-PW-F1",
+   "name": "Dissimilar redundancy of power sources",
+   "kind": "DomainConsideration",
+   "doc": "Use multiple power sources or technologies to adapt to different locations, advance the state of the art and enable human rating or other safety considerations.",
+   "parent": "OD-3",
+   "order": 7,
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Power",
+    "quote": "The system should use multiple power sources or technologies to adapt to different locations"
+   }
+  },
+  {
+   "id": "DC-PW-F2",
+   "name": "Power distribution across locations",
+   "kind": "DomainConsideration",
+   "doc": "Distribute power across multiple locations by direct connections (e.g., cabling) or other means (e.g., power beaming).",
+   "parent": "OD-3",
+   "order": 8,
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Power",
+    "quote": "The system needs to distribute power across multiple locations"
+   }
+  },
+  {
+   "id": "DC-PW-F3",
+   "name": "Mass efficiency of energy storage",
+   "kind": "DomainConsideration",
+   "doc": "Energy storage (batteries and RFCs) is one of the largest mass drivers; integrated onboard storage may be 25-50% of a self-sufficient single element's landed mass; robustness to mix technologies by risk tolerance, readiness and mass efficiency is essential.",
+   "parent": "OD-3",
+   "order": 9,
+   "attributes": {
+    "storageMassFraction": {
+     "value": 25,
+     "unit": "percent",
+     "max": 50
+    }
+   },
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Power",
+    "quote": "may represent 25–50% of a self-sufficient single element"
+   }
+  },
+  {
+   "id": "DC-PW-F4",
+   "name": "User interface and standards",
+   "kind": "DomainConsideration",
+   "doc": "Central interfaces enable multiple systems to connect to external power; interoperability and standards at interface definition are critical.",
+   "parent": "OD-3",
+   "order": 10,
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Power",
+    "quote": "The system should include central interfaces that enable multiple systems to connect to external power."
+   }
+  },
+  {
+   "id": "DC-PW-F5",
+   "name": "Power interface standards",
+   "kind": "DomainConsideration",
+   "doc": "Must include 3 kV high-voltage grid connections, 120 VDC direct-to-user interfaces up to 6 kW, <500 W wireless inductive charging for small mobile assets, and standardized dust-tolerant LSPEC connectors.",
+   "parent": "OD-3",
+   "order": 11,
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Power",
+    "quote": "Power interface standards: Must include 3 kV high"
+   }
+  },
+  {
+   "id": "DC-PW-F6",
+   "name": "Autonomous manipulation and connectivity",
+   "kind": "DomainConsideration",
+   "doc": "External power must be in place before crew arrive and support robotic operations between sorties, requiring autonomous systems that manipulate, deploy and connect power systems without humans.",
+   "parent": "OD-3",
+   "order": 12,
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Power",
+    "quote": "External power will need to be in place before crew arrive"
+   }
+  },
+  {
+   "id": "IS-GRID",
+   "name": "High-voltage grid connection",
+   "kind": "InterfaceStandard",
+   "doc": "3 kV high-voltage grid connections.",
+   "parent": "DC-PW-F5",
+   "order": 1,
+   "attributes": {
+    "voltage": {
+     "value": 3,
+     "unit": "kV"
+    }
+   },
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Power",
+    "quote": "3 kV high"
+   }
+  },
+  {
+   "id": "IS-DTU",
+   "name": "Direct-to-user interface",
+   "kind": "InterfaceStandard",
+   "doc": "120 VDC direct-to-user interfaces up to 6 kW.",
+   "parent": "DC-PW-F5",
+   "order": 2,
+   "attributes": {
+    "voltage": {
+     "value": 120,
+     "unit": "V"
+    },
+    "current": "DC",
+    "power": {
+     "value": 6,
+     "unit": "kW",
+     "op": "<="
+    }
+   },
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Power",
+    "quote": "120 VDC direct"
+   }
+  },
+  {
+   "id": "IS-WIRELESS",
+   "name": "Wireless inductive charging",
+   "kind": "InterfaceStandard",
+   "doc": "<500 W wireless inductive charging for small mobile assets.",
+   "parent": "DC-PW-F5",
+   "order": 3,
+   "attributes": {
+    "power": {
+     "value": 500,
+     "unit": "W",
+     "op": "<"
+    }
+   },
+   "links": [
+    {
+     "rel": "uses",
+     "to": "EC-UM",
+     "stated": false,
+     "note": "small mobile assets"
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Power",
+    "quote": "<500 W wireless inductive charging for small mobile assets"
+   }
+  },
+  {
+   "id": "IS-LSPEC",
+   "name": "LSPEC connector",
+   "kind": "InterfaceStandard",
+   "doc": "Standardized dust-tolerant LSPEC connectors provide the common interface for habitats, mobility systems, logistics carriers and science payloads.",
+   "parent": "DC-PW-F5",
+   "order": 4,
+   "attributes": {
+    "dustTolerant": true
+   },
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Power",
+    "quote": "Standardized dust"
+   }
+  },
+  {
+   "id": "DC-PW-P1",
+   "name": "Phase 1 self-sufficient power",
+   "kind": "DomainConsideration",
+   "doc": "Phase 1 elements generate and store their own energy (solar arrays, batteries, fuel cells) sized to survive darkness; demonstrations evaluate distribution to small numbers of users; early operations may use landers as interim survive-the-night power before utility nodes.",
+   "parent": "OD-3",
+   "order": 13,
+   "links": [
+    {
+     "rel": "in",
+     "to": "PH-1",
+     "stated": true
+    },
+    {
+     "rel": "about",
+     "to": "KPP-05",
+     "stated": false,
+     "note": "phase KPP"
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Power > Phase 1: Self-Contained Power and Early Demonstrations",
+    "quote": "Elements in Phase 1 are self-sufficient from a power perspective."
+   }
+  },
+  {
+   "id": "DC-PW-P2-SOLAR",
+   "name": "Phase 2 elevated solar power assets",
+   "kind": "DomainConsideration",
+   "doc": "Solar-based assets at key sites use elevated arrays to capture low-angle sunlight with storage sized for long shadows; low-voltage interfaces serve mobility charging, hibernation and cargo; high-voltage interfaces serve early grid concepts; power units can augment communications via embedded wired data pathways.",
+   "parent": "OD-3",
+   "order": 14,
+   "links": [
+    {
+     "rel": "in",
+     "to": "PH-2",
+     "stated": true
+    },
+    {
+     "rel": "about",
+     "to": "KPP-06",
+     "stated": false,
+     "note": "phase KPP"
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Power > Phase 2: Distributed Power Nodes and Regional Power Support",
+    "quote": "Solar-based assets use elevated solar arrays to capture low-angle sunlight"
+   }
+  },
+  {
+   "id": "DC-PW-P2-NUC",
+   "name": "Phase 2 initial nuclear surface power",
+   "kind": "DomainConsideration",
+   "doc": "Phase 2 introduces initial nuclear surface power, supplying at least one central site with a system that can scale beyond ten kilowatts through fission or aggregation of other technologies.",
+   "parent": "OD-3",
+   "order": 15,
+   "attributes": {
+    "power": {
+     "value": 10,
+     "unit": "kW",
+     "op": ">"
+    },
+    "centralSites": {
+     "value": 1,
+     "op": ">="
+    }
+   },
+   "links": [
+    {
+     "rel": "in",
+     "to": "PH-2",
+     "stated": true
+    },
+    {
+     "rel": "uses",
+     "to": "LR1",
+     "stated": false
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Power > Phase 2: Distributed Power Nodes and Regional Power Support",
+    "quote": "supplying at least one central site with a system that can scale beyond ten kilowatts"
+   }
+  },
+  {
+   "id": "DC-PW-P2-LAYOUT",
+   "name": "Phase 2 central multi-user and remote auxiliary power",
+   "kind": "DomainConsideration",
+   "doc": "Phase 2 could emplace a larger multi-user power system at the central habitation region and smaller auxiliary systems at remote exploration regions for utilization and mobility survive-the-night.",
+   "parent": "OD-3",
+   "order": 16,
+   "links": [
+    {
+     "rel": "in",
+     "to": "PH-2",
+     "stated": true
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Power > Phase 2: Distributed Power Nodes and Regional Power Support",
+    "quote": "emplace a larger multi-user power system at the central habitation region"
+   }
+  },
+  {
+   "id": "DC-PW-P3-BIDIR",
+   "name": "Phase 3 bidirectional power exchange",
+   "kind": "DomainConsideration",
+   "doc": "Surface power stations support bidirectional exchange, letting assets draw from and feed excess power back into the grid; not all systems need bidirectional interfaces.",
+   "parent": "OD-3",
+   "order": 17,
+   "links": [
+    {
+     "rel": "in",
+     "to": "PH-3",
+     "stated": true
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Power > Phase 3: Integrated Surface Power Networks",
+    "quote": "surface power stations will support bidirectional power exchange"
+   }
+  },
+  {
+   "id": "DC-PW-P3-ISRU",
+   "name": "Large-scale ISRU needs hundreds of kilowatts",
+   "kind": "DomainConsideration",
+   "doc": "Large-scale in-situ resource utilization requires hundreds of kilowatts; a scalable grid can grow to accommodate it.",
+   "parent": "OD-3",
+   "order": 18,
+   "attributes": {
+    "power": {
+     "value": 100,
+     "unit": "kW",
+     "op": ">="
+    }
+   },
+   "links": [
+    {
+     "rel": "in",
+     "to": "PH-3",
+     "stated": true
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Power > Phase 3: Integrated Surface Power Networks",
+    "quote": "large-scale in-situ resource utilization require hundreds of kilowatts"
+   }
+  },
+  {
+   "id": "VG-PWR",
+   "name": "Power vignette",
+   "kind": "Vignette",
+   "doc": "In Phase 3 two complementary systems, the central grid and distributed remote power sites, enable year-round crewed and uncrewed operations.",
+   "attributes": {
+    "phase": "Phase 3"
+   },
+   "links": [
+    {
+     "rel": "in",
+     "to": "OD-3",
+     "stated": true
+    },
+    {
+     "rel": "in",
+     "to": "PH-3",
+     "stated": true
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Power > Capability Vignette: Power",
+    "quote": "supports sustained operations through two complementary systems working together across the lunar surface"
+   }
+  },
+  {
+   "id": "VS-PWR-1",
+   "name": "Central grid with co-routed power and fiber",
+   "kind": "VignetteStep",
+   "doc": "In the central habitation area an integrated grid provides generation, storage, distribution and data via co-routed high-voltage and fiberoptic lines.",
+   "parent": "VG-PWR",
+   "order": 1,
+   "links": [
+    {
+     "rel": "uses",
+     "to": "EC-PWR",
+     "stated": false
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Power > Capability Vignette: Power",
+    "quote": "co‑routed high‑voltage and fiberoptic lines"
+   }
+  },
+  {
+   "id": "VS-PWR-2",
+   "name": "Grid-connected assets receive stable power",
+   "kind": "VignetteStep",
+   "doc": "Grid-connected assets receive power for life support, logistics transfer, science and mobility charging; smart grid functions manage load across illumination and shadow.",
+   "parent": "VG-PWR",
+   "order": 2,
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Power > Capability Vignette: Power",
+    "quote": "smart grid functions managing load across variable illumination conditions"
+   }
+  },
+  {
+   "id": "VS-PWR-3",
+   "name": "Remote regions operate independent power sites",
+   "kind": "VignetteStep",
+   "doc": "Remote exploration regions field their own generation, storage, distribution and data, supporting hibernation, payloads, logistics storage and utilization.",
+   "parent": "VG-PWR",
+   "order": 3,
+   "links": [
+    {
+     "rel": "uses",
+     "to": "EC-PWR",
+     "stated": false
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Power > Capability Vignette: Power",
+    "quote": "remote exploration regions operate as independent surface power sites"
+   }
+  },
+  {
+   "id": "VS-PWR-4",
+   "name": "Mobility deploys and connects power units",
+   "kind": "VignetteStep",
+   "doc": "Mobility systems deploy, reposition and connect remote power units without dependence on the central grid.",
+   "parent": "VG-PWR",
+   "order": 4,
+   "links": [
+    {
+     "rel": "uses",
+     "to": "EC-UM",
+     "stated": false
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Power > Capability Vignette: Power",
+    "quote": "Mobility systems deploy, reposition, and connect these power units as needed"
+   }
+  },
+  {
+   "id": "DC-MO-0",
+   "name": "Compatibility with landers power and cargo",
+   "kind": "DomainConsideration",
+   "doc": "Mobility and robotics systems must be compatible with other infrastructures including landers, power and cargo in a symbiotic development.",
+   "parent": "OD-4",
+   "order": 0,
+   "links": [
+    {
+     "rel": "about",
+     "to": "OD-1",
+     "stated": true,
+     "note": "compatibility"
+    },
+    {
+     "rel": "about",
+     "to": "OD-3",
+     "stated": true,
+     "note": "compatibility"
+    },
+    {
+     "rel": "about",
+     "to": "OD-5",
+     "stated": true,
+     "note": "compatibility"
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Mobility",
+    "quote": "The systems will need to be compatible with other infrastructures including landers, power, and cargo"
+   }
+  },
+  {
+   "id": "DC-MO-D1",
+   "name": "Crew mobility demand",
+   "kind": "DomainConsideration",
+   "doc": "Transport of 2 crew in EVA suits with tooling; total masses ~1000 kg; 10-20 km per EVA use; aggregate 100s of km per surface mission lunar month; higher demand for speed and safety; traverses of up to 20 deg slope.",
+   "parent": "OD-4",
+   "order": 1,
+   "attributes": {
+    "crew": 2,
+    "mass": {
+     "value": 1000,
+     "unit": "kg"
+    },
+    "rangePerUse": {
+     "value": 10,
+     "unit": "km",
+     "max": 20
+    },
+    "aggregateRangePerMonth": {
+     "value": 100,
+     "unit": "km",
+     "op": ">="
+    },
+    "slope": {
+     "value": 20,
+     "unit": "deg",
+     "op": "<="
+    }
+   },
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Mobility > Surface Transportation Demand",
+    "quote": "Transport of 2 crew members in EVA spacesuits and associated tooling and equipment."
+   }
+  },
+  {
+   "id": "DC-MO-D2",
+   "name": "Cargo mobility demand",
+   "kind": "DomainConsideration",
+   "doc": "Cargo from 10s of kg science payloads to tons of crew commodities and logistics, plus maneuvering infrastructure; loaded operations 5-10 km per use; heavy cargo up to 15 deg within a region or 20 deg between regions.",
+   "parent": "OD-4",
+   "order": 2,
+   "attributes": {
+    "payloadMass": {
+     "value": 10,
+     "unit": "kg",
+     "op": ">="
+    },
+    "rangePerUse": {
+     "value": 5,
+     "unit": "km",
+     "max": 10
+    },
+    "slopeWithinRegion": {
+     "value": 15,
+     "unit": "deg",
+     "op": "<="
+    },
+    "slopeBetweenRegions": {
+     "value": 20,
+     "unit": "deg",
+     "op": "<="
+    }
+   },
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Mobility > Surface Transportation Demand",
+    "quote": "These activities may need to support loaded operations in the 5 to 10km range per use"
+   }
+  },
+  {
+   "id": "DC-MO-D3",
+   "name": "Robotic cargo manipulation demand",
+   "kind": "DomainConsideration",
+   "doc": "Lower scale: payloads from single to tens of kilograms with fine alignment for installation, deployment, connection or removal; higher scale: load or offload multi-ton cargo from landers or mobility with coarser alignment.",
+   "parent": "OD-4",
+   "order": 3,
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Mobility > Surface Transportation Demand",
+    "quote": "Support to interact with payloads ranging from single to tens of kilograms with fine alignment"
+   }
+  },
+  {
+   "id": "DC-MO-D4",
+   "name": "Surface preparation and regolith manipulation demand",
+   "kind": "DomainConsideration",
+   "doc": "Addressing hazards, dust mitigation and terrain manipulation; mobility supporting robotics to manipulate or transform local features may need multi-ton cargo capability, high power and equipment positioning; construction or regolith transformation may drive specific capabilities.",
+   "parent": "OD-4",
+   "order": 4,
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Mobility > Surface Transportation Demand",
+    "quote": "Mobility systems supporting robotics to manipulate, transport or otherwise transform local features"
+   }
+  },
+  {
+   "id": "DC-MO-D5",
+   "name": "Element scale transport demand",
+   "kind": "DomainConsideration",
+   "doc": "Human scale systems (habitation modules, power systems including nuclear) need purpose-built large-scale transport; drivers are interoperability for modules over 10 tons over 5-10 km with coarse and fine alignment for surface mating.",
+   "parent": "OD-4",
+   "order": 5,
+   "attributes": {
+    "moduleMass": {
+     "value": 10,
+     "unit": "t",
+     "op": ">"
+    },
+    "range": {
+     "value": 5,
+     "unit": "km",
+     "max": 10
+    }
+   },
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Mobility > Surface Transportation Demand",
+    "quote": "interoperability for modules more than 10 tons over 5 to 10 km"
+   }
+  },
+  {
+   "id": "DC-MO-E1",
+   "name": "Lighting influence on mobility",
+   "kind": "DomainConsideration",
+   "doc": "Operate or sustain systems through temperature extremes and manage onboard power through sustained shadows; external power interface as mitigation; extreme lighting for sensors.",
+   "parent": "OD-4",
+   "order": 6,
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Mobility > Environmental Influences",
+    "quote": "Ability to operate or sustain systems through resulting extremes of temperature"
+   }
+  },
+  {
+   "id": "DC-MO-E2",
+   "name": "Terrain influence on mobility",
+   "kind": "DomainConsideration",
+   "doc": "Operate across a wide range of slopes, conditions and hazards; detect, manage or avoid boulders, rocks, slope and traction issues within vehicle tolerances.",
+   "parent": "OD-4",
+   "order": 7,
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Mobility > Environmental Influences",
+    "quote": "Ability to detect, manage, or avoid boulders, rocks or conditions"
+   }
+  },
+  {
+   "id": "DC-MO-E3",
+   "name": "Regolith interaction influence on mobility",
+   "kind": "DomainConsideration",
+   "doc": "Operate for necessary lifetimes despite geotechnical and electrostatic regolith properties, known and unknown, and abrasion.",
+   "parent": "OD-4",
+   "order": 8,
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Mobility > Environmental Influences",
+    "quote": "in the presence of geotechnical and electrostatic properties of lunar regolith"
+   }
+  },
+  {
+   "id": "DC-MO-PAL",
+   "name": "Palletization for mobility",
+   "kind": "DomainConsideration",
+   "doc": "The logistics palletization strategy also enables mobility and external power for utilization payloads integrated into a pallet, avoiding purpose-built rovers or heavy internal power; a flexible standard is an ISS lesson learned.",
+   "parent": "OD-4",
+   "order": 9,
+   "links": [
+    {
+     "rel": "about",
+     "to": "OD-5",
+     "stated": true,
+     "note": "refers to logistics palletization"
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Mobility > Palletization for Mobility",
+    "quote": "Technology demonstrations or other utilization payloads integrated into a pallet can also take advantage of the same ease of transportation"
+   }
+  },
+  {
+   "id": "DC-MO-P1",
+   "name": "Phase 1 self-sufficient reconnaissance mobility",
+   "kind": "DomainConsideration",
+   "doc": "Phase 1 mobility is uncrewed reconnaissance, demonstrations and initial utilization; initial crew-capable mobility expands range beyond the landing area; all systems are fully self-sufficient for power.",
+   "parent": "OD-4",
+   "order": 10,
+   "links": [
+    {
+     "rel": "in",
+     "to": "PH-1",
+     "stated": true
+    },
+    {
+     "rel": "uses",
+     "to": "LTV-HAM",
+     "stated": false
+    },
+    {
+     "rel": "about",
+     "to": "KPP-07",
+     "stated": false,
+     "note": "phase KPP"
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Mobility > Phase 1: Initial Surface Mobility",
+    "quote": "mobility systems in this phase operate as fully self-sufficient assets"
+   }
+  },
+  {
+   "id": "DC-MO-P2-CREW",
+   "name": "Phase 2 crew EVA range up to 10 km",
+   "kind": "DomainConsideration",
+   "doc": "More capable crewed mobility extends crew EVA operations up to 10 kilometers from landing or habitation sites and supports uncrewed operations between missions.",
+   "parent": "OD-4",
+   "order": 11,
+   "attributes": {
+    "evaRange": {
+     "value": 10,
+     "unit": "km",
+     "op": "<="
+    }
+   },
+   "links": [
+    {
+     "rel": "in",
+     "to": "PH-2",
+     "stated": true
+    },
+    {
+     "rel": "uses",
+     "to": "LTV",
+     "stated": false
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Mobility > Phase 2: Expanded Crew Mobility & Robotic Operations",
+    "quote": "extend crew EVA operations to distances of up to 10 kilometers from landing or habitation sites"
+   }
+  },
+  {
+   "id": "DC-MO-P2-PR",
+   "name": "Pressurized Rover range about 20 km",
+   "kind": "DomainConsideration",
+   "doc": "The Pressurized Rover combines transportation with a habitable environment, enabling multiday activities at ~20 km from fixed landing or habitation assets.",
+   "parent": "OD-4",
+   "order": 12,
+   "attributes": {
+    "range": {
+     "value": 20,
+     "unit": "km"
+    }
+   },
+   "links": [
+    {
+     "rel": "in",
+     "to": "PH-2",
+     "stated": true
+    },
+    {
+     "rel": "uses",
+     "to": "PR",
+     "stated": true
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Mobility > Phase 2: Expanded Crew Mobility & Robotic Operations",
+    "quote": "~20 km from fixed landing or habitation assets"
+   }
+  },
+  {
+   "id": "DC-MO-P2-LUR",
+   "name": "Lunar utility rovers relocate up to 2 tons",
+   "kind": "DomainConsideration",
+   "doc": "Lunar utility rovers retrieve and transport cargo between landing areas and points of use and may assist site preparation; in Phase 2 they relocate up to 2 tons; shared power enables recharging and reduces onboard storage mass.",
+   "parent": "OD-4",
+   "order": 13,
+   "attributes": {
+    "cargoMass": {
+     "value": 2,
+     "unit": "t",
+     "op": "<="
+    }
+   },
+   "links": [
+    {
+     "rel": "in",
+     "to": "PH-2",
+     "stated": true
+    },
+    {
+     "rel": "uses",
+     "to": "LUR",
+     "stated": true
+    },
+    {
+     "rel": "about",
+     "to": "KPP-08",
+     "stated": false,
+     "note": "phase KPP"
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Mobility > Phase 2: Expanded Crew Mobility & Robotic Operations",
+    "quote": "In Phase 2, these rovers will be capable of relocating up to 2 tons of cargo."
+   }
+  },
+  {
+   "id": "DC-MO-P3",
+   "name": "Phase 3 servicing utility rovers and infrastructure recharging",
+   "kind": "DomainConsideration",
+   "doc": "Utility rovers add manipulation for inspection, maintenance, repair and connecting electrical or fluid interfaces, heavier-lift transport of pallets, mated carriers and possibly habitation elements; compatible assets recharge from infrastructure, reducing power independence needs.",
+   "parent": "OD-4",
+   "order": 14,
+   "links": [
+    {
+     "rel": "in",
+     "to": "PH-3",
+     "stated": true
+    },
+    {
+     "rel": "uses",
+     "to": "LUR",
+     "stated": false
+    },
+    {
+     "rel": "about",
+     "to": "KPP-09",
+     "stated": false,
+     "note": "phase KPP"
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Mobility > Phase 3: Integrated Surface Mobility, Transport, and Servicing",
+    "quote": "Utility rovers incorporate advanced manipulation capabilities for inspection, maintenance, repair"
+   }
+  },
+  {
+   "id": "VG-MOB",
+   "name": "Mobility vignette",
+   "kind": "Vignette",
+   "doc": "Mature mobility operations interface with and enable a wide variety of capabilities; examples for power infrastructure, logistics and crewed mobility.",
+   "attributes": {
+    "phase": "Mature operations"
+   },
+   "links": [
+    {
+     "rel": "in",
+     "to": "OD-4",
+     "stated": true
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Mobility > Capability Vignette: Mobility",
+    "quote": "Mature mobility operations interface with and enable a wide variety of capabilities."
+   }
+  },
+  {
+   "id": "VG-MOB-PWR",
+   "name": "Mobility for power infrastructure vignette",
+   "kind": "Vignette",
+   "doc": "Power Infrastructure example of mature mobility operations.",
+   "parent": "VG-MOB",
+   "order": 1,
+   "attributes": {
+    "phase": "Mature operations"
+   },
+   "links": [
+    {
+     "rel": "in",
+     "to": "OD-4",
+     "stated": true
+    },
+    {
+     "rel": "in",
+     "to": "OD-3",
+     "stated": true
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Mobility > Capability Vignette: Mobility > Power Infrastructure",
+    "quote": "An integrated lunar power grid will rely extensively on robotic mobility capabilities"
+   }
+  },
+  {
+   "id": "VS-MOB-PWR-1",
+   "name": "Power system lands on cargo lander",
+   "kind": "VignetteStep",
+   "doc": "A power generation or storage system lands aboard a cargo lander.",
+   "parent": "VG-MOB-PWR",
+   "order": 1,
+   "links": [
+    {
+     "rel": "uses",
+     "to": "EC-PWR",
+     "stated": false
+    },
+    {
+     "rel": "uses",
+     "to": "EC-CT",
+     "stated": false
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Mobility > Capability Vignette: Mobility > Power Infrastructure",
+    "quote": "After a power generation or storage system lands aboard a cargo lander"
+   }
+  },
+  {
+   "id": "VS-MOB-PWR-2",
+   "name": "Mobility emplaces power system",
+   "kind": "VignetteStep",
+   "doc": "Mobility assets emplace these systems as needed.",
+   "parent": "VG-MOB-PWR",
+   "order": 2,
+   "links": [
+    {
+     "rel": "uses",
+     "to": "EC-UM",
+     "stated": false
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Mobility > Capability Vignette: Mobility > Power Infrastructure",
+    "quote": "mobility assets will emplace these systems as needed"
+   }
+  },
+  {
+   "id": "VS-MOB-PWR-3",
+   "name": "Set up connections aboard the lander",
+   "kind": "VignetteStep",
+   "doc": "If the system stays aboard the lander a mobility asset uses manipulation tools (e.g., robotic arms) to deploy cables and connect with standard interfaces and connectors.",
+   "parent": "VG-MOB-PWR",
+   "order": 3,
+   "links": [
+    {
+     "rel": "uses",
+     "to": "EC-UM",
+     "stated": false
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Mobility > Capability Vignette: Mobility > Power Infrastructure",
+    "quote": "using manipulation tools (e.g., robotic arms) to deploy cables or other transmission hardware"
+   }
+  },
+  {
+   "id": "VS-MOB-PWR-4",
+   "name": "Lay cable to other systems",
+   "kind": "VignetteStep",
+   "doc": "The mobility asset traverses and lays cable to storage systems, user interfaces or end users such as habitation systems.",
+   "parent": "VG-MOB-PWR",
+   "order": 4,
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Mobility > Capability Vignette: Mobility > Power Infrastructure",
+    "quote": "the mobility asset may traverse the lunar surface and lay cable to reach other systems"
+   }
+  },
+  {
+   "id": "VS-MOB-PWR-5",
+   "name": "Recharge at power supply location",
+   "kind": "VignetteStep",
+   "doc": "Mobility assets with onboard storage connect (physical or wireless) at designated sites and accept power from the grid.",
+   "parent": "VG-MOB-PWR",
+   "order": 5,
+   "links": [
+    {
+     "rel": "uses",
+     "to": "IS-WIRELESS",
+     "stated": false
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Mobility > Capability Vignette: Mobility > Power Infrastructure",
+    "quote": "the mobility asset will establish a connection (e.g., physical, wireless charging) and accept power from the grid"
+   }
+  },
+  {
+   "id": "VS-MOB-PWR-6",
+   "name": "Hibernate through shadow and resume",
+   "kind": "VignetteStep",
+   "doc": "The mobility system loiters or hibernates through shadowing and resumes when favorable.",
+   "parent": "VG-MOB-PWR",
+   "order": 6,
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Mobility > Capability Vignette: Mobility > Power Infrastructure",
+    "quote": "loiter or hibernate through a period of shadowing and then resume operations"
+   }
+  },
+  {
+   "id": "VG-MOB-LOG",
+   "name": "Mobility for logistics vignette",
+   "kind": "Vignette",
+   "doc": "Logistics example of mature mobility operations.",
+   "parent": "VG-MOB",
+   "order": 2,
+   "attributes": {
+    "phase": "Mature operations"
+   },
+   "links": [
+    {
+     "rel": "in",
+     "to": "OD-4",
+     "stated": true
+    },
+    {
+     "rel": "in",
+     "to": "OD-5",
+     "stated": true
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Mobility > Capability Vignette: Mobility > Logistics",
+    "quote": "Mobility is an essential dimension of logistics operations."
+   }
+  },
+  {
+   "id": "VS-MOB-LOG-1",
+   "name": "Navigate to lander and pick up cargo",
+   "kind": "VignetteStep",
+   "doc": "After a logistics lander lands a mobility asset navigates to it and picks up cargo, possibly offloading it.",
+   "parent": "VG-MOB-LOG",
+   "order": 1,
+   "links": [
+    {
+     "rel": "uses",
+     "to": "LSCL",
+     "stated": false
+    },
+    {
+     "rel": "uses",
+     "to": "EC-UM",
+     "stated": false
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Mobility > Capability Vignette: Mobility > Logistics",
+    "quote": "a mobility asset will navigate to it and pick up cargo, which can include performing an offloading function"
+   }
+  },
+  {
+   "id": "VS-MOB-LOG-2",
+   "name": "Power conditioned cargo in transit",
+   "kind": "VignetteStep",
+   "doc": "The mobility asset may power conditioned logistics or pallets while transporting them to the point of use.",
+   "parent": "VG-MOB-LOG",
+   "order": 2,
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Mobility > Capability Vignette: Mobility > Logistics",
+    "quote": "may provide power to sustain conditioned logistics or cargo pallets as it transports the cargo"
+   }
+  },
+  {
+   "id": "VS-MOB-LOG-3",
+   "name": "Connect containers to power at point of use",
+   "kind": "VignetteStep",
+   "doc": "At the point of use it may connect containers or pallets to a power source until crew use.",
+   "parent": "VG-MOB-LOG",
+   "order": 3,
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Mobility > Capability Vignette: Mobility > Logistics",
+    "quote": "it may manipulate connections to connect containers or pallets to a power source"
+   }
+  },
+  {
+   "id": "VS-MOB-LOG-4",
+   "name": "Remove waste and used containers",
+   "kind": "VignetteStep",
+   "doc": "Mobility assets may move waste, used logistics and containers to disposal or decommissioning sites.",
+   "parent": "VG-MOB-LOG",
+   "order": 4,
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Mobility > Capability Vignette: Mobility > Logistics",
+    "quote": "aid in the removal of waste, used logistics, and containers by moving them to disposal or decommissioning sites"
+   }
+  },
+  {
+   "id": "VG-MOB-CREW",
+   "name": "Crewed mobility vignette",
+   "kind": "Vignette",
+   "doc": "Crewed Mobility example of mature mobility operations.",
+   "parent": "VG-MOB",
+   "order": 3,
+   "attributes": {
+    "phase": "Mature operations"
+   },
+   "links": [
+    {
+     "rel": "in",
+     "to": "OD-4",
+     "stated": true
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Mobility > Capability Vignette: Mobility > Crewed Mobility",
+    "quote": "Crewed mobility significantly expands astronauts’ capabilities"
+   }
+  },
+  {
+   "id": "VS-MOB-CREW-1",
+   "name": "Pick up crew at human lander",
+   "kind": "VignetteStep",
+   "doc": "A crewed mobility asset navigates autonomously to the human lander and transports crew to a habitat.",
+   "parent": "VG-MOB-CREW",
+   "order": 1,
+   "links": [
+    {
+     "rel": "uses",
+     "to": "HLS",
+     "stated": false
+    },
+    {
+     "rel": "uses",
+     "to": "EC-CM",
+     "stated": false
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Mobility > Capability Vignette: Mobility > Crewed Mobility",
+    "quote": "navigate autonomously to the human lander to pick crew members up and transport them to a habitat"
+   }
+  },
+  {
+   "id": "VS-MOB-CREW-2",
+   "name": "Pressurized mobility provides habitation",
+   "kind": "VignetteStep",
+   "doc": "Pressurized mobility assets like the Pressurized Rover provide both habitation and mobility.",
+   "parent": "VG-MOB-CREW",
+   "order": 2,
+   "links": [
+    {
+     "rel": "uses",
+     "to": "PR",
+     "stated": true
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Mobility > Capability Vignette: Mobility > Crewed Mobility",
+    "quote": "Pressurized mobility assets, like the Pressurized Rover, can provide both habitation and mobility."
+   }
+  },
+  {
+   "id": "VS-MOB-CREW-3",
+   "name": "Reach distant EVA locations",
+   "kind": "VignetteStep",
+   "doc": "The asset takes crews to EVA locations farther than walking (walk-back may be required), reducing travel time for utilization.",
+   "parent": "VG-MOB-CREW",
+   "order": 3,
+   "links": [
+    {
+     "rel": "uses",
+     "to": "XEVAS",
+     "stated": false
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Mobility > Capability Vignette: Mobility > Crewed Mobility",
+    "quote": "enables crews to reach EVA locations farther than they could traverse on foot"
+   }
+  },
+  {
+   "id": "VS-MOB-CREW-4",
+   "name": "Move cargo and tools for maintenance",
+   "kind": "VignetteStep",
+   "doc": "Crew use the asset to move cargo, equipment and tools for repair and maintenance.",
+   "parent": "VG-MOB-CREW",
+   "order": 4,
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Mobility > Capability Vignette: Mobility > Crewed Mobility",
+    "quote": "Crew members can also use the mobility asset to move cargo, equipment, and tools"
+   }
+  },
+  {
+   "id": "VS-MOB-CREW-5",
+   "name": "Return crew to lander for ascent",
+   "kind": "VignetteStep",
+   "doc": "At mission end the asset returns the crew to their lander for ascent.",
+   "parent": "VG-MOB-CREW",
+   "order": 5,
+   "links": [
+    {
+     "rel": "uses",
+     "to": "HLS",
+     "stated": false
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Mobility > Capability Vignette: Mobility > Crewed Mobility",
+    "quote": "the mobility asset returns the crew back to their lander for ascent"
+   }
+  },
+  {
+   "id": "DC-LG-1",
+   "name": "Partial gravity terrain and dust change logistics",
+   "kind": "DomainConsideration",
+   "doc": "Lunar surface logistics occur in partial gravity with challenging terrain and abrasive dust, resembling an Earth industrial worksite more than on-orbit stowage; NASA must support moving and handling multi-ton systems.",
+   "parent": "OD-5",
+   "order": 1,
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Logistics",
+    "quote": "conditions that resemble an Earth‑based industrial worksite far more than on‑orbit stowage and transfer"
+   }
+  },
+  {
+   "id": "DC-LG-2",
+   "name": "Hybrid logistics approach",
+   "kind": "DomainConsideration",
+   "doc": "A hybrid approach combines small crew-handled carriers, palletized cargo and gas tanks, and large pressurized logistics modules mated to habitats, driven by crew carry mass limits, airlock and cabin volume limits, pressurized container overhead and, most importantly, crew time.",
+   "parent": "OD-5",
+   "order": 2,
+   "links": [
+    {
+     "rel": "about",
+     "to": "CR-CPC",
+     "stated": true,
+     "note": "combines"
+    },
+    {
+     "rel": "about",
+     "to": "CR-PALLET",
+     "stated": true,
+     "note": "combines"
+    },
+    {
+     "rel": "about",
+     "to": "CR-MC",
+     "stated": true,
+     "note": "combines"
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Logistics",
+    "quote": "Achieving this will require a hybrid approach that combines small, crew"
+   }
+  },
+  {
+   "id": "DC-LG-3",
+   "name": "About 8 tons per month for four crew",
+   "kind": "DomainConsideration",
+   "doc": "Fully burdened, a single month of lunar base operations for four crew requires a total delivered cargo mass of approximately 8 tons.",
+   "parent": "OD-5",
+   "order": 3,
+   "attributes": {
+    "crew": 4,
+    "mass": {
+     "value": 8,
+     "unit": "t"
+    },
+    "duration": "1 month"
+   },
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Logistics",
+    "quote": "a single month of lunar base operations for four crew require a total delivered cargo mass of approximately 8 tons"
+   }
+  },
+  {
+   "id": "DC-LG-4",
+   "name": "Logistics needs aggregated from crew duration and rates",
+   "kind": "DomainConsideration",
+   "doc": "Logistics needs are aggregated from number of crew, length of stays and known use rates (consumables, spares, maintenance) informed by ISS; habitation element characteristics and delivery method also drive requirements.",
+   "parent": "OD-5",
+   "order": 4,
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Logistics",
+    "quote": "Logistics needs are aggregated based on number of crew, length of surface stays, and known rates of use."
+   }
+  },
+  {
+   "id": "DC-LG-5",
+   "name": "Logistics needs are front-loaded",
+   "kind": "DomainConsideration",
+   "doc": "Needs do not scale linearly with duration: the first delivery covers outfitting, contingency and emergency equipment; later deliveries go increasingly to consumables, duration and capability.",
+   "parent": "OD-5",
+   "order": 5,
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Logistics",
+    "quote": "Logistics needs are front-loaded and do not scale linearly with mission duration."
+   }
+  },
+  {
+   "id": "DC-LG-PR-DUR",
+   "name": "Pallet count versus Pressurized Rover mission duration",
+   "kind": "DomainConsideration",
+   "doc": "A single pallet can support an initial mission of about seven days; a second pallet can potentially approach a full-duration mission of about 28 days for two crew.",
+   "parent": "OD-5",
+   "order": 6,
+   "attributes": {
+    "crew": 2,
+    "durationOnePallet": {
+     "value": 7,
+     "unit": "d"
+    },
+    "durationTwoPallets": {
+     "value": 28,
+     "unit": "d",
+     "op": "<="
+    }
+   },
+   "links": [
+    {
+     "rel": "uses",
+     "to": "PR",
+     "stated": true
+    },
+    {
+     "rel": "uses",
+     "to": "CR-PALLET",
+     "stated": true
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Logistics > Pressurized Rover Logistics",
+    "quote": "a single pallet can support an initial mission of approximately seven days"
+   }
+  },
+  {
+   "id": "DC-LG-PR-AIRLOCK",
+   "name": "Pressurized Rover lacks an independent airlock",
+   "kind": "DomainConsideration",
+   "doc": "Because the Pressurized Rover has no independent airlock its cabin may be exposed to vacuum during egress/ingress; cargo must stay contained, crew retrieve packaged cargo from the external pallet, repressurize then access it, adding packaging mass.",
+   "parent": "OD-5",
+   "order": 7,
+   "links": [
+    {
+     "rel": "about",
+     "to": "PR",
+     "stated": true
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Logistics > Pressurized Rover Logistics",
+    "quote": "Because the Pressurized Rover does not provide an independent airlock"
+   }
+  },
+  {
+   "id": "DC-LG-OVERHEAD",
+   "name": "Logistics overhead reduction yields useful cargo",
+   "kind": "DomainConsideration",
+   "doc": "A significant portion of delivered logistics mass enables delivery and protection rather than cargo; reducing pallet, packaging or overhead mass directly adds useful cargo within a fixed landed-mass allocation; logistics efficiency is a lever for duration, resilience and capability.",
+   "parent": "OD-5",
+   "order": 8,
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Logistics > Pressurized Rover Logistics",
+    "quote": "a significant portion of delivered logistics mass is associated with enabling the delivery and protection of cargo"
+   }
+  },
+  {
+   "id": "DC-LG-ISH",
+   "name": "Initial surface habitat airlock and docking interface",
+   "kind": "DomainConsideration",
+   "doc": "The initial surface habitat has separate internal volumes including an airlock, keeping the primary volume pressurized during egress/ingress, and is expected to provide a docking interface enabling a different cargo transfer approach.",
+   "parent": "OD-5",
+   "order": 9,
+   "links": [
+    {
+     "rel": "about",
+     "to": "ISH",
+     "stated": true
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Logistics > Initial Surface Habitat Logistics",
+    "quote": "the initial habitat provides separate internal volumes, including an airlock"
+   }
+  },
+  {
+   "id": "DC-LG-ISH-MC",
+   "name": "Mated carrier for a 28-day two-crew habitat mission",
+   "kind": "DomainConsideration",
+   "doc": "For a two-crew ~28-day mission logistics come in a pressurized mated carrier of ~4-5 t loaded (carrier plus cargo), enabling intravehicular transfer once mated; the trade shifts to the mass, capacity, reusability and utility of the integrated pressurized logistics system.",
+   "parent": "OD-5",
+   "order": 10,
+   "attributes": {
+    "crew": 2,
+    "durationDays": {
+     "value": 28,
+     "unit": "d"
+    },
+    "mass": {
+     "value": 4,
+     "unit": "t",
+     "max": 5
+    }
+   },
+   "links": [
+    {
+     "rel": "uses",
+     "to": "ISH",
+     "stated": true
+    },
+    {
+     "rel": "uses",
+     "to": "CR-MC",
+     "stated": true
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Logistics > Initial Surface Habitat Logistics",
+    "quote": "a pressurized mated carrier with an approximate loaded mass of 4–5 metric tons"
+   }
+  },
+  {
+   "id": "DC-LG-P3-TBD",
+   "name": "Phase 3 logistics quantities premature",
+   "kind": "DomainConsideration",
+   "doc": "Future habitation elements are expected to favor pressurized IVA transfer; Phase 3 cargo quantities and duration estimates are premature and will be refined.",
+   "parent": "OD-5",
+   "order": 11,
+   "links": [
+    {
+     "rel": "in",
+     "to": "PH-3",
+     "stated": true
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Logistics > Initial Surface Habitat Logistics",
+    "quote": "specific cargo quantities and mission duration estimates for these later architectural phases are premature"
+   }
+  },
+  {
+   "id": "DC-LG-STRATEGY",
+   "name": "Surface logistics strategy chain",
+   "kind": "DomainConsideration",
+   "doc": "The strategy encompasses landing multi-ton cargo landers, offloading via davits or cranes, transport over multiple kilometers, staging or mating with robotic power/data connection, transfer into habitats and waste disposal in designated areas.",
+   "parent": "OD-5",
+   "order": 12,
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Logistics",
+    "quote": "offloading via davits or cranes; transportation from point of delivery to point of use over multiple kilometers"
+   }
+  },
+  {
+   "id": "DC-LG-DEP1",
+   "name": "Utility-scale mobility dependency",
+   "kind": "DomainConsideration",
+   "doc": "Mobility assets capable of transporting, aligning and staging multi-ton mated carriers are integral; mobility dictates form factor, mass limits and interfaces; mated carriers may rely on its coarse and fine alignment for mating.",
+   "parent": "OD-5",
+   "order": 13,
+   "links": [
+    {
+     "rel": "enable",
+     "to": "OD-5",
+     "stated": true,
+     "note": "logistics depends on OD-4"
+    },
+    {
+     "rel": "about",
+     "to": "OD-4",
+     "stated": true,
+     "note": "the domain logistics depends on"
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Logistics",
+    "quote": "Mobility assets capable of transporting, aligning, and staging multi-ton mated carriers are integral to logistics operations."
+   }
+  },
+  {
+   "id": "DC-LG-DEP2",
+   "name": "Cargo delivery and offloading dependency",
+   "kind": "DomainConsideration",
+   "doc": "Offloading differs by concept: PR-era palletized cargo emphasizes unpressurized pallet manipulation and EVA retrieval; habitat-era pressurized carriers emphasize mobility-assisted alignment, mating and IVA transfer.",
+   "parent": "OD-5",
+   "order": 14,
+   "links": [
+    {
+     "rel": "enable",
+     "to": "OD-5",
+     "stated": true,
+     "note": "logistics depends on OD-1"
+    },
+    {
+     "rel": "about",
+     "to": "OD-1",
+     "stated": true,
+     "note": "the domain logistics depends on"
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Logistics",
+    "quote": "Cargo offloading requirements differ by logistics concept"
+   }
+  },
+  {
+   "id": "DC-LG-DEP3",
+   "name": "External power assets dependency",
+   "kind": "DomainConsideration",
+   "doc": "Power infrastructure provides conditioning and maintenance of logistics systems and minimizes disposable carrier overhead; most systems and food must stay pressurized and thermally stable before, during and after crew missions.",
+   "parent": "OD-5",
+   "order": 15,
+   "links": [
+    {
+     "rel": "enable",
+     "to": "OD-5",
+     "stated": true,
+     "note": "logistics depends on OD-3"
+    },
+    {
+     "rel": "about",
+     "to": "OD-3",
+     "stated": true,
+     "note": "the domain logistics depends on"
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Logistics",
+    "quote": "Supporting power infrastructure will be utilized to provide conditioning and maintenance logistics systems"
+   }
+  },
+  {
+   "id": "DC-LG-DEP4",
+   "name": "Robotics and manipulation dependency",
+   "kind": "DomainConsideration",
+   "doc": "Robotic systems (e.g., arms for power/data connections) on mobility assets to disaggregate pallets and install or manage logistics are necessary, maximizing crew time.",
+   "parent": "OD-5",
+   "order": 16,
+   "links": [
+    {
+     "rel": "enable",
+     "to": "OD-5",
+     "stated": true,
+     "note": "logistics depends on OD-4"
+    },
+    {
+     "rel": "about",
+     "to": "OD-4",
+     "stated": true,
+     "note": "the domain logistics depends on"
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Logistics",
+    "quote": "Robotic systems (e.g., robotic arms to perform power/data connections) on existing mobility assets"
+   }
+  },
+  {
+   "id": "CR-CPC",
+   "name": "Crew Portable Carrier",
+   "kind": "Carrier",
+   "doc": "Small box-like pressurized containers carried by one or two EVA-suited crew; deliverable individually including co-manifest on HLS; require crew EVA time to move, load, pass airlocks, clean, stow and manipulate.",
+   "parent": "OD-5",
+   "order": 1,
+   "attributes": {
+    "pressurized": true,
+    "crewCarriers": {
+     "value": 1,
+     "max": 2
+    }
+   },
+   "links": [
+    {
+     "rel": "uses",
+     "to": "HLS",
+     "stated": true,
+     "note": "co-manifest"
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Logistics > Initial Surface Habitat Logistics",
+    "quote": "small, box-like pressurized containers that may be carried by one or two EVA-suited crew members"
+   }
+  },
+  {
+   "id": "CR-TANK",
+   "name": "Pressurized Tank",
+   "kind": "Carrier",
+   "doc": "Holds and delivers resupply of oxygen and nitrogen, interfacing with habitable element life support systems.",
+   "parent": "OD-5",
+   "order": 2,
+   "attributes": {
+    "pressurized": true,
+    "contents": "oxygen and nitrogen"
+   },
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Logistics > Initial Surface Habitat Logistics",
+    "quote": "Pressurized Tanks can hold and deliver necessary resupply of oxygen and nitrogen"
+   }
+  },
+  {
+   "id": "CR-PALLET",
+   "name": "Logistics Pallet",
+   "kind": "Carrier",
+   "doc": "Palletized CPCs/Tanks aggregate CPC units or tanks on a standardized logistics interface; unpressurized; a fully loaded pallet is ~2 t delivered including structure, pressurized packaging, gas storage and cargo; PR pallets mostly support outfitting and contingency.",
+   "parent": "OD-5",
+   "order": 3,
+   "attributes": {
+    "pressurized": false,
+    "deliveredMass": {
+     "value": 2,
+     "unit": "t"
+    }
+   },
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Logistics > Pressurized Rover Logistics",
+    "quote": "A fully loaded pallet has an approximate delivered mass of 2 metric tons"
+   }
+  },
+  {
+   "id": "CR-MC",
+   "name": "Mated Carrier",
+   "kind": "Carrier",
+   "doc": "Pressurized IVA-compatible carrier (~4-5 t loaded) that mates with a surface habitat, reducing reliance on CPCs, streamlining crew operations and shifting trades to integrated carrier design, reusability and utility; a lunar base-enabling capability.",
+   "parent": "OD-5",
+   "order": 4,
+   "attributes": {
+    "pressurized": true,
+    "loadedMass": {
+     "value": 4,
+     "unit": "t",
+     "max": 5
+    }
+   },
+   "links": [
+    {
+     "rel": "uses",
+     "to": "ISH",
+     "stated": false
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Logistics > Initial Surface Habitat Logistics",
+    "quote": "Mated Carriers are a lunar base-enabling capability."
+   }
+  },
+  {
+   "id": "LS-PR-7",
+   "name": "Two crew in Pressurized Rover for about 7 days",
+   "kind": "LogisticsScenario",
+   "doc": "Delivery: 1 unpressurized pallet; approx. delivered logistics mass ~2 tons.",
+   "parent": "OD-5",
+   "order": 1,
+   "attributes": {
+    "crew": 2,
+    "durationDays": {
+     "value": 7,
+     "unit": "d"
+    },
+    "mass": {
+     "value": 2,
+     "unit": "t"
+    },
+    "palletCount": 1
+   },
+   "links": [
+    {
+     "rel": "uses",
+     "to": "PR",
+     "stated": true
+    },
+    {
+     "rel": "uses",
+     "to": "CR-PALLET",
+     "stated": true
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Logistics > Pressurized Rover Logistics > Delivered Logistics by Mission Scenario (Planning Estimates)",
+    "quote": "2-Crew in PR (~7 days)"
+   }
+  },
+  {
+   "id": "LS-PR-28",
+   "name": "Two crew in Pressurized Rover for about 28 days",
+   "kind": "LogisticsScenario",
+   "doc": "Delivery: ~2+ unpressurized pallets; approx. delivered logistics mass ~4+ tons.",
+   "parent": "OD-5",
+   "order": 2,
+   "attributes": {
+    "crew": 2,
+    "durationDays": {
+     "value": 28,
+     "unit": "d"
+    },
+    "mass": {
+     "value": 4,
+     "unit": "t",
+     "op": ">="
+    },
+    "palletCount": {
+     "value": 2,
+     "op": ">="
+    }
+   },
+   "links": [
+    {
+     "rel": "uses",
+     "to": "PR",
+     "stated": true
+    },
+    {
+     "rel": "uses",
+     "to": "CR-PALLET",
+     "stated": true
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Logistics > Pressurized Rover Logistics > Delivered Logistics by Mission Scenario (Planning Estimates)",
+    "quote": "2-crew in PR (~28 days)"
+   }
+  },
+  {
+   "id": "LS-HAB-28",
+   "name": "Two crew in Surface Habitat for about 28 days",
+   "kind": "LogisticsScenario",
+   "doc": "Delivery: 1x pressurized mated carrier + TBD palletized (may need additional cargo, e.g. tanks, via external pallet); approx. delivered logistics mass ~4-5 tons.",
+   "parent": "OD-5",
+   "order": 3,
+   "attributes": {
+    "crew": 2,
+    "durationDays": {
+     "value": 28,
+     "unit": "d"
+    },
+    "mass": {
+     "value": 4,
+     "unit": "t",
+     "max": 5
+    },
+    "matedCarrierCount": 1,
+    "palletCount": "TBD"
+   },
+   "links": [
+    {
+     "rel": "uses",
+     "to": "ISH",
+     "stated": false,
+     "note": "source says Surface Habitat"
+    },
+    {
+     "rel": "uses",
+     "to": "CR-MC",
+     "stated": true
+    },
+    {
+     "rel": "uses",
+     "to": "CR-PALLET",
+     "stated": true
+    },
+    {
+     "rel": "uses",
+     "to": "CR-TANK",
+     "stated": false,
+     "note": "e.g. tanks via external pallet"
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Logistics > Pressurized Rover Logistics > Delivered Logistics by Mission Scenario (Planning Estimates)",
+    "quote": "2 crew in Surface Habitat (~28 days)"
+   }
+  },
+  {
+   "id": "AS-CREW",
+   "name": "Crew-sustaining cargo",
+   "kind": "AllocationShare",
+   "doc": "Representative share of a 2-ton logistics pallet's delivered mass: Crew-sustaining cargo.",
+   "parent": "CR-PALLET",
+   "order": 1,
+   "attributes": {
+    "share": {
+     "value": 27,
+     "unit": "percent",
+     "max": 32
+    }
+   },
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Logistics > Pressurized Rover Logistics > Representative Mass Allocation for a 2-ton Logistics Pallet",
+    "quote": "| Crew-sustaining cargo | ~27-32% |"
+   }
+  },
+  {
+   "id": "AS-PKG",
+   "name": "Packaging (CPCs and CTBs)",
+   "kind": "AllocationShare",
+   "doc": "Representative share of a 2-ton logistics pallet's delivered mass: Packaging (CPCs and CTBs).",
+   "parent": "CR-PALLET",
+   "order": 2,
+   "attributes": {
+    "share": {
+     "value": 20,
+     "unit": "percent",
+     "max": 25
+    }
+   },
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Logistics > Pressurized Rover Logistics > Representative Mass Allocation for a 2-ton Logistics Pallet",
+    "quote": "| Packaging (CPCs, CTBs) | ~20-25% |"
+   }
+  },
+  {
+   "id": "AS-STRUCT",
+   "name": "Pallet structure",
+   "kind": "AllocationShare",
+   "doc": "Representative share of a 2-ton logistics pallet's delivered mass: Pallet structure.",
+   "parent": "CR-PALLET",
+   "order": 3,
+   "attributes": {
+    "share": {
+     "value": 33,
+     "unit": "percent"
+    }
+   },
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Logistics > Pressurized Rover Logistics > Representative Mass Allocation for a 2-ton Logistics Pallet",
+    "quote": "| Pallet structure | ~33% |"
+   }
+  },
+  {
+   "id": "AS-GAS",
+   "name": "Gas tanks",
+   "kind": "AllocationShare",
+   "doc": "Representative share of a 2-ton logistics pallet's delivered mass: Gas tanks.",
+   "parent": "CR-PALLET",
+   "order": 4,
+   "attributes": {
+    "share": {
+     "value": 15,
+     "unit": "percent"
+    }
+   },
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Logistics > Pressurized Rover Logistics > Representative Mass Allocation for a 2-ton Logistics Pallet",
+    "quote": "| Gas tanks | ~15% |"
+   }
+  },
+  {
+   "id": "DC-LG-P1",
+   "name": "Phase 1 Artemis-delivered logistics",
+   "kind": "DomainConsideration",
+   "doc": "Early short-duration crewed missions are supplied solely by logistics arriving with the crew aboard their lander, without separate delivery and retrieval.",
+   "parent": "OD-5",
+   "order": 17,
+   "links": [
+    {
+     "rel": "in",
+     "to": "PH-1",
+     "stated": true
+    },
+    {
+     "rel": "uses",
+     "to": "HLS",
+     "stated": false
+    },
+    {
+     "rel": "about",
+     "to": "KPP-10",
+     "stated": false,
+     "note": "phase KPP"
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Logistics > Phase 1: Artemis Mission Logistics",
+    "quote": "supplied solely through logistics arriving with the crew aboard their lander"
+   }
+  },
+  {
+   "id": "DC-LG-P2",
+   "name": "Phase 2 pre-deployed pallets retrieved by EVA",
+   "kind": "DomainConsideration",
+   "doc": "Dedicated mid- to large cargo landers pre-deploy logistics pallets; where elements cannot mate, crew retrieve by EVA; mobility may bring a CPC pallet to the Pressurized Rover during a traverse; CPCs may also remove waste; late-load items still come with crew aboard HLS.",
+   "parent": "OD-5",
+   "order": 18,
+   "links": [
+    {
+     "rel": "in",
+     "to": "PH-2",
+     "stated": true
+    },
+    {
+     "rel": "uses",
+     "to": "CR-PALLET",
+     "stated": true
+    },
+    {
+     "rel": "uses",
+     "to": "CR-CPC",
+     "stated": true
+    },
+    {
+     "rel": "uses",
+     "to": "PR",
+     "stated": true
+    },
+    {
+     "rel": "uses",
+     "to": "HLS",
+     "stated": true
+    },
+    {
+     "rel": "about",
+     "to": "KPP-11",
+     "stated": false,
+     "note": "phase KPP"
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Logistics > Phase 2: Independently Delivered and Retrieved Logistics",
+    "quote": "Dedicated mid- to large-sized cargo landers pre-deploy logistics on pallets for retrieval after crew arrival."
+   }
+  },
+  {
+   "id": "DC-LG-P3",
+   "name": "Phase 3 mated carriers for shirt-sleeve transfer",
+   "kind": "DomainConsideration",
+   "doc": "Mated carriers of ~4-5 t loaded are transported and mated to compatible habitation elements for IVA transfer in a shirt-sleeve environment, reducing crew time and EVA; CPCs and pallets remain; elements without mating interfaces including the Pressurized Rover rely on external cargo and EVA; late-load items come with crew aboard HLS.",
+   "parent": "OD-5",
+   "order": 19,
+   "attributes": {
+    "carrierLoadedMass": {
+     "value": 4,
+     "unit": "t",
+     "max": 5
+    }
+   },
+   "links": [
+    {
+     "rel": "in",
+     "to": "PH-3",
+     "stated": true
+    },
+    {
+     "rel": "uses",
+     "to": "CR-MC",
+     "stated": true
+    },
+    {
+     "rel": "uses",
+     "to": "PR",
+     "stated": true
+    },
+    {
+     "rel": "uses",
+     "to": "HLS",
+     "stated": true
+    },
+    {
+     "rel": "about",
+     "to": "KPP-12",
+     "stated": false,
+     "note": "phase KPP"
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Logistics > Phase 3: Mated Cargo Delivery and Transfer",
+    "quote": "each with an approximate loaded mass of 4-5 metric tons"
+   }
+  },
+  {
+   "id": "VG-LOG",
+   "name": "Logistics vignette",
+   "kind": "Vignette",
+   "doc": "In Phase 3 logistics operate as a coordinated surface network moving cargo from landing sites to key operational regions on a cadence supporting sustained operations.",
+   "attributes": {
+    "phase": "Phase 3"
+   },
+   "links": [
+    {
+     "rel": "in",
+     "to": "OD-5",
+     "stated": true
+    },
+    {
+     "rel": "in",
+     "to": "PH-3",
+     "stated": true
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Logistics > Capability Vignette: Logistics",
+    "quote": "logistics systems operate as a coordinated surface network that moves cargo from landing sites to key operational regions"
+   }
+  },
+  {
+   "id": "VS-LOG-1",
+   "name": "Landers deliver mated carriers and pallets",
+   "kind": "VignetteStep",
+   "doc": "Cargo landers deliver pressurized mated carriers and unpressurized pallets.",
+   "parent": "VG-LOG",
+   "order": 1,
+   "links": [
+    {
+     "rel": "uses",
+     "to": "EC-CT",
+     "stated": false
+    },
+    {
+     "rel": "uses",
+     "to": "CR-MC",
+     "stated": true
+    },
+    {
+     "rel": "uses",
+     "to": "CR-PALLET",
+     "stated": true
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Logistics > Capability Vignette: Logistics",
+    "quote": "Cargo landers deliver pressurized mated carriers and unpressurized pallets"
+   }
+  },
+  {
+   "id": "VS-LOG-2",
+   "name": "Mobility retrieves and transports cargo",
+   "kind": "VignetteStep",
+   "doc": "Mobility assets retrieve and transport cargo to habitation sites, logistics depots or staging areas.",
+   "parent": "VG-LOG",
+   "order": 2,
+   "links": [
+    {
+     "rel": "uses",
+     "to": "EC-UM",
+     "stated": false
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Logistics > Capability Vignette: Logistics",
+    "quote": "mobility assets retrieve and transport to habitation sites, logistics depots, or staging areas"
+   }
+  },
+  {
+   "id": "VS-LOG-3",
+   "name": "Mate pressurized carriers for IVA transfer",
+   "kind": "VignetteStep",
+   "doc": "At compatible elements pressurized carriers mate to surface mating interfaces for intravehicular transfer, reducing EVA workload.",
+   "parent": "VG-LOG",
+   "order": 3,
+   "links": [
+    {
+     "rel": "uses",
+     "to": "CR-MC",
+     "stated": true
+    },
+    {
+     "rel": "uses",
+     "to": "EC-HAB",
+     "stated": false
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Logistics > Capability Vignette: Logistics",
+    "quote": "pressurized carriers are mated directly to surface mating interfaces"
+   }
+  },
+  {
+   "id": "VS-LOG-4",
+   "name": "Reposition pallets and remove waste",
+   "kind": "VignetteStep",
+   "doc": "Mobility systems reposition pallets, support waste removal and enable resupply for distributed sites.",
+   "parent": "VG-LOG",
+   "order": 4,
+   "links": [
+    {
+     "rel": "uses",
+     "to": "EC-UM",
+     "stated": false
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Logistics > Capability Vignette: Logistics",
+    "quote": "Mobility systems reposition pallets, support waste removal, and enable routine resupply for distributed mission sites."
+   }
+  },
+  {
+   "id": "VS-LOG-5",
+   "name": "Condition carriers via power and data",
+   "kind": "VignetteStep",
+   "doc": "Carriers are conditioned through integrated power and data connections while mobility teams coordinate pallet movement.",
+   "parent": "VG-LOG",
+   "order": 5,
+   "links": [
+    {
+     "rel": "uses",
+     "to": "EC-PWR",
+     "stated": false
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Logistics > Capability Vignette: Logistics",
+    "quote": "Logistics carriers are conditioned as needed through integrated power and data connections"
+   }
+  },
+  {
+   "id": "VS-LOG-6",
+   "name": "Deliver supplies on cadence",
+   "kind": "VignetteStep",
+   "doc": "Consumables, gas, water, maintenance hardware and science payloads are delivered on a cadence supporting sustained operations.",
+   "parent": "VG-LOG",
+   "order": 6,
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Logistics > Capability Vignette: Logistics",
+    "quote": "consumables, gas, water, maintenance hardware, and science payloads are delivered on a cadence"
+   }
+  },
+  {
+   "id": "DC-HB-1",
+   "name": "Surface mating as a foundational capability",
+   "kind": "DomainConsideration",
+   "doc": "Surface mating connects habitation elements into a pressurized complex and mates logistics carriers for IVA transfer, forming the backbone for pressurized transfer, shared environmental control and integrated crew operations.",
+   "parent": "OD-6",
+   "order": 1,
+   "links": [
+    {
+     "rel": "about",
+     "to": "CR-MC",
+     "stated": true,
+     "note": "mating of logistics carriers"
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Habitation",
+    "quote": "surface mating becomes a foundational capability"
+   }
+  },
+  {
+   "id": "DC-HB-2",
+   "name": "Habitation depends on shared surface infrastructure",
+   "kind": "DomainConsideration",
+   "doc": "Growing habitation depends on parallel buildup of distributed power generation and storage, high-availability communications and localized C&PNT feeding an integrated grid, reducing self-sufficiency needs per element.",
+   "parent": "OD-6",
+   "order": 2,
+   "links": [
+    {
+     "rel": "enable",
+     "to": "OD-6",
+     "stated": true,
+     "note": "from OD-3 and OD-2"
+    },
+    {
+     "rel": "about",
+     "to": "OD-3",
+     "stated": true,
+     "note": "habitation depends on power"
+    },
+    {
+     "rel": "about",
+     "to": "OD-2",
+     "stated": true,
+     "note": "habitation depends on communications and PNT"
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Habitation",
+    "quote": "Growing habitation capabilities also depend on the parallel buildup of surface infrastructure"
+   }
+  },
+  {
+   "id": "DC-HB-P1",
+   "name": "Phase 1 HLS as primary habitable volume",
+   "kind": "DomainConsideration",
+   "doc": "During initial Artemis short-duration missions the HLS is the crew's primary habitable volume; HLS (surface) and Orion (orbit) are the only lunar habitation.",
+   "parent": "OD-6",
+   "order": 3,
+   "links": [
+    {
+     "rel": "in",
+     "to": "PH-1",
+     "stated": true
+    },
+    {
+     "rel": "uses",
+     "to": "HLS",
+     "stated": true
+    },
+    {
+     "rel": "uses",
+     "to": "ORION",
+     "stated": true
+    },
+    {
+     "rel": "about",
+     "to": "KPP-13",
+     "stated": false,
+     "note": "phase KPP"
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Habitation > Phase 1: Lander-based Habitation",
+    "quote": "HLS (surface) and Orion (orbit) provide the only lunar habitation capabilities"
+   }
+  },
+  {
+   "id": "DC-HB-P2",
+   "name": "Phase 2 self-sufficient initial habitation",
+   "kind": "DomainConsideration",
+   "doc": "Initial habitation elements including the Pressurized Rover provide habitation independent of HLS; additional fixed pressurized volumes could add accommodations and early IVA science; elements are largely self-sufficient in power, storage, communications and crew support.",
+   "parent": "OD-6",
+   "order": 4,
+   "links": [
+    {
+     "rel": "in",
+     "to": "PH-2",
+     "stated": true
+    },
+    {
+     "rel": "uses",
+     "to": "PR",
+     "stated": true
+    },
+    {
+     "rel": "uses",
+     "to": "ISH",
+     "stated": false,
+     "note": "additional initial pressurized volumes"
+    },
+    {
+     "rel": "about",
+     "to": "KPP-14",
+     "stated": false,
+     "note": "phase KPP"
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Habitation > Phase 2: Initial Surface Habitation",
+    "quote": "habitation elements are largely self-sufficient"
+   }
+  },
+  {
+   "id": "DC-HB-P3",
+   "name": "Phase 3 central habitation for four crew",
+   "kind": "DomainConsideration",
+   "doc": "Connected habitation elements form a central habitation area supporting four crew for longer missions with sleep stations, hygiene, exercise and IVA science; elements mate with each other and with mated carriers for water, gases, waste and cargo; functions are distributed and rely on shared services.",
+   "parent": "OD-6",
+   "order": 5,
+   "attributes": {
+    "crew": 4
+   },
+   "links": [
+    {
+     "rel": "in",
+     "to": "PH-3",
+     "stated": true
+    },
+    {
+     "rel": "uses",
+     "to": "CR-MC",
+     "stated": true
+    },
+    {
+     "rel": "uses",
+     "to": "EC-HAB",
+     "stated": false
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Habitation > Phase 3: Integrated Surface Habitation",
+    "quote": "a central habitation area capable of supporting four crew members for longer-duration missions"
+   }
+  },
+  {
+   "id": "VG-HAB",
+   "name": "Habitation vignette",
+   "kind": "Vignette",
+   "doc": "In Phase 3 habitation elements form a connected pressurized complex, the central operational hub for a stable human presence at the lunar South Pole.",
+   "attributes": {
+    "phase": "Phase 3"
+   },
+   "links": [
+    {
+     "rel": "in",
+     "to": "OD-6",
+     "stated": true
+    },
+    {
+     "rel": "in",
+     "to": "PH-3",
+     "stated": true
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Habitation > Operational Vignette: Habitation",
+    "quote": "the habitation elements form a connected pressurized complex that supports long duration crew missions"
+   }
+  },
+  {
+   "id": "VS-HAB-1",
+   "name": "Relocate and mate modules",
+   "kind": "VignetteStep",
+   "doc": "After delivery modules are relocated by mobility systems and connected through surface mating interfaces into a contiguous pressurized environment.",
+   "parent": "VG-HAB",
+   "order": 1,
+   "links": [
+    {
+     "rel": "uses",
+     "to": "EC-HAB",
+     "stated": false
+    },
+    {
+     "rel": "uses",
+     "to": "EC-UM",
+     "stated": false
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Habitation > Operational Vignette: Habitation",
+    "quote": "individual modules are relocated into position by mobility systems and connected through surface mating interfaces"
+   }
+  },
+  {
+   "id": "VS-HAB-2",
+   "name": "Integrated region supports crew functions",
+   "kind": "VignetteStep",
+   "doc": "The assembled region supports life support, sleeping quarters, hygiene, exercise, laboratories, medical functions and utilization spaces.",
+   "parent": "VG-HAB",
+   "order": 2,
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Habitation > Operational Vignette: Habitation",
+    "quote": "supports life support, sleeping quarters, hygiene facilities, exercise areas, laboratories, medical functions, and utilization spaces"
+   }
+  },
+  {
+   "id": "VS-HAB-3",
+   "name": "Crew work through intravehicular pathways",
+   "kind": "VignetteStep",
+   "doc": "Crews move between modules via intravehicular pathways coordinating science, planning, maintenance and teleoperations from inside.",
+   "parent": "VG-HAB",
+   "order": 3,
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Habitation > Operational Vignette: Habitation",
+    "quote": "Crews move between modules through intravehicular pathways"
+   }
+  },
+  {
+   "id": "VS-HAB-4",
+   "name": "Connect external utilities",
+   "kind": "VignetteStep",
+   "doc": "External utilities connect the complex to power, communications and data nodes through extended shadow periods.",
+   "parent": "VG-HAB",
+   "order": 4,
+   "links": [
+    {
+     "rel": "uses",
+     "to": "EC-PWR",
+     "stated": false
+    },
+    {
+     "rel": "uses",
+     "to": "EC-CPNT",
+     "stated": false
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Habitation > Operational Vignette: Habitation",
+    "quote": "External utilities connect the complex to power, communications, and data nodes"
+   }
+  },
+  {
+   "id": "VS-HAB-5",
+   "name": "Surface-dock logistics carriers",
+   "kind": "VignetteStep",
+   "doc": "Pressurized logistics carriers are surface-docked for IVA supply transfer and waste and trash offload without EVA.",
+   "parent": "VG-HAB",
+   "order": 5,
+   "links": [
+    {
+     "rel": "uses",
+     "to": "CR-MC",
+     "stated": false
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Habitation > Operational Vignette: Habitation",
+    "quote": "enabling waste and trash offload without EVA"
+   }
+  }
+ ]
+}

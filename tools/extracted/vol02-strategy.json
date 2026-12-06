@@ -1,0 +1,1503 @@
+{
+ "records": [
+  {
+   "id": "SP-1",
+   "name": "Focus on forward-leaning infrastructure missions",
+   "kind": "StrategicPrinciple",
+   "doc": "Focus on forward-leaning infrastructure missions. Prioritize and fast track missions that allow bootstrapping and application across multiple infrastructure sites. Favor integrated surface infrastructure that decreases burden on future missions, and evaluate potential exploration data campaigns for their ability to inform future systems.",
+   "order": 1,
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Moon Base Vision and Strategy > Moon Base Architectural Strategic Principles",
+    "quote": "Focus on forward-leaning infrastructure missions. Prioritize and fast track missions that allow bootstrapping"
+   }
+  },
+  {
+   "id": "SP-2",
+   "name": "Prioritize schedule certainty and near-term milestones",
+   "kind": "StrategicPrinciple",
+   "doc": "To build confidence in the trajectory of the Moon Base, favor speed and certainty in timeline over enhanced capabilities, comprehensive data collection, or novel implementations.",
+   "order": 2,
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Moon Base Vision and Strategy > Moon Base Architectural Strategic Principles",
+    "quote": "Prioritize schedule certainty and near-term milestones"
+   }
+  },
+  {
+   "id": "SP-3",
+   "name": "Favor marketplace-enabling technologies",
+   "kind": "StrategicPrinciple",
+   "doc": "Favor marketplace-enabling technologies that can be deployed across multiple sites and aggregated as necessary. Repeated production stimulates commercial innovation, and dissimilar redundancy can provide resiliency, together yielding a competitive, growing marketplace.",
+   "order": 3,
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Moon Base Vision and Strategy > Moon Base Architectural Strategic Principles",
+    "quote": "Favor marketplace-enabling technologies that can be deployed across multiple sites and aggregated as necessary"
+   }
+  },
+  {
+   "id": "SP-4",
+   "name": "Communicate how Moon Base is being pursued and accomplished",
+   "kind": "StrategicPrinciple",
+   "doc": "Communicate details about how Moon Base is being pursued and accomplished. Commercial performers, NASA implementation teams, international partners, and the full set of lunar stakeholders need guidance to take coherent action. Consistent communication of Moon Base plans, combined with focused follow-through that advances on stated objectives, is necessary to build confidence and grow desire for cost-sharing.",
+   "order": 4,
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Moon Base Vision and Strategy > Moon Base Architectural Strategic Principles",
+    "quote": "Communicate details about how Moon Base is being pursued and accomplished"
+   }
+  },
+  {
+   "id": "KE-MASS",
+   "name": "Mass",
+   "kind": "KeyEnabler",
+   "doc": "Mass, power, and volume are the three primary drivers that pose common challenges across all future systems; they are inextricably linked (e.g., batteries can meet power demand but affect total mass and volume usage for self-sufficient assets). NASA can reduce the burden on major individual systems by deploying early infrastructure and providing connectivity to subsequent elements in these key areas.",
+   "order": 1,
+   "links": [
+    {
+     "rel": "about",
+     "to": "OD-1",
+     "stated": true,
+     "note": "the Surface Access and Cargo Delivery domain is 'i.e., mass' (Operational Domains)"
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Phased Implementation > Implementation Factors > Key Architecture Enablers",
+    "quote": "Three primary drivers pose common challenges across all future systems: mass, power, and volume."
+   }
+  },
+  {
+   "id": "KE-POWER",
+   "name": "Power",
+   "kind": "KeyEnabler",
+   "doc": "Mass, power, and volume are the three primary drivers that pose common challenges across all future systems; they are inextricably linked (e.g., batteries can meet power demand but affect total mass and volume usage for self-sufficient assets). NASA can reduce the burden on major individual systems by deploying early infrastructure and providing connectivity to subsequent elements in these key areas.",
+   "order": 2,
+   "links": [
+    {
+     "rel": "about",
+     "to": "OD-3",
+     "stated": true,
+     "note": "the Power domain addresses this enabler (Operational Domains list 'power')"
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Phased Implementation > Implementation Factors > Key Architecture Enablers",
+    "quote": "Three primary drivers pose common challenges across all future systems: mass, power, and volume."
+   }
+  },
+  {
+   "id": "KE-VOLUME",
+   "name": "Volume",
+   "kind": "KeyEnabler",
+   "doc": "Mass, power, and volume are the three primary drivers that pose common challenges across all future systems; they are inextricably linked (e.g., batteries can meet power demand but affect total mass and volume usage for self-sufficient assets). NASA can reduce the burden on major individual systems by deploying early infrastructure and providing connectivity to subsequent elements in these key areas.",
+   "order": 3,
+   "links": [
+    {
+     "rel": "about",
+     "to": "OD-6",
+     "stated": true,
+     "note": "the Habitation domain is 'i.e., volume' (Operational Domains)"
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Phased Implementation > Implementation Factors > Key Architecture Enablers",
+    "quote": "Three primary drivers pose common challenges across all future systems: mass, power, and volume."
+   }
+  },
+  {
+   "id": "N-KE-APPROACH",
+   "name": "Small mature systems first then scale up",
+   "kind": "Note",
+   "doc": "While early infrastructure creates manifest dependencies, an approach that prioritizes small systems with high technological maturity can establish early operational knowledge. These early systems can support initial Moon Base elements while larger power, mobility, and logistics systems or those with lower technology readiness are matured, enabling scaling up.",
+   "links": [
+    {
+     "rel": "about",
+     "to": "KE-MASS",
+     "stated": true
+    },
+    {
+     "rel": "about",
+     "to": "KE-POWER",
+     "stated": true
+    },
+    {
+     "rel": "about",
+     "to": "KE-VOLUME",
+     "stated": true
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Phased Implementation > Implementation Factors > Key Architecture Enablers",
+    "quote": "an approach that prioritizes small systems with high technological maturity can establish early operational knowledge"
+   }
+  },
+  {
+   "id": "ST-MASS",
+   "name": "Mass to the surface",
+   "kind": "StrategicThrust",
+   "doc": "Infrastructure and human-scale elements substantially exceed capabilities, and providers have not yet demonstrated consistent performance at cadence, precision, and scale.",
+   "order": 1,
+   "links": [
+    {
+     "rel": "about",
+     "to": "KE-MASS",
+     "stated": true,
+     "note": "the thrust addresses the mass key architecture enabler"
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Moon Base Vision and Strategy > Strategic Thrusts",
+    "quote": "Mass to the surface: Infrastructure and human-scale elements substantially exceed capabilities"
+   }
+  },
+  {
+   "id": "ST-MASS-CAD",
+   "name": "Cadence",
+   "kind": "StrategicThrust",
+   "doc": "Follow-through on Moon Base targets for landings using bulk-buys for commercial cost-sharing and to build experience and stronger supply chains.",
+   "parent": "ST-MASS",
+   "order": 1,
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Moon Base Vision and Strategy > Strategic Thrusts",
+    "quote": "Cadence: follow-through on Moon Base targets for landings using bulk-buys for commercial cost-sharing"
+   }
+  },
+  {
+   "id": "ST-MASS-PREC",
+   "name": "Precision",
+   "kind": "StrategicThrust",
+   "doc": "Perform ground-truth proximity landings to determine operational impacts that critically inform architectural decisions on aggregating assets.",
+   "parent": "ST-MASS",
+   "order": 2,
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Moon Base Vision and Strategy > Strategic Thrusts",
+    "quote": "Precision: perform ground-truth proximity landings to determine operational impacts"
+   }
+  },
+  {
+   "id": "ST-MASS-SCALE",
+   "name": "Scale",
+   "kind": "StrategicThrust",
+   "doc": "Acquire infrastructure-scale landers as soon as viable across multiple vendors.",
+   "parent": "ST-MASS",
+   "order": 3,
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Moon Base Vision and Strategy > Strategic Thrusts",
+    "quote": "Scale: Acquire infrastructure-scale landers as soon as viable across multiple vendors."
+   }
+  },
+  {
+   "id": "ST-POWER",
+   "name": "Power",
+   "kind": "StrategicThrust",
+   "doc": "Hundreds of hours of darkness impose severe thermal conditions that limit mission duration, demand sizable and reliable energy storage, and strain mass to surface.",
+   "order": 2,
+   "links": [
+    {
+     "rel": "about",
+     "to": "KE-POWER",
+     "stated": true,
+     "note": "the thrust addresses the power key architecture enabler"
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Moon Base Vision and Strategy > Strategic Thrusts",
+    "quote": "Power: Hundreds of hours of darkness impose severe thermal conditions that limit mission duration"
+   }
+  },
+  {
+   "id": "ST-POWER-STN",
+   "name": "Scalable survive-the-night capabilities",
+   "kind": "StrategicThrust",
+   "doc": "Focus on scalable survive-the-night capabilities with certain path to flight to enable initial operations at key Moon Base locations.",
+   "parent": "ST-POWER",
+   "order": 1,
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Moon Base Vision and Strategy > Strategic Thrusts",
+    "quote": "Focus on scalable survive the night-capabilities with certain path to flight"
+   }
+  },
+  {
+   "id": "ST-POWER-DIST",
+   "name": "Extensible minimum-viable power distribution",
+   "kind": "StrategicThrust",
+   "doc": "Power distribution needs are highly dependent on architecture. Demonstrate key capabilities in extensible but minimum-viable integrated operational systems and move progressively towards more capable, reliable systems in advance of human habitation.",
+   "parent": "ST-POWER",
+   "order": 2,
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Moon Base Vision and Strategy > Strategic Thrusts",
+    "quote": "Demonstrate key capabilities in extensible but minimum-viable integrated operational systems"
+   }
+  },
+  {
+   "id": "ST-VOL",
+   "name": "Volume",
+   "kind": "StrategicThrust",
+   "doc": "Even a modest crew size and duration includes substantial pressurized volume needs. These systems require the utmost attention to safety and include substantial development timelines.",
+   "order": 3,
+   "links": [
+    {
+     "rel": "about",
+     "to": "KE-VOLUME",
+     "stated": true,
+     "note": "the thrust addresses the volume key architecture enabler"
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Moon Base Vision and Strategy > Strategic Thrusts",
+    "quote": "Volume: Even a modest crew size and duration includes substantial pressurized volume needs."
+   }
+  },
+  {
+   "id": "ST-VOL-IFC",
+   "name": "Identify external infrastructure requirements and interfaces",
+   "kind": "StrategicThrust",
+   "doc": "Focus on identifying external infrastructure requirements, standards, and interfaces to inform scaling roadmaps and early missions.",
+   "parent": "ST-VOL",
+   "order": 1,
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Moon Base Vision and Strategy > Strategic Thrusts",
+    "quote": "Focus on identifying external infrastructure requirements, standards, and interfaces"
+   }
+  },
+  {
+   "id": "ST-VOL-LOG",
+   "name": "Establish end-to-end logistics early",
+   "kind": "StrategicThrust",
+   "doc": "Early on, establish capable resupply, end-to-end logistics delivery, transport, cargo containment, and conditioning systems; these are key enabling capabilities for human surface exploration and habitation.",
+   "parent": "ST-VOL",
+   "order": 2,
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Moon Base Vision and Strategy > Strategic Thrusts",
+    "quote": "Early on, establish capable resupply, end-to-end logistics delivery, transport, cargo containment, and conditioning systems"
+   }
+  },
+  {
+   "id": "ST-VOL-THR",
+   "name": "Build to infrastructure thresholds for habitation",
+   "kind": "StrategicThrust",
+   "doc": "Identify and build based on infrastructure thresholds for advancing Moon Base habitation to establish reliable foundational infrastructure; focus on enabling the capabilities that enable the Moon Base to clear these thresholds (e.g., continuous power availability, logistics capacity and stability).",
+   "parent": "ST-VOL",
+   "order": 3,
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Moon Base Vision and Strategy > Strategic Thrusts",
+    "quote": "Identify and build based on infrastructure thresholds for advancing Moon Base habitation"
+   }
+  },
+  {
+   "id": "ST-VOL-ROB",
+   "name": "Robotic missions ahead of human systems",
+   "kind": "StrategicThrust",
+   "doc": "Use robotic missions to conduct high-risk demonstrations and establish enabling infrastructure ahead of human systems deployment.",
+   "parent": "ST-VOL",
+   "order": 4,
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Moon Base Vision and Strategy > Strategic Thrusts",
+    "quote": "Use robotic missions to conduct high-risk demonstrations and establish enabling infrastructure"
+   }
+  },
+  {
+   "id": "TS-PH1",
+   "name": "Secure reliable access to the surface and experiment",
+   "kind": "TargetState",
+   "doc": "Phase 1: Secure reliable access to the surface and experiment; achieved via higher rate production and landing attempts to validate lander capabilities.",
+   "order": 1,
+   "links": [
+    {
+     "rel": "in",
+     "to": "PH-1",
+     "stated": true
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Phased Implementation > Moon Base Phases",
+    "quote": "Phase 1: Secure reliable access to the surface and experiment"
+   }
+  },
+  {
+   "id": "TS-PH2",
+   "name": "Deploy the initial Moon Base operating capability",
+   "kind": "TargetState",
+   "doc": "Phase 2: Deploy the initial Moon Base operating capability; achieved through installation of initial robotic surface infrastructure.",
+   "order": 2,
+   "links": [
+    {
+     "rel": "in",
+     "to": "PH-2",
+     "stated": true
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Phased Implementation > Moon Base Phases",
+    "quote": "Phase 2: Deploy the initial Moon Base operating capability"
+   }
+  },
+  {
+   "id": "TS-PH3",
+   "name": "Achieve semi-permanent crew presence",
+   "kind": "TargetState",
+   "doc": "Phase 3: Achieve semi-permanent crew presence; achieved by establishing large-scale crew assets supported by early infrastructure and scaling over time.",
+   "order": 3,
+   "links": [
+    {
+     "rel": "in",
+     "to": "PH-3",
+     "stated": true
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Phased Implementation > Moon Base Phases",
+    "quote": "Phase 3: Achieve semi-permanent crew presence"
+   }
+  },
+  {
+   "id": "SF-CENTRAL",
+   "name": "Central habitation site",
+   "kind": "SiteFactor",
+   "doc": "The notional approach to site planning includes a central habitation site that serves as the focal point for infrastructure buildup.",
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Phased Implementation > Moon Base Phases",
+    "quote": "a central habitation site that serves as the focal point for infrastructure buildup"
+   }
+  },
+  {
+   "id": "SF-REMOTE",
+   "name": "Additional locations of interest and remote exploration regions",
+   "kind": "SiteFactor",
+   "doc": "Because not every location can support all of NASA's scientific and technology development goals, the Moon Base will need to provide access to, and infrastructure at, additional locations of interest. Remote exploration regions enable unique scientific and technology development opportunities and provide external power to assets to survive periods of shadow. Site selection, placement, and distribution are future work.",
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Phased Implementation > Moon Base Phases",
+    "quote": "the Moon Base will need to provide access to — and infrastructure at — additional locations of interest"
+   }
+  },
+  {
+   "id": "SF-PH1",
+   "name": "Phase 1 landings distributed across many regions",
+   "kind": "SiteFactor",
+   "doc": "Many early landing systems will be distributed across many regions, providing multiple dissimilar data points, video and imagery to assess terrain, and future navigation waypoints (retroreflectors and other payloads). Higher priority payloads such as LTVs will be considered for regional deployment; selection of early landing sites will consider potential future habitation regions.",
+   "links": [
+    {
+     "rel": "in",
+     "to": "PH-1",
+     "stated": true
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Phased Implementation > Moon Base Phases > Phase 1: Access and Awareness",
+    "quote": "Selection of early landing sites will consider potential future habitation regions."
+   }
+  },
+  {
+   "id": "SF-PH2",
+   "name": "Phase 2 priority regions host early infrastructure",
+   "kind": "SiteFactor",
+   "doc": "Informed by Phase 1 data, priority regions will begin to host early power, cargo mobility, and logistics systems, providing power augmentation for Phase 3 habitation, hibernation capabilities for mobility and rover systems, and survive-the-night nodes for future systems. Access to multiple regions provides architectural resilience, flexibility for contingencies, and a larger accessible footprint.",
+   "links": [
+    {
+     "rel": "in",
+     "to": "PH-2",
+     "stated": true
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Phased Implementation > Moon Base Phases > Phase 2: Enabling Infrastructure",
+    "quote": "priority regions will begin to host early power, cargo mobility, and logistics systems"
+   }
+  },
+  {
+   "id": "SF-PH3",
+   "name": "Phase 3 central habitation region and distributed remote regions",
+   "kind": "SiteFactor",
+   "doc": "A central habitation region aggregates fundamental systems including initial nuclear power, fixed habitation, and increasingly robust science and technology capabilities. Distributed remote exploration regions support Pressurized Rover crewed exploration through staged logistics and enable robotic exploration year-round, across modular, interconnected exploration regions.",
+   "links": [
+    {
+     "rel": "in",
+     "to": "PH-3",
+     "stated": true
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Phased Implementation > Moon Base Phases > Phase 3: Living and Working",
+    "quote": "Utilizing a central habitation region, the Moon Base aggregates fundamental systems"
+   }
+  },
+  {
+   "id": "FD-V02-TYPO1",
+   "name": "Duplicated words in remote exploration regions sentence",
+   "kind": "Discrepancy",
+   "doc": "The source reads 'Remote exploration regions enable regions enable unique scientific and technology development opportunities' with words repeated.",
+   "attributes": {
+    "category": "typo"
+   },
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Phased Implementation > Moon Base Phases",
+    "quote": "Remote exploration regions enable regions enable unique scientific"
+   }
+  },
+  {
+   "id": "SCP-1A-1",
+   "name": "At least three dissimilar vendors land payloads at least twice each",
+   "kind": "SuccessCriterionPart",
+   "doc": "The Moon Base Program will demonstrate the ability of at least three dissimilar vendors to launch and land payloads on the lunar surface, with each vendor landing at least twice.",
+   "parent": "MBO-1A",
+   "order": 1,
+   "attributes": {
+    "dissimilarVendors": {
+     "value": 3,
+     "op": ">="
+    },
+    "landingsPerVendor": {
+     "value": 2,
+     "op": ">="
+    }
+   },
+   "links": [
+    {
+     "rel": "refine",
+     "to": "MBO-1A-SC",
+     "stated": true,
+     "note": "one sentence of the objective's success criteria"
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Phased Implementation > Phase Objectives > Phase 1 Objectives",
+    "quote": "at least three dissimilar vendors to launch and land payloads on the lunar surface, with each vendor landing at least twice"
+   }
+  },
+  {
+   "id": "SCP-1A-2",
+   "name": "Crewed missions validate lander performance and EVA safety",
+   "kind": "SuccessCriterionPart",
+   "doc": "Crewed missions will validate lander performance, EVA safety, and initial human interaction with surface systems, providing high-fidelity confirmation of reliable access and operational readiness.",
+   "parent": "MBO-1A",
+   "order": 2,
+   "attributes": {
+    "crewed": true
+   },
+   "links": [
+    {
+     "rel": "refine",
+     "to": "MBO-1A-SC",
+     "stated": true,
+     "note": "one sentence of the objective's success criteria"
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Phased Implementation > Phase Objectives > Phase 1 Objectives",
+    "quote": "Crewed missions will validate lander performance, EVA safety, and initial human interaction with surface systems"
+   }
+  },
+  {
+   "id": "SC-1A-FLEX",
+   "name": "Flexibility",
+   "kind": "StrategicConsideration",
+   "doc": "These capabilities maximize flexibility for mission planning, manifesting, and execution.",
+   "parent": "MBO-1A",
+   "order": 1,
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Phased Implementation > Phase Objectives > Phase 1 Objectives",
+    "quote": "Flexibility: These capabilities maximize flexibility for mission planning, manifesting, and execution."
+   }
+  },
+  {
+   "id": "SC-1A-LAND",
+   "name": "Landers",
+   "kind": "StrategicConsideration",
+   "doc": "Vendors should establish credible paths to scale up to mid-size landers, derisking production paths, facilities, and supply chains.",
+   "parent": "MBO-1A",
+   "order": 2,
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Phased Implementation > Phase Objectives > Phase 1 Objectives",
+    "quote": "Landers: Vendors should establish credible paths to scale up to mid-size landers"
+   }
+  },
+  {
+   "id": "SC-1A-LAUNCH",
+   "name": "Launch resilience",
+   "kind": "StrategicConsideration",
+   "doc": "NASA and vendors should avoid relying on a single launch provider, launch pad, or other supply chain or operational bottlenecks.",
+   "parent": "MBO-1A",
+   "order": 3,
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Phased Implementation > Phase Objectives > Phase 1 Objectives",
+    "quote": "Launch resilience: NASA and vendors should avoid relying on a single launch provider"
+   }
+  },
+  {
+   "id": "SC-1A-SITE",
+   "name": "Site selection",
+   "kind": "StrategicConsideration",
+   "doc": "Site selection should account for potential habitation and Artemis landing zones.",
+   "parent": "MBO-1A",
+   "order": 4,
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Phased Implementation > Phase Objectives > Phase 1 Objectives",
+    "quote": "Site selection: Site selection should account for potential habitation and Artemis landing zones."
+   }
+  },
+  {
+   "id": "SCP-1B-1",
+   "name": "Collect data on priority lunar environment gaps and reconnoiter sites",
+   "kind": "SuccessCriterionPart",
+   "doc": "The Moon Base Program will collect data to address priority data gaps about the lunar thermal environment, lighting environment, and regolith and geotechnical properties, and conduct reconnaissance at sites of interest.",
+   "parent": "MBO-1B",
+   "order": 1,
+   "attributes": {
+    "dataGaps": "thermal environment; lighting environment; regolith and geotechnical properties"
+   },
+   "links": [
+    {
+     "rel": "refine",
+     "to": "MBO-1B-SC",
+     "stated": true,
+     "note": "one sentence of the objective's success criteria"
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Phased Implementation > Phase Objectives > Phase 1 Objectives",
+    "quote": "collect data to address priority data gaps about the lunar thermal environment, lighting environment, and regolith and geotechnical properties"
+   }
+  },
+  {
+   "id": "SCP-1B-2",
+   "name": "Crewed missions collect and return geological samples",
+   "kind": "SuccessCriterionPart",
+   "doc": "Crewed missions will collect and return geological samples.",
+   "parent": "MBO-1B",
+   "order": 2,
+   "attributes": {
+    "crewed": true
+   },
+   "links": [
+    {
+     "rel": "refine",
+     "to": "MBO-1B-SC",
+     "stated": true,
+     "note": "one sentence of the objective's success criteria"
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Phased Implementation > Phase Objectives > Phase 1 Objectives",
+    "quote": "Crewed missions will collect and return geological samples."
+   }
+  },
+  {
+   "id": "SC-1B-SRC",
+   "name": "Multiple Sources",
+   "kind": "StrategicConsideration",
+   "doc": "NASA and partners should use a combination of static payloads (e.g., lander-integrated sensors), dynamic payloads (e.g., small rovers), and vehicle flight data. All data sources can contribute to achieving this objective.",
+   "parent": "MBO-1B",
+   "order": 1,
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Phased Implementation > Phase Objectives > Phase 1 Objectives",
+    "quote": "Multiple Sources: NASA and partners should use a combination of static payloads"
+   }
+  },
+  {
+   "id": "SC-1B-GAPS",
+   "name": "Fulfilling Gaps",
+   "kind": "StrategicConsideration",
+   "doc": "Data collected and mission lessons learned (e.g., from utilization payloads, drones) should address priority technology and data gaps to enable future large-scale Moon Base capabilities.",
+   "parent": "MBO-1B",
+   "order": 2,
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Phased Implementation > Phase Objectives > Phase 1 Objectives",
+    "quote": "Fulfilling Gaps: Data collected and mission lessons learned"
+   }
+  },
+  {
+   "id": "SCP-1C-1",
+   "name": "At least two mid-scale mobility systems with human-in-the-loop operation",
+   "kind": "SuccessCriterionPart",
+   "doc": "The Moon Base Program will deploy and operate at least two mid-scale mobility systems, including human-in-the-loop operation during crewed missions.",
+   "parent": "MBO-1C",
+   "order": 1,
+   "attributes": {
+    "mobilitySystems": {
+     "value": 2,
+     "op": ">="
+    },
+    "mobilityScale": "mid-scale",
+    "humanInTheLoop": true
+   },
+   "links": [
+    {
+     "rel": "refine",
+     "to": "MBO-1C-SC",
+     "stated": true,
+     "note": "one sentence of the objective's success criteria"
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Phased Implementation > Phase Objectives > Phase 1 Objectives",
+    "quote": "deploy and operate at least two mid-scale mobility systems, including human-in-the-loop operation"
+   }
+  },
+  {
+   "id": "SCP-1C-2",
+   "name": "At least two power systems over 1 kW surviving the night over 120 hours",
+   "kind": "SuccessCriterionPart",
+   "doc": "The Moon Base Program will deploy and operate at least two power systems of more than 1 kW generation, supporting survive-the-night power for utilization/system hibernation of longer than 120 hours.",
+   "parent": "MBO-1C",
+   "order": 2,
+   "attributes": {
+    "powerSystems": {
+     "value": 2,
+     "op": ">="
+    },
+    "generation": {
+     "value": 1,
+     "unit": "kW",
+     "op": ">"
+    },
+    "hibernationDuration": {
+     "value": 120,
+     "unit": "h",
+     "op": ">"
+    }
+   },
+   "links": [
+    {
+     "rel": "refine",
+     "to": "MBO-1C-SC",
+     "stated": true,
+     "note": "one sentence of the objective's success criteria"
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Phased Implementation > Phase Objectives > Phase 1 Objectives",
+    "quote": "at least two power systems of more than 1 kW generation, supporting survive-the-night power"
+   }
+  },
+  {
+   "id": "SC-1C-MOB",
+   "name": "Mobility",
+   "kind": "StrategicConsideration",
+   "doc": "Initial mobility systems should establish a credible path to 2-ton cargo carrying capability, shared interfaces, and extensibility to larger systems in Phase 2. Human-operated traverses during early crewed missions should validate controls, interfaces, and fault response.",
+   "parent": "MBO-1C",
+   "order": 1,
+   "attributes": {
+    "cargoCapabilityPath": {
+     "value": 2,
+     "unit": "t"
+    }
+   },
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Phased Implementation > Phase Objectives > Phase 1 Objectives",
+    "quote": "Initial mobility systems should establish a credible path to 2-ton cargo carrying capability"
+   }
+  },
+  {
+   "id": "SC-1C-PWR",
+   "name": "Power",
+   "kind": "StrategicConsideration",
+   "doc": "Phase 1 includes systems to demonstrate distribution, connection, and regulation of power to a limited number of users from independent nodes. Initial power infrastructure should establish credible paths to scalable power and micro-grid capabilities.",
+   "parent": "MBO-1C",
+   "order": 2,
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Phased Implementation > Phase Objectives > Phase 1 Objectives",
+    "quote": "Initial power infrastructure should establish credible paths to scalable power and micro-grid capabilities."
+   }
+  },
+  {
+   "id": "SC-1C-NAV",
+   "name": "Navigation",
+   "kind": "StrategicConsideration",
+   "doc": "Phase 1 demonstrations should include remote, autonomous, and crew-supporting navigation systems that enable safe traverses, mobility coordination, and future logistics planning.",
+   "parent": "MBO-1C",
+   "order": 3,
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Phased Implementation > Phase Objectives > Phase 1 Objectives",
+    "quote": "Navigation: Phase 1 demonstrations should include remote, autonomous, and crew‑supporting navigation systems"
+   }
+  },
+  {
+   "id": "SCP-1D-1",
+   "name": "Operational command and control for individual and localized surface systems",
+   "kind": "SuccessCriterionPart",
+   "doc": "The Moon Base Program will establish operational command and control processes, systems, and facilities for individual and localized surface systems, including crew-compatible interfaces and procedures.",
+   "parent": "MBO-1D",
+   "order": 1,
+   "links": [
+    {
+     "rel": "refine",
+     "to": "MBO-1D-SC",
+     "stated": true,
+     "note": "one sentence of the objective's success criteria"
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Phased Implementation > Phase Objectives > Phase 1 Objectives",
+    "quote": "establish operational command and control processes, systems, and facilities for individual and localized surface systems"
+   }
+  },
+  {
+   "id": "SC-1D-PROV",
+   "name": "Multiple Providers",
+   "kind": "StrategicConsideration",
+   "doc": "This framework should enable coordinated activities by multiple providers on the lunar surface.",
+   "parent": "MBO-1D",
+   "order": 1,
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Phased Implementation > Phase Objectives > Phase 1 Objectives",
+    "quote": "Multiple Providers: This framework should enable coordinated activities by multiple providers"
+   }
+  },
+  {
+   "id": "SCP-2A-1",
+   "name": "At least three dissimilar vendors deliver multi-ton cargo regularly",
+   "kind": "SuccessCriterionPart",
+   "doc": "The Moon Base Program will demonstrate the ability of at least three dissimilar vendors to provide multi-ton cargo deliveries, including offloading, on a regular basis.",
+   "parent": "MBO-2A",
+   "order": 1,
+   "attributes": {
+    "dissimilarVendors": {
+     "value": 3,
+     "op": ">="
+    },
+    "cargoClass": "multi-ton",
+    "offloading": true
+   },
+   "links": [
+    {
+     "rel": "refine",
+     "to": "MBO-2A-SC",
+     "stated": true,
+     "note": "one sentence of the objective's success criteria"
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Phased Implementation > Phase Objectives > Phase 2 Objectives",
+    "quote": "at least three dissimilar vendors to provide multi-ton cargo deliveries, including offloading, on a regular basis"
+   }
+  },
+  {
+   "id": "SCP-2A-2",
+   "name": "Longer-duration human missions of weeks at a time",
+   "kind": "SuccessCriterionPart",
+   "doc": "The Moon Base Program will demonstrate the ability to conduct longer-duration human missions (i.e., for weeks at a time).",
+   "parent": "MBO-2A",
+   "order": 2,
+   "attributes": {
+    "missionDuration": "weeks",
+    "crewed": true
+   },
+   "links": [
+    {
+     "rel": "refine",
+     "to": "MBO-2A-SC",
+     "stated": true,
+     "note": "one sentence of the objective's success criteria"
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Phased Implementation > Phase Objectives > Phase 2 Objectives",
+    "quote": "conduct longer-duration human missions (i.e., for weeks at a time)"
+   }
+  },
+  {
+   "id": "SC-2A-FLEX",
+   "name": "Flexibility",
+   "kind": "StrategicConsideration",
+   "doc": "These capabilities maximize flexibility for mission planning, manifesting, and execution.",
+   "parent": "MBO-2A",
+   "order": 1,
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Phased Implementation > Phase Objectives > Phase 2 Objectives",
+    "quote": "Flexibility: These capabilities maximize flexibility for mission planning, manifesting, and execution."
+   }
+  },
+  {
+   "id": "SC-2A-CAP",
+   "name": "Capacity Growth",
+   "kind": "StrategicConsideration",
+   "doc": "The systems deployed to accomplish this Phase 2 objective should also establish a credible path to delivering in excess of 5 tons of cargo to meet Phase 3 needs, as well as to the delivery of large infrastructure using the 15+ ton Human-class Delivery Lander.",
+   "parent": "MBO-2A",
+   "order": 2,
+   "attributes": {
+    "cargoDeliveryPath": {
+     "value": 5,
+     "unit": "t",
+     "op": ">"
+    },
+    "humanClassDeliveryLanderCapacity": {
+     "value": 15,
+     "unit": "t",
+     "op": ">="
+    }
+   },
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Phased Implementation > Phase Objectives > Phase 2 Objectives",
+    "quote": "credible path to delivering in excess of 5 tons of cargo to meet Phase 3 needs"
+   }
+  },
+  {
+   "id": "SCP-2B-1",
+   "name": "Power microgrids at three or more sites with 3-5 kW through shadow",
+   "kind": "SuccessCriterionPart",
+   "doc": "The Moon Base Program will enable the operation and management of power microgrids and interconnectivity. This includes establishing power generation, storage, and distribution nodes in at least three sites, offering a minimum of 3–5 kW of sustained power, including shadow periods of 120 to 354 hours.",
+   "parent": "MBO-2B",
+   "order": 1,
+   "attributes": {
+    "powerNodeSites": {
+     "value": 3,
+     "op": ">="
+    },
+    "sustainedPower": {
+     "value": 3,
+     "unit": "kW",
+     "max": 5,
+     "op": ">="
+    },
+    "shadowPeriod": {
+     "value": 120,
+     "unit": "h",
+     "max": 354
+    }
+   },
+   "links": [
+    {
+     "rel": "refine",
+     "to": "MBO-2B-SC",
+     "stated": true,
+     "note": "one sentence of the objective's success criteria"
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Phased Implementation > Phase Objectives > Phase 2 Objectives",
+    "quote": "power generation, storage, and distribution nodes in at least three sites, offering a minimum of 3–5 kW of sustained power"
+   }
+  },
+  {
+   "id": "SCP-2B-2",
+   "name": "Routine relay communications for flight-critical crew operations beyond DTE",
+   "kind": "SuccessCriterionPart",
+   "doc": "The Moon Base Program will enable routine relay/end-to-end communications that support flight-critical crew operations in non-direct-with-Earth regions.",
+   "parent": "MBO-2B",
+   "order": 2,
+   "links": [
+    {
+     "rel": "refine",
+     "to": "MBO-2B-SC",
+     "stated": true,
+     "note": "one sentence of the objective's success criteria"
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Phased Implementation > Phase Objectives > Phase 2 Objectives",
+    "quote": "routine relay/end-to-end communications that support flight‑critical crew operations in non–direct-with-Earth regions"
+   }
+  },
+  {
+   "id": "SC-2B-CPWR",
+   "name": "Central Power",
+   "kind": "StrategicConsideration",
+   "doc": "Power infrastructure should enable at least one central site with greater than 10 kW, either through deploying nuclear power or aggregating other power technologies.",
+   "parent": "MBO-2B",
+   "order": 1,
+   "attributes": {
+    "centralSites": {
+     "value": 1,
+     "op": ">="
+    },
+    "centralSitePower": {
+     "value": 10,
+     "unit": "kW",
+     "op": ">"
+    }
+   },
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Phased Implementation > Phase Objectives > Phase 2 Objectives",
+    "quote": "at least one central site with greater than 10 kW"
+   }
+  },
+  {
+   "id": "SC-2B-RECH",
+   "name": "Recharging",
+   "kind": "StrategicConsideration",
+   "doc": "Mobile elements should be able to connect to power systems and recharge.",
+   "parent": "MBO-2B",
+   "order": 2,
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Phased Implementation > Phase Objectives > Phase 2 Objectives",
+    "quote": "Recharging: Mobile elements should be able to connect to power systems and recharge."
+   }
+  },
+  {
+   "id": "SC-2B-COMM",
+   "name": "Centralized Surface Communications Infrastructure",
+   "kind": "StrategicConsideration",
+   "doc": "Initial deployment of communications nodes across multiple South Pole locations to aggregate, route, and manage surface communications in support of flexible regional operations.",
+   "parent": "MBO-2B",
+   "order": 3,
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Phased Implementation > Phase Objectives > Phase 2 Objectives",
+    "quote": "Initial deployment of communications nodes across multiple South Pole locations"
+   }
+  },
+  {
+   "id": "SC-2B-DL",
+   "name": "Enhanced Downlink Capability",
+   "kind": "StrategicConsideration",
+   "doc": "Increased high-definition (and ultra-high-definition) public-facing and mission data return to support outreach, scientific objectives, and improved surface situational awareness.",
+   "parent": "MBO-2B",
+   "order": 4,
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Phased Implementation > Phase Objectives > Phase 2 Objectives",
+    "quote": "Enhanced Downlink Capability: Increased high-definition (and ultra-high-definition) public‑facing and mission data return"
+   }
+  },
+  {
+   "id": "SC-2B-OPS",
+   "name": "Operations Support",
+   "kind": "StrategicConsideration",
+   "doc": "Robotic systems should be able to manipulate and deploy cargo, connect power systems, and provide additional operations support.",
+   "parent": "MBO-2B",
+   "order": 5,
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Phased Implementation > Phase Objectives > Phase 2 Objectives",
+    "quote": "Operations Support: Robotic systems should be able to manipulate and deploy cargo, connect power systems"
+   }
+  },
+  {
+   "id": "SCP-2C-1",
+   "name": "Pressurized volume and systems to support 4 crew",
+   "kind": "SuccessCriterionPart",
+   "doc": "The Moon Base Program will deploy and operate sufficient pressurized volume and system capabilities to support 4 crew on the lunar surface.",
+   "parent": "MBO-2C",
+   "order": 1,
+   "attributes": {
+    "crewSize": 4
+   },
+   "links": [
+    {
+     "rel": "refine",
+     "to": "MBO-2C-SC",
+     "stated": true,
+     "note": "one sentence of the objective's success criteria"
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Phased Implementation > Phase Objectives > Phase 2 Objectives",
+    "quote": "sufficient pressurized volume and system capabilities to support 4 crew on the lunar surface"
+   }
+  },
+  {
+   "id": "SCP-2C-2",
+   "name": "Crewed mobility with range over 10 km per charge",
+   "kind": "SuccessCriterionPart",
+   "doc": "The Moon Base Program will deploy systems to enable crewed mobility supporting ranges of greater than 10 km per stored energy charge.",
+   "parent": "MBO-2C",
+   "order": 2,
+   "attributes": {
+    "rangePerCharge": {
+     "value": 10,
+     "unit": "km",
+     "op": ">"
+    }
+   },
+   "links": [
+    {
+     "rel": "refine",
+     "to": "MBO-2C-SC",
+     "stated": true,
+     "note": "one sentence of the objective's success criteria"
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Phased Implementation > Phase Objectives > Phase 2 Objectives",
+    "quote": "crewed mobility supporting ranges of greater than 10 km per stored energy charge"
+   }
+  },
+  {
+   "id": "SCP-2C-3",
+   "name": "2-ton palletized logistics and at least two cargo mobility systems",
+   "kind": "SuccessCriterionPart",
+   "doc": "The Moon Base Program will deliver and sustain 2-ton palletized logistics and at least two cargo mobility systems in support of crewed missions.",
+   "parent": "MBO-2C",
+   "order": 3,
+   "attributes": {
+    "logisticsPallet": {
+     "value": 2,
+     "unit": "t"
+    },
+    "cargoMobilitySystems": {
+     "value": 2,
+     "op": ">="
+    }
+   },
+   "links": [
+    {
+     "rel": "refine",
+     "to": "MBO-2C-SC",
+     "stated": true,
+     "note": "one sentence of the objective's success criteria"
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Phased Implementation > Phase Objectives > Phase 2 Objectives",
+    "quote": "deliver and sustain 2-ton palletized logistics and at least two cargo mobility systems"
+   }
+  },
+  {
+   "id": "SC-2C-LOG",
+   "name": "Logistics",
+   "kind": "StrategicConsideration",
+   "doc": "The Moon Base architecture should provide sufficient supplies to enable crewed operations in pathfinder habitation systems. Logistics systems should establish a credible path to scale up to 4-ton cargo.",
+   "parent": "MBO-2C",
+   "order": 1,
+   "attributes": {
+    "cargoScalePath": {
+     "value": 4,
+     "unit": "t"
+    }
+   },
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Phased Implementation > Phase Objectives > Phase 2 Objectives",
+    "quote": "Logistics systems should establish a credible path to scale up to 4-ton cargo."
+   }
+  },
+  {
+   "id": "SC-2C-MOB",
+   "name": "Mobility",
+   "kind": "StrategicConsideration",
+   "doc": "The Moon Base architecture should enable both crewed and uncrewed mobility in support of logistics, extended-range exploration, utilization, and other operations.",
+   "parent": "MBO-2C",
+   "order": 2,
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Phased Implementation > Phase Objectives > Phase 2 Objectives",
+    "quote": "should enable both crewed and uncrewed mobility in support of logistics, extended-range exploration"
+   }
+  },
+  {
+   "id": "SCP-2D-1",
+   "name": "Sustainable interdependent command and control of human-robotic activities",
+   "kind": "SuccessCriterionPart",
+   "doc": "Demonstrate sustainable, interdependent command and control of human-robotic and robotic-robotic activities to sustain Moon Base operations during both crewed and uncrewed periods.",
+   "parent": "MBO-2D",
+   "order": 1,
+   "links": [
+    {
+     "rel": "refine",
+     "to": "MBO-2D-SC",
+     "stated": true,
+     "note": "one sentence of the objective's success criteria"
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Phased Implementation > Phase Objectives > Phase 2 Objectives",
+    "quote": "Demonstrate sustainable, interdependent command and control of human-robotic and robotic-robotic activities"
+   }
+  },
+  {
+   "id": "SC-2D-OPS",
+   "name": "Multiple Operations",
+   "kind": "StrategicConsideration",
+   "doc": "The Moon Base Program should establish command and control systems to enable integrated activities by multiple operators or actors during both crewed and uncrewed periods.",
+   "parent": "MBO-2D",
+   "order": 1,
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Phased Implementation > Phase Objectives > Phase 2 Objectives",
+    "quote": "Multiple Operations: The Moon Base Program should establish command and control systems"
+   }
+  },
+  {
+   "id": "N-PH3-OBJ",
+   "name": "Phase 3 objectives reserved as forward work",
+   "kind": "Note",
+   "doc": "Objectives for Phase 3 of the Moon Base remain forward work; future iterations of the Architecture Definition Document will add them.",
+   "links": [
+    {
+     "rel": "about",
+     "to": "PH-3",
+     "stated": true,
+     "note": "Phase 3 has no objectives yet"
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Phased Implementation > Phase Objectives > Phase 3 Objectives",
+    "quote": "Objectives for Phase 3 of the Moon Base remain forward work."
+   }
+  },
+  {
+   "id": "SF-PLACE",
+   "name": "Element Placement",
+   "kind": "SiteFactor",
+   "doc": "Locations that offer flat terrain, significant amounts of solar illumination on peaks and ridges, and multiple traverse pathways are ideal spots for habitation systems, which will likely serve as the central hub for exploration activities.",
+   "order": 1,
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Phased Implementation > Implementation Factors > Strategic Surface Distribution",
+    "quote": "Element Placement: Locations that offer flat terrain, significant amounts of solar illumination"
+   }
+  },
+  {
+   "id": "SF-DEMAND",
+   "name": "Aggregate Demand",
+   "kind": "SiteFactor",
+   "doc": "Crewed exploration requires minimum habitable volume, logistics resupply, power, communications, and a significant array of systems necessitating many cargo landers and accounting for induced environments created by disposal/decommissioning.",
+   "order": 2,
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Phased Implementation > Implementation Factors > Strategic Surface Distribution",
+    "quote": "Aggregate Demand: Crewed exploration requires minimum habitable volume, logistics resupply, power, communications"
+   }
+  },
+  {
+   "id": "SF-SAFETY",
+   "name": "Safety Zones and Separation",
+   "kind": "SiteFactor",
+   "doc": "NASA must consider safety factors and distances to protect crew, permanent infrastructure and deconfliction with other exploration activities or nations, including radiation attenuation from nuclear systems, shadowing by emplaced systems, or plume-surface interaction hazards. Ideal locations for base systems (solar arrays, reactors, habitats) must consider local topography and layout, so integrated base systems span many square kilometers requiring coordination, notification, and due regard for NASA and external actors.",
+   "order": 3,
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Phased Implementation > Implementation Factors > Strategic Surface Distribution",
+    "quote": "Safety Zones and Separation: NASA must consider safety factors and distances to protect crew"
+   }
+  },
+  {
+   "id": "SF-ACCESS",
+   "name": "Access to Areas of Interest",
+   "kind": "SiteFactor",
+   "doc": "From the central node, additional locations offer specific opportunities to achieve scientific or technological goals. The Moon Base will look less like a city on Earth than a series of towns connected by mobility traverse paths, with crew moving back and forth between locations.",
+   "order": 4,
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Phased Implementation > Implementation Factors > Strategic Surface Distribution",
+    "quote": "a series of towns connected by mobility traverse paths"
+   }
+  },
+  {
+   "id": "SF-REGION",
+   "name": "Regional Accessibility",
+   "kind": "SiteFactor",
+   "doc": "The base's layout and usage must enable repeatable access for crewed landers, disposal or decommission of cargo landers in place, and removal and deconfliction of spent logistics and other hardware systems for all surface-based operators.",
+   "order": 5,
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Phased Implementation > Implementation Factors > Strategic Surface Distribution",
+    "quote": "Regional Accessibility: The base’s layout and usage must enable repeatable access for crewed landers"
+   }
+  },
+  {
+   "id": "SF-DISTRIB",
+   "name": "Distribution over many square kilometers",
+   "kind": "SiteFactor",
+   "doc": "The site plan is subject to the complexity of the lunar terrain, the distribution of areas of industrial or scientific interest, and operational considerations such as safe distances between landers for plume-surface interaction. A full-scale Moon Base will distribute assets over many square kilometers around a primary area hosting crew systems, power, and cargo landers, plus remote outposts in secondary regions (e.g., ISRU, science). Analysis indicates no single location supports all or even most desired activities.",
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Phased Implementation > Implementation Factors > Strategic Surface Distribution",
+    "quote": "no single location on the Moon supports all or even most desired activities or objectives"
+   }
+  },
+  {
+   "id": "SF-LANDER-POWER",
+   "name": "Power systems remaining aboard delivery landers",
+   "kind": "SiteFactor",
+   "doc": "Site preparation could build berms and landing pads to minimize plume-surface interaction hazards and enable repeat landings and ascents, but separation from other assets will still be necessary. Some large systems such as power systems could remain aboard the landers that delivered them, necessitating connection to other systems (e.g., cabling or power beaming).",
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Phased Implementation > Implementation Factors > Strategic Surface Distribution",
+    "quote": "Some large systems, such as power systems, could remain aboard the landers that delivered them"
+   }
+  },
+  {
+   "id": "FD-V02-SITEGFX",
+   "name": "Site distribution graphic is a placeholder",
+   "kind": "Discrepancy",
+   "doc": "The figure 'Site distribution and infrastructure placement considerations' is a GRAPHIC PLACEHOLDER in the source.",
+   "attributes": {
+    "category": "placeholder"
+   },
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Phased Implementation > Implementation Factors > Strategic Surface Distribution",
+    "quote": "GRAPHIC PLACEHOLDER"
+   }
+  },
+  {
+   "id": "N-OD-BUILDUP",
+   "name": "Operational domain buildup order",
+   "kind": "Note",
+   "doc": "The order in which the domains are listed (surface access and cargo delivery, communications, power, mobility, logistics, habitation) mirrors the order in which they are necessary to build the Moon Base. Each domain has extensive connectivity to every other domain.",
+   "attributes": {
+    "sequence": "OD-1 OD-2 OD-3 OD-4 OD-5 OD-6"
+   },
+   "links": [
+    {
+     "rel": "about",
+     "to": "OD-1",
+     "stated": true,
+     "note": "buildup position 1"
+    },
+    {
+     "rel": "about",
+     "to": "OD-2",
+     "stated": true,
+     "note": "buildup position 2"
+    },
+    {
+     "rel": "about",
+     "to": "OD-3",
+     "stated": true,
+     "note": "buildup position 3"
+    },
+    {
+     "rel": "about",
+     "to": "OD-4",
+     "stated": true,
+     "note": "buildup position 4"
+    },
+    {
+     "rel": "about",
+     "to": "OD-5",
+     "stated": true,
+     "note": "buildup position 5"
+    },
+    {
+     "rel": "about",
+     "to": "OD-6",
+     "stated": true,
+     "note": "buildup position 6"
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Operational Domains",
+    "quote": "The order in which these domains are listed mirrors the order in which they are necessary to build the Moon Base."
+   }
+  },
+  {
+   "id": "N-OD1-ENABLES",
+   "name": "Surface access enables all subsequent domains",
+   "kind": "Note",
+   "doc": "All Moon Base activities rely on surface access (and communications). Carrier for enable links from OD-1.",
+   "attributes": {
+    "from": "OD-1"
+   },
+   "links": [
+    {
+     "rel": "about",
+     "to": "OD-1",
+     "stated": true,
+     "note": "source of the enable links"
+    },
+    {
+     "rel": "enable",
+     "to": "OD-3",
+     "stated": true
+    },
+    {
+     "rel": "enable",
+     "to": "OD-4",
+     "stated": true
+    },
+    {
+     "rel": "enable",
+     "to": "OD-5",
+     "stated": true
+    },
+    {
+     "rel": "enable",
+     "to": "OD-6",
+     "stated": true
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Operational Domains",
+    "quote": "All Moon Base activities rely on surface access and communications."
+   }
+  },
+  {
+   "id": "N-OD2-ENABLES",
+   "name": "Communications enables all subsequent domains",
+   "kind": "Note",
+   "doc": "All Moon Base activities rely on (surface access and) communications. Carrier for enable links from OD-2.",
+   "attributes": {
+    "from": "OD-2"
+   },
+   "links": [
+    {
+     "rel": "about",
+     "to": "OD-2",
+     "stated": true,
+     "note": "source of the enable links"
+    },
+    {
+     "rel": "enable",
+     "to": "OD-3",
+     "stated": true
+    },
+    {
+     "rel": "enable",
+     "to": "OD-4",
+     "stated": true
+    },
+    {
+     "rel": "enable",
+     "to": "OD-5",
+     "stated": true
+    },
+    {
+     "rel": "enable",
+     "to": "OD-6",
+     "stated": true
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Operational Domains",
+    "quote": "All Moon Base activities rely on surface access and communications."
+   }
+  },
+  {
+   "id": "N-OD3-ENABLES",
+   "name": "Power enables subsequent infrastructure",
+   "kind": "Note",
+   "doc": "Power and mobility enable subsequent infrastructure: moving assets into place and providing power to them; then logistics and habitable volumes follow as human missions expand. Carrier for enable links from OD-3.",
+   "attributes": {
+    "from": "OD-3"
+   },
+   "links": [
+    {
+     "rel": "about",
+     "to": "OD-3",
+     "stated": true,
+     "note": "source of the enable links"
+    },
+    {
+     "rel": "enable",
+     "to": "OD-5",
+     "stated": true,
+     "note": "subsequent infrastructure"
+    },
+    {
+     "rel": "enable",
+     "to": "OD-6",
+     "stated": true,
+     "note": "subsequent infrastructure"
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Operational Domains",
+    "quote": "Next, power and mobility enable subsequent infrastructure — moving assets into place and providing power to them."
+   }
+  },
+  {
+   "id": "N-OD4-ENABLES",
+   "name": "Mobility enables power and logistics",
+   "kind": "Note",
+   "doc": "Mobility is a key enabler for power and logistics, and with power enables subsequent infrastructure by moving assets into place. Carrier for enable links from OD-4.",
+   "attributes": {
+    "from": "OD-4"
+   },
+   "links": [
+    {
+     "rel": "about",
+     "to": "OD-4",
+     "stated": true,
+     "note": "source of the enable links"
+    },
+    {
+     "rel": "enable",
+     "to": "OD-3",
+     "stated": true
+    },
+    {
+     "rel": "enable",
+     "to": "OD-5",
+     "stated": true
+    },
+    {
+     "rel": "enable",
+     "to": "OD-6",
+     "stated": true,
+     "note": "subsequent infrastructure"
+    }
+   ],
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Operational Domains",
+    "quote": "mobility (i.e., a key enabler for power and logistics)"
+   }
+  },
+  {
+   "id": "FD-V02-ODGFX",
+   "name": "Domain buildup graphic is a placeholder",
+   "kind": "Discrepancy",
+   "doc": "The figure 'Operational domains and infrastructure buildup order of operations' is a GRAPHIC PLACEHOLDER in the source.",
+   "attributes": {
+    "category": "placeholder"
+   },
+   "source": {
+    "document": "ADD Volume 02 - Moon Base",
+    "section": "Operational Vision > Operational Domains",
+    "quote": "GRAPHIC PLACEHOLDER"
+   }
+  }
+ ]
+}

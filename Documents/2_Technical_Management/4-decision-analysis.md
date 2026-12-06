@@ -32,3 +32,26 @@ SELECT ?bin (COUNT(DISTINCT ?g) AS ?gaps) WHERE {
 GROUP BY ?n ?bin
 ORDER BY ?n
 ```
+
+## Reviews and the studies behind the decisions
+
+```query
+title: Architecture Concept Reviews
+description: The reviews at which the decisions above were made.
+SELECT ?review ?year ?description WHERE {
+  ?r kerml:typedBy/kerml:declaredName "ArchitectureReview" ; kerml:declaredShortName ?review .
+  OPTIONAL { ?r kerml:ownedFeature ?a . FILTER(eval:name(?a) = "year") BIND(eval:value(?a) AS ?year) }
+  OPTIONAL { ?r kerml:ownedMember ?d . ?d a kerml:Doc ; kerml:body ?description }
+} ORDER BY ?year
+```
+
+```query
+title: White papers and studies
+description: The white papers and external studies behind the architecture, by year, and the decisions each informs.
+SELECT ?year ?paper (GROUP_CONCAT(DISTINCT ?t; SEPARATOR=", ") AS ?informs) ?kind WHERE {
+  ?p kerml:typedBy/kerml:declaredName ?k ; kerml:declaredShortName ?paper . VALUES (?k ?kind) { ("WhitePaper" "White paper") ("ExternalStudy" "External study") }
+  OPTIONAL { ?p kerml:ownedFeature ?a . FILTER(eval:name(?a) = "year") BIND(eval:value(?a) AS ?year) }
+  OPTIONAL { ?dep kerml:ownedMember/kerml:typedBy/kerml:declaredName "Informs" ; kerml:client ?p ; kerml:supplier ?x . ?x kerml:declaredShortName ?t }
+}
+GROUP BY ?year ?paper ?kind ORDER BY ?year ?paper
+```

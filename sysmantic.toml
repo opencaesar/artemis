@@ -1,14 +1,14 @@
 # Sysmantic workspace: the repo root, so VS Code, agents, the model site and the model check share one server.
-# The model is in model/; Documents/ holds its documents (pages and the SPARQL queries they share). These folders hold no SysML.
+# The model is in model/; Documents/ holds its documents. These folders hold no SysML.
 exclude = [".venv", "docs", "Documents", "tools"]
 
 [site]
 title = "Artemis"
-logo = "Documents/logo.svg"
-subtitle = "NASA's Architecture Definition Document in SysML v2, on the NASA Systems Engineering Handbook"
+logo = "https://upload.wikimedia.org/wikipedia/commons/2/2d/Artemis_program_%28original_without_wordmark%29.svg"
+home = "Documents/00-overview.md"
+subtitle = "NASA Artemis Architecture"
 pages = "Documents"
-queries = "Documents/queries"
 
-[site.perspectives]   # the method's records, in the perspective whose pattern they are
-"SEMethod::Decision" = "trade-studies"         # alternatives, criteria and rationale
-"SEMethod::Discrepancy" = "analyses"    # found in assessment, followed up to closure
+[site.kinds]   # the method's stakeholders are listed as stakeholders, though the ADD names no concern of each
+"SEMethod::Stakeholder" = "stakeholders"
+ha
