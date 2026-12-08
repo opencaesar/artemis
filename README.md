@@ -24,7 +24,7 @@ sysmantic check    # validates the model
 
 | Folder | What it holds | Details |
 |---|---|---|
-| `docs/` | The source documents: ADD volumes, workbooks, the SE Handbook | [docs/README.md](docs/README.md) |
+| `docs/` | The source documents: ADD volumes, workbooks, the SE Handbook (private, not in the repo) | |
 | `model/` | The SysML model | [model/README.md](model/README.md) |
 | `Documents/` | The documents: a page per SE process, with its SPARQL queries | [Documents/README.md](Documents/README.md) |
 | `tools/` | The model check, and the one-time docs import | [tools/README.md](tools/README.md) |

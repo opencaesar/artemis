@@ -2,3 +2,6 @@
 __pycache__/
 .sysmantic/
 .DS_Store
+
+# Source documents are private: kept locally, never committed
+docs/
