@@ -11,4 +11,3 @@ pages = "documents"
 
 [site.kinds]   # the method's stakeholders are listed as stakeholders, though the ADD names no concern of each
 "SEMethod::Stakeholder" = "stakeholders"
-ha
