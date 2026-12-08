@@ -1,0 +1,42 @@
+# Publish the model's site with GitHub Pages (https://opencaesar.io/artemis/): the model by
+# namespace, kind and pattern, each element's page, and the documents' pages, on every push to main.
+name: Site
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      # The sysmantic command (the standard libraries are built in).
+      - run: |
+          curl -fsSL https://github.com/modelware/sysmantic/releases/latest/download/install.sh | sh
+          echo "$HOME/.local/bin" >> "$GITHUB_PATH"
+      # The site as files: read in the visitor's browser, nothing to run on the host.
+      - run: sysmantic site --output _site
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

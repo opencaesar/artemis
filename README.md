@@ -3,6 +3,7 @@
 A SysML v2 model of the Architecture Definition Document (ADD) of NASA's Artemis program, organized by the
 NASA Systems Engineering Handbook. Its documents, one Markdown page per SE process, query the model live
 with SPARQL through [Sysmantic](https://github.com/modelware/sysmantic); the model site shows them with the model.
+The site is published at **[opencaesar.io/artemis](https://opencaesar.io/artemis/)** on every push to `main`.
 
 ```
 docs/ ──▶ model/ (SysML) ──▶ documents/ (pages with SPARQL queries) ──▶ the model site
