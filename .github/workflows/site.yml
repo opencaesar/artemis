@@ -7,36 +7,16 @@ on:
     branches: [main]
   workflow_dispatch:
 
-permissions:
-  contents: read
-  pages: write
-  id-token: write
-
 concurrency:
   group: pages
   cancel-in-progress: true
 
 jobs:
-  build:
+  site:
     runs-on: ubuntu-latest
+    permissions: { contents: read, pages: write, id-token: write }
+    environment: { name: github-pages, url: "${{ steps.site.outputs.url }}" }
     steps:
       - uses: actions/checkout@v4
-      # The sysmantic command (the standard libraries are built in).
-      - run: |
-          curl -fsSL https://github.com/modelware/sysmantic/releases/latest/download/install.sh | sh
-          echo "$HOME/.local/bin" >> "$GITHUB_PATH"
-      # The site as files: read in the visitor's browser, nothing to run on the host.
-      - run: sysmantic site --output _site
-      - uses: actions/upload-pages-artifact@v3
-        with:
-          path: _site
-
-  deploy:
-    needs: build
-    runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
-      - id: deployment
-        uses: actions/deploy-pages@v4
+      - id: site
+        uses: modelware/sysmantic-site@v1
