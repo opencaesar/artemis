@@ -1,13 +1,13 @@
 # Sysmantic workspace: the repo root, so VS Code, agents, the model site and the model check share one server.
-# The model is in model/; Documents/ holds its documents. These folders hold no SysML.
-exclude = [".venv", "docs", "Documents", "tools"]
+# The model is in model/; documents/ holds its documents. These folders hold no SysML.
+exclude = [".venv", "docs", "documents", "tools"]
 
 [site]
 title = "Artemis"
 logo = "https://upload.wikimedia.org/wikipedia/commons/2/2d/Artemis_program_%28original_without_wordmark%29.svg"
-home = "Documents/00-overview.md"
+home = "documents/00-overview.md"
 subtitle = "NASA Artemis Architecture"
-pages = "Documents"
+pages = "documents"
 
 [site.kinds]   # the method's stakeholders are listed as stakeholders, though the ADD names no concern of each
 "SEMethod::Stakeholder" = "stakeholders"

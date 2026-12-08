@@ -5,7 +5,7 @@ NASA Systems Engineering Handbook. Its documents, one Markdown page per SE proce
 with SPARQL through [Sysmantic](https://github.com/modelware/sysmantic); the model site shows them with the model.
 
 ```
-docs/ ──▶ model/ (SysML) ──▶ Documents/ (pages with SPARQL queries) ──▶ the model site
+docs/ ──▶ model/ (SysML) ──▶ documents/ (pages with SPARQL queries) ──▶ the model site
 ```
 
 ## Quick start
@@ -26,7 +26,7 @@ sysmantic check    # validates the model
 |---|---|---|
 | `docs/` | The source documents: ADD volumes, workbooks, the SE Handbook (private, not in the repo) | |
 | `model/` | The SysML model | [model/README.md](model/README.md) |
-| `Documents/` | The documents: a page per SE process, with its SPARQL queries | [Documents/README.md](Documents/README.md) |
+| `documents/` | The documents: a page per SE process, with its SPARQL queries | [documents/README.md](documents/README.md) |
 | `tools/` | The model check, and the one-time docs import | [tools/README.md](tools/README.md) |
 
 The model is the source of truth. Change it only with Sysmantic's `update` tool; see
